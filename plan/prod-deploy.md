@@ -16,7 +16,7 @@ procedure, and schema audits are included below.
 **Start here (fresh session):** read this doc, then run
 `./gcloud/prod-apply.sh --check` to see whether production still matches the repo,
 then read `plan/backlog.md` for open work. Verify anything date-specific in the
-environment table — it is a snapshot, not a live query. **Updated:** 2026-11-18.
+environment table — it is a snapshot, not a live query. **Updated:** 2026-11-21.
 
 ## Scope
 
@@ -69,7 +69,7 @@ manifests structurally.
 | --- | --- |
 | Project / region | `mdrcode` / `us-central1` |
 | Service | `dreamscroll-webui-api`, `https://dreamscroll-webui-api-xdrchnynaq-uc.a.run.app` (also `…-783246871160.us-central1.run.app`) |
-| Current image | `…/dreamscroll-web@sha256:41ade8c2c9f8c1e7890fc28c1b3971dfccbb81cb452a9e768bce971ac1aee84f` (tag `0a71857…`), revision `00120-5mx` (2026-11-21; one identity chip per entity, X display-name labels and links) |
+| Current image | `…/dreamscroll-web@sha256:dbd3be9787bb934cbeb2e164f544f77e6c7e021df1d82224f222055028f02a70` (tag `a66859b…`), revision `00121-h2c` (2026-11-21; cross-device refresh from the user watermark) |
 | Custom domain | `dreamscroll.ai` (serves the same service) |
 | Cloud Run Jobs | `dreamscroll-db-sync` exists; successful executions `7cnbm` (post-rename), `f42cv` (post-drop), `lk4j5` (schema 43), `6phhs` (`status`), `7dxkp` (`sync_schema --dry-run`), `nqckp` (schema 44) |
 | Cloud SQL | `mdrcode:us-central1:dreamscroll-prod-db4`, PostgreSQL 18, tier `db-f1-micro`, **public IP** (`ipv4Enabled: true`), `GOOGLE_MANAGED_INTERNAL_CA` |
