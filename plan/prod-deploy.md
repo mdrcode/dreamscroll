@@ -63,13 +63,13 @@ manifests structurally.
 | Cloud Build step running the binary | Needs Cloud SQL wiring inside ephemeral builders, cannot be re-run from the console, and pays build minutes per run. |
 | Local `cloud-sql-proxy` + `cargo run` | Acceptable for a one-off dry run only; not a repeatable release mechanism. |
 
-## Verified production environment (read-only, re-verified 2026-11-20)
+## Verified production environment (read-only, re-verified 2026-11-21)
 
 | Fact | Value |
 | --- | --- |
 | Project / region | `mdrcode` / `us-central1` |
 | Service | `dreamscroll-webui-api`, `https://dreamscroll-webui-api-xdrchnynaq-uc.a.run.app` (also `…-783246871160.us-central1.run.app`) |
-| Current image | `…/dreamscroll-web@sha256:eddebb98dcb8b6f11d312386b9ce15035d0b95a5e4a23b47d274bacf90bf907a` (tag `33afe05…`), revision `00119-5zn` (2026-11-20; illumination annotation, re-illuminate, raw provider failure output) |
+| Current image | `…/dreamscroll-web@sha256:41ade8c2c9f8c1e7890fc28c1b3971dfccbb81cb452a9e768bce971ac1aee84f` (tag `0a71857…`), revision `00120-5mx` (2026-11-21; one identity chip per entity, X display-name labels and links) |
 | Custom domain | `dreamscroll.ai` (serves the same service) |
 | Cloud Run Jobs | `dreamscroll-db-sync` exists; successful executions `7cnbm` (post-rename), `f42cv` (post-drop), `lk4j5` (schema 43), `6phhs` (`status`), `7dxkp` (`sync_schema --dry-run`), `nqckp` (schema 44) |
 | Cloud SQL | `mdrcode:us-central1:dreamscroll-prod-db4`, PostgreSQL 18, tier `db-f1-micro`, **public IP** (`ipv4Enabled: true`), `GOOGLE_MANAGED_INTERNAL_CA` |
@@ -190,6 +190,12 @@ execution `nqckp` before the web apply, then revision `00119-5zn` took 100% of t
 `Database schema is compatible`. `prod-apply.sh --check` reports no drift. `dreamscroll.ai/`
 returns the unauthenticated redirect and `/login` returns 200. The release adds owner-note-aware
 re-illumination and retains failed provider output; it does not rebuild the graph.
+
+**2026-11-21 — entity identity chip release.** Built image `sha256:41ade8c2…` from `main` at
+`0a71857` and applied the web target only; schema remains 44. Revision `00120-5mx` took 100% of
+traffic, logged `Database schema is compatible`, and the drift check is clean. The page now renders
+one chip per identity, labels X identities with the display name first and `@handle`, and links to
+X.
 
 ## Configuration as code
 
