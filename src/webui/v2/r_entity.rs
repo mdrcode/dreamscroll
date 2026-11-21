@@ -103,6 +103,7 @@ pub async fn get(
     let mut context = state.template_context();
     context.insert("page_kind", &"entity_detail");
     context.insert("entity", &entity);
+    context.insert("platform_identity", &platform_is_identity(&entity));
     context.insert("descriptions", &descriptions);
     context.insert("capture", &capture);
     context.insert("occurrences", &occurrences);
@@ -112,4 +113,76 @@ pub async fn get(
     let rendered = state.render("entity.html.tera", &context)?;
 
     Ok(Html(rendered).into_response())
+}
+
+/// True when the platform presence is also one of the entity's asserted identities, so the page
+/// renders one chip instead of two labels for the same handle.
+fn platform_is_identity(entity: &api::ObservedEntityInfo) -> bool {
+    let Some(known) = &entity.knowledge_entity else {
+        return false;
+    };
+    let platform = known.platform.as_deref().or_else(|| {
+        entity
+            .platform_link
+            .as_ref()
+            .map(|link| link.platform.as_str())
+    });
+    let handle = known.platform_handle.as_deref().or_else(|| {
+        entity
+            .platform_link
+            .as_ref()
+            .map(|link| link.handle.as_str())
+    });
+
+    match (platform, handle) {
+        (Some(platform), Some(handle)) => known
+            .identities
+            .iter()
+            .any(|identity| identity.scheme == platform && identity.external_id == handle),
+        _ => false,
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use serde_json::json;
+
+    use super::*;
+
+    fn entity(identities: serde_json::Value) -> api::ObservedEntityInfo {
+        serde_json::from_value(json!({
+            "id": 1,
+            "capture_id": 1,
+            "illumination_id": 1,
+            "name": "るい",
+            "type": "real_person",
+            "knowledge_entity": {
+                "id": 1,
+                "name": "るい",
+                "alt_names": ["ruiruicamovi"],
+                "entity_type": "real_person",
+                "alt_types": [],
+                "alt_descriptions": [],
+                "alt_search_queries": [],
+                "platform": "x_twitter",
+                "platform_handle": "ruiruicamovi",
+                "platform_display_name": "るい",
+                "status": "identified",
+                "identities": identities
+            }
+        }))
+        .expect("test entity should decode")
+    }
+
+    #[test]
+    fn platform_presence_is_an_identity_only_when_the_identity_exists() {
+        let matching = json!([{
+            "scheme": "x_twitter",
+            "external_id": "ruiruicamovi",
+            "provider": "illuminator",
+            "method": "platform_link"
+        }]);
+        assert!(platform_is_identity(&entity(matching)));
+        assert!(!platform_is_identity(&entity(json!([]))));
+    }
 }

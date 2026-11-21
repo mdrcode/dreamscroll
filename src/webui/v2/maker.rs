@@ -510,6 +510,7 @@ mod tests {
         context.insert("static_asset_version", &"test");
         context.insert("max_upload_bytes", &12_582_912usize);
         context.insert("page_kind", &"entity_detail");
+        context.insert("platform_identity", &true);
         context.insert(
             "entity",
             &serde_json::json!({
@@ -526,7 +527,15 @@ mod tests {
                     "status": "identified",
                     "confidence": 0.93,
                     "alt_names": ["Augusta Ada King"],
+                    "platform": "x_twitter",
+                    "platform_handle": "ruiruicamovi",
+                    "platform_display_name": "るい",
                     "identities": [{
+                        "scheme": "x_twitter",
+                        "external_id": "ruiruicamovi",
+                        "provider": "illuminator",
+                        "method": "platform_link"
+                    }, {
                         "scheme": "wikidata",
                         "external_id": "Q7259",
                         "provider": "wikidata",
@@ -604,8 +613,18 @@ mod tests {
             "a Wikidata identity links out"
         );
         assert!(
-            rendered.contains("Augusta Ada King"),
-            "alternate names are surfaced"
+            rendered.contains("https://x.com/ruiruicamovi")
+                && rendered.contains("るい · @ruiruicamovi"),
+            "the platform identity links to X with the display name first"
+        );
+        assert_eq!(
+            rendered.matches("x_twitter").count(),
+            1,
+            "the platform presence and identity render as one chip"
+        );
+        assert!(
+            !rendered.contains("Augusta Ada King"),
+            "alternate names are retrieval surfaces, not identity chips"
         );
         assert!(
             rendered.contains("Occurs With")

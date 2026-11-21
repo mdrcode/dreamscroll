@@ -22,7 +22,7 @@
         </ul>
         {% endif %}
 
-        {% if ke.search_query or entity.search_query or ke.platform or entity.platform_link or ke.identities | length > 0 or ke.alt_names | length > 0 %}
+        {% if ke.search_query or entity.search_query or ke.platform or entity.platform_link or ke.identities | length > 0 %}
         {% set query = ke.search_query | default(value=entity.search_query) %}
         <div class="pill-group pill-group--wrap entity-card__links">
             {% if query %}
@@ -33,19 +33,43 @@
                 <span class="pill__label">{{ query }}</span>
             </a>
             {% endif %}
+            {% if not platform_identity %}
             {% if ke.platform %}
+            {% if ke.platform == "x_twitter" and ke.platform_handle %}
+            <a class="pill" href="https://x.com/{{ ke.platform_handle | urlencode }}" target="_blank" rel="noopener noreferrer">
+                <span class="pill__prefix">{{ ke.platform }}</span>
+                <span class="pill__label">{% if ke.platform_display_name %}{{ ke.platform_display_name }} · {% endif %}@{{ ke.platform_handle }}</span>
+            </a>
+            {% else %}
             <span class="pill">
                 <span class="pill__prefix">{{ ke.platform }}</span>
-                <span class="pill__label">{{ ke.platform_handle }}{% if ke.platform_display_name %} · {{ ke.platform_display_name }}{% endif %}</span>
-            </span>
-            {% elif entity.platform_link %}
-            <span class="pill">
-                <span class="pill__prefix">{{ entity.platform_link.platform }}</span>
-                <span class="pill__label">{{ entity.platform_link.handle }}</span>
+                <span class="pill__label">{% if ke.platform_display_name %}{{ ke.platform_display_name }} · {% endif %}{{ ke.platform_handle }}</span>
             </span>
             {% endif %}
+            {% elif entity.platform_link %}
+            {% if entity.platform_link.platform == "x_twitter" %}
+            <a class="pill" href="https://x.com/{{ entity.platform_link.handle | urlencode }}" target="_blank" rel="noopener noreferrer">
+                <span class="pill__prefix">{{ entity.platform_link.platform }}</span>
+                <span class="pill__label">{% if entity.platform_link.display_name %}{{ entity.platform_link.display_name }} · {% endif %}@{{ entity.platform_link.handle }}</span>
+            </a>
+            {% else %}
+            <span class="pill">
+                <span class="pill__prefix">{{ entity.platform_link.platform }}</span>
+                <span class="pill__label">{% if entity.platform_link.display_name %}{{ entity.platform_link.display_name }} · {% endif %}{{ entity.platform_link.handle }}</span>
+            </span>
+            {% endif %}
+            {% endif %}
+            {% endif %}
             {% for identity in ke.identities %}
-            {% if identity.scheme == "wikidata" %}
+            {% set is_platform_identity = ke.platform and ke.platform_handle and identity.scheme == ke.platform and identity.external_id == ke.platform_handle %}
+            {% if identity.scheme == "x_twitter" %}
+            <a class="pill" href="https://x.com/{{ identity.external_id | urlencode }}"
+                target="_blank" rel="noopener noreferrer"
+                {% if identity.method %}title="{{ identity.method }} · {{ identity.provider }}"{% endif %}>
+                <span class="pill__prefix">{{ identity.scheme }}</span>
+                <span class="pill__label">{% if is_platform_identity and ke.platform_display_name %}{{ ke.platform_display_name }} · {% endif %}@{{ identity.external_id }}</span>
+            </a>
+            {% elif identity.scheme == "wikidata" %}
             <a class="pill" href="https://www.wikidata.org/wiki/{{ identity.external_id }}"
                 target="_blank" rel="noopener noreferrer"
                 {% if identity.method %}title="{{ identity.method }} · {{ identity.provider }}"{% endif %}>
@@ -59,12 +83,6 @@
                 <span class="pill__label">{{ identity.external_id }}</span>
             </span>
             {% endif %}
-            {% endfor %}
-            {% for name in ke.alt_names %}
-            <span class="pill">
-                <span class="pill__prefix">also</span>
-                <span class="pill__label">{{ name }}</span>
-            </span>
             {% endfor %}
         </div>
         {% endif %}
