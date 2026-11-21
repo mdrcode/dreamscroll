@@ -88,8 +88,12 @@ pub fn make_ui_router(
             tower::ServiceBuilder::new()
                 .layer(middleware::from_fn(service_worker_cache_headers))
                 .service(ServeFile::new("web/v2/static/sw.js")),
-        )
-        .layer(auth_layer.clone());
+        );
+
+    #[cfg(debug_assertions)]
+    let routes_open = routes_open.route("/_dev/session/{username}", get(r_dev_session::get));
+
+    let routes_open = routes_open.layer(auth_layer.clone());
 
     let routes_protected = Router::new()
         .route("/", get(r_feed::page))

@@ -8,6 +8,9 @@ mod content;
 mod web_state;
 pub use web_state::WebState;
 
+#[cfg(debug_assertions)]
+mod r_dev_session;
+
 mod r_annotation;
 mod r_archived;
 mod r_auth;

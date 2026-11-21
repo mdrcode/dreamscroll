@@ -57,6 +57,25 @@ set -a
 set +a
 ```
 
+### Dev session secret (agents)
+
+Debug builds expose `GET /_dev/session/{username}` when `DEV_SESSION_SECRET` is
+set. It mints a normal one-hour WebUI session for that user; release builds do
+not contain the route.
+
+```bash
+export DEV_SESSION_SECRET=$(openssl rand -hex 32)
+cargo run --bin dreamscroll_web
+curl -si -H "X-Dev-Session-Secret: $DEV_SESSION_SECRET" \
+  http://127.0.0.1:8080/_dev/session/mike | grep -i '^set-cookie:'
+```
+
+Use the returned `dreamscroll_session=…` as the `Cookie` header. Without the
+secret the route returns 404. The value is a shared bearer secret, not a
+single-use token: anyone holding it can mint any user's session while the
+process runs with that secret. Set it in the shell only; do not add it to
+`config_local.env` — it is a temporary operator grant, not app configuration.
+
 ---
 
 ## Interaction

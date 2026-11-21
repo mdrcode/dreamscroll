@@ -52,6 +52,23 @@ impl axum_login::AuthnBackend for WebAuthBackend {
         Ok(auth_user)
     }
 }
+
+#[cfg(debug_assertions)]
+impl WebAuthBackend {
+    /// Debug-only identity lookup for the token-gated dev session route. Local dev bypasses the
+    /// password form so the owner can hand an agent a short-lived cookie; it never exists in a
+    /// release build.
+    pub async fn dev_session_user(
+        &self,
+        username: &str,
+    ) -> Result<Option<DreamscrollAuthUser>, AuthError> {
+        Ok(user::Entity::find_by_username(username.to_owned())
+            .one(&self.db.conn)
+            .await?
+            .map(DreamscrollAuthUser::from_db_model))
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use axum_login::AuthnBackend;
