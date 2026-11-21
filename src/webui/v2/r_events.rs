@@ -25,6 +25,7 @@ pub struct CatchupParams {
     // (for example, URL-encoded JSON like
     // `catchup=[{"entity_type":"capture","ids":[5,6,7]}]`) is premature until then.
     capture_ids: Option<String>,
+    watermark: Option<String>,
 }
 
 pub async fn get(
@@ -51,9 +52,28 @@ pub async fn get(
         )
     };
 
+    let mut initial: Vec<sse::http::HttpStreamItem> = catchup_events
+        .unwrap_or_default()
+        .into_iter()
+        .map(sse::http::HttpStreamItem::TaskStatus)
+        .collect();
+
+    // The page sends the token from its last render. If it differs from the
+    // user's current watermark, queue a `user_watermark` frame so the client can
+    // refresh the surface it is showing.
+    if let Some(rendered_token) = params.watermark.as_deref()
+        && let Some(update) = watermark_update(
+            rendered_token,
+            state.user_api.watermark().current(user.user_id()).await,
+            user.user_id(),
+        )
+    {
+        initial.push(sse::http::HttpStreamItem::UserWatermark(update));
+    }
+
     let event_stream = sse::http::make_sse_stream(
         user.user_id(),
-        catchup_events,
+        initial,
         server_events_rx,
         state.shutdown.clone(),
         tokio::time::Instant::now() + MAX_STREAM_LIFETIME, // deadline
@@ -62,6 +82,34 @@ pub async fn get(
     .map(|item| Ok::<_, Infallible>(item.into()));
 
     Ok(Sse::new(event_stream))
+}
+
+/// Compare the token embedded in the page's last render against the current one.
+///
+/// The client only echoes this value; it never computes or stores a newer one.
+/// Called only when the page sent it — a page with no feed (capture detail, old
+/// client) never runs the query. A failed comparison degrades to
+/// live-only for the same reason task-status catch-up does.
+fn watermark_update(
+    rendered_token: &str,
+    current: Result<api::Watermark, api::ApiError>,
+    user_id: i32,
+) -> Option<sse::WatermarkUpdate> {
+    match current {
+        Ok(current) if current.token != rendered_token => Some(sse::WatermarkUpdate::from_user(
+            user_id,
+            current.token,
+            current.at,
+        )),
+        Ok(_) => None,
+        Err(error) => {
+            tracing::warn!(
+                error = ?error,
+                "Watermark catch-up failed; continuing without user-watermark"
+            );
+            None
+        }
+    }
 }
 
 /// A failed catch-up must not fail the stream.
@@ -126,6 +174,38 @@ mod tests {
             ))))
             .is_none(),
             "a non-200 response closes EventSource, so catch-up failure must not fail the stream"
+        );
+    }
+
+    fn watermark(token: &str) -> api::Watermark {
+        api::Watermark {
+            token: token.to_string(),
+            at: chrono::Utc::now(),
+        }
+    }
+
+    #[test]
+    fn a_matching_watermark_emits_no_frame() {
+        assert!(watermark_update("1.1.0", Ok(watermark("1.1.0")), 7).is_none());
+    }
+
+    #[test]
+    fn a_stale_watermark_emits_the_current_token() {
+        let update = watermark_update("1.1.0", Ok(watermark("2.1.0")), 7)
+            .expect("a changed feed must produce a frame");
+        assert_eq!(update.payload.watermark, "2.1.0");
+        assert_eq!(update.entity_owner_id, Some(7));
+    }
+
+    #[test]
+    fn a_failed_watermark_check_degrades_to_live_only() {
+        assert!(
+            watermark_update(
+                "1.1.0",
+                Err(api::ApiError::internal(anyhow::anyhow!("pool timeout"))),
+                7,
+            )
+            .is_none()
         );
     }
 

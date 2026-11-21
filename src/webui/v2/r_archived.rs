@@ -23,9 +23,15 @@ pub async fn page(
     State(state): State<Arc<WebState>>,
 ) -> Result<Response, api::ApiError> {
     let user = auth.user.unwrap();
-    let context_user = user.into();
+    let context_user: auth::Context = user.into();
 
     let page_snapshot_at = state.current_db_timestamp().await?;
+    // Same ordering rule as the feed: watermark first, then the cards.
+    let watermark = state
+        .user_api
+        .watermark()
+        .current(context_user.user_id())
+        .await?;
     let captures = state
         .user_api
         .get_captures_archived(&context_user, ARCHIVED_LIMIT)
@@ -38,6 +44,7 @@ pub async fn page(
     let mut context = state.template_context();
     context.insert("page_kind", &"feed");
     context.insert("page_snapshot_at", &page_snapshot_at);
+    context.insert("watermark", &watermark.token);
     context.insert("feed_content_mode", &"archived");
     context.insert("page_title", &"dreamscroll - archived");
     context.insert("feed_heading", &"Archived");

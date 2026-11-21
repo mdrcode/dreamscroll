@@ -25,7 +25,7 @@ fn load_templates() -> Result<Tera, tera::Error> {
 pub fn make_ui_router(
     user_api: api::UserApiClient,
     task_master: Arc<task::TaskMaster>,
-    server_events: tokio::sync::broadcast::Sender<sse::TaskStatusUpdate>,
+    server_events: tokio::sync::broadcast::Sender<sse::ServerEvent>,
     shutdown: tokio::sync::watch::Receiver<bool>,
     auth_backend: auth::WebAuthBackend,
     session_layer: SessionManagerLayer<impl tower_sessions::SessionStore + Clone>,
@@ -197,6 +197,23 @@ mod tests {
         );
         assert!(html.contains("add note"));
         assert!(html.contains("data-reilluminate-retry"));
+    }
+
+    #[test]
+    fn feed_partial_carries_the_watermark_token() {
+        let tera = load_templates().expect("all v2 templates should load");
+        let mut context = tera::Context::new();
+        context.insert("watermark", &"810.806.13");
+        context.insert("cards", &Vec::<serde_json::Value>::new());
+
+        let html = tera
+            .render("partials/feed.html.tera", &context)
+            .expect("feed partial should render");
+
+        assert!(
+            html.contains(r#"data-watermark="810.806.13""#),
+            "the client presents this token on every reconnect"
+        );
     }
 
     #[test]

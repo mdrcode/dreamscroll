@@ -345,8 +345,11 @@ mod tests {
 
     #[async_trait::async_trait]
     impl sse::ServerEventNotifier for RecordingNotifier {
-        async fn notify_task_status(&self, event: &sse::TaskStatusUpdate) -> anyhow::Result<()> {
-            self.0.lock().unwrap().push(event.clone());
+        async fn publish(&self, event: &sse::ServerEvent) -> anyhow::Result<()> {
+            let sse::ServerEvent::TaskStatus(update) = event else {
+                unreachable!("task-run tests never publish user watermarks")
+            };
+            self.0.lock().unwrap().push(update.clone());
             Ok(())
         }
     }
@@ -355,7 +358,7 @@ mod tests {
 
     #[async_trait::async_trait]
     impl sse::ServerEventNotifier for FailingNotifier {
-        async fn notify_task_status(&self, _event: &sse::TaskStatusUpdate) -> anyhow::Result<()> {
+        async fn publish(&self, _event: &sse::ServerEvent) -> anyhow::Result<()> {
             anyhow::bail!("simulated notification failure")
         }
     }

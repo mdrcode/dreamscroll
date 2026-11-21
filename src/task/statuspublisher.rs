@@ -41,7 +41,7 @@ impl StatusPublisher {
             );
             return;
         };
-        if let Err(error) = notifier.notify_task_status(&event).await {
+        if let Err(error) = notifier.publish(&sse::ServerEvent::TaskStatus(event)).await {
             tracing::debug!(
                 run_id = %row.run_id,
                 error = ?error,

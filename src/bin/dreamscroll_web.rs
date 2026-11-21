@@ -76,7 +76,7 @@ async fn initialize()
     // Every app instance may produce or consume these user-wide events.
     let notifier: Arc<dyn sse::ServerEventNotifier> =
         Arc::new(sse::PostgresNotifier::new(&db.conn));
-    let task_master = task::make_task_master(&cfg, db.clone(), Some(notifier)).await?;
+    let task_master = task::make_task_master(&cfg, db.clone(), Some(notifier.clone())).await?;
     let beacon = logic::Beacon::new(task_master.clone());
     let searcher = search::CaptureSearcher::from_config(&cfg).await?;
 
@@ -88,6 +88,7 @@ async fn initialize()
         beacon.clone(),
         cfg.gemini_model_id.clone(),
         searcher,
+        Some(notifier),
     );
     let service_api = api::ServiceApiClient::new(db.clone(), url_maker.clone());
     tracing::info!("Initialized storage, task master, and API clients");

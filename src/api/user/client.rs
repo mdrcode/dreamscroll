@@ -5,7 +5,7 @@ use std::sync::Arc;
 use anyhow::anyhow;
 use sea_orm::prelude::{HasMany, HasOne};
 
-use crate::{api::*, auth, database, llms, logic, model, search, storage, task};
+use crate::{api::*, auth, database, llms, logic, model, search, sse, storage, task};
 
 #[derive(Clone)]
 pub struct UserApiClient {
@@ -17,6 +17,7 @@ pub struct UserApiClient {
     beacon: logic::Beacon,
     default_illumination_model_id: Option<String>,
     capture_searcher: search::CaptureSearcher,
+    watermark: super::UserWatermark,
 }
 
 /// The knowledge-entity ids carried by every observation in these captures.
@@ -47,6 +48,8 @@ fn observation_knowledge_ids<'a>(
 }
 
 impl UserApiClient {
+    // A composition root: one parameter per dependency it assembles.
+    #[allow(clippy::too_many_arguments)]
     pub fn new(
         db: database::DbHandle,
         storage: Box<dyn storage::StorageProvider>,
@@ -55,8 +58,10 @@ impl UserApiClient {
         beacon: logic::Beacon,
         default_illumination_model_id: Option<String>,
         capture_searcher: search::CaptureSearcher,
+        notifier: Option<Arc<dyn sse::ServerEventNotifier>>,
     ) -> Self {
         Self {
+            watermark: super::UserWatermark::new(db.clone(), notifier),
             db,
             storage,
             info_maker: schema::InfoMaker::new(url_maker),
@@ -65,6 +70,12 @@ impl UserApiClient {
             default_illumination_model_id,
             capture_searcher,
         }
+    }
+
+    /// The user watermark behind rendering, catch-up, and the capture-write
+    /// notifications.
+    pub fn watermark(&self) -> &super::UserWatermark {
+        &self.watermark
     }
 
     #[tracing::instrument(skip(self, context, ids))]
@@ -409,6 +420,7 @@ impl UserApiClient {
             Some(created_at),
         )
         .await?;
+        self.watermark.bump(user_context.user_id()).await;
 
         let task = self.illumination_task(capture_model.id, capture_model.user_id)?;
         if let Err(e) = self.beacon.new_capture(user_context, task).await {
@@ -438,6 +450,7 @@ impl UserApiClient {
             None,
         )
         .await?;
+        self.watermark.bump(user_context.user_id()).await;
 
         let task = self.illumination_task(capture_model.id, capture_model.user_id)?;
         if let Err(e) = self.beacon.new_capture(user_context, task).await {
@@ -457,7 +470,9 @@ impl UserApiClient {
         context: &auth::Context,
         capture_id: i32,
     ) -> Result<(), ApiError> {
-        super::delete_capture(&self.db, context, capture_id).await
+        super::delete_capture(&self.db, context, capture_id).await?;
+        self.watermark.bump(context.user_id()).await;
+        Ok(())
     }
 
     #[tracing::instrument(skip(self, context))]
@@ -466,7 +481,9 @@ impl UserApiClient {
         context: &auth::Context,
         capture_id: i32,
     ) -> Result<(), ApiError> {
-        super::archive_capture(&self.db, context, capture_id).await
+        super::archive_capture(&self.db, context, capture_id).await?;
+        self.watermark.bump(context.user_id()).await;
+        Ok(())
     }
 
     #[tracing::instrument(skip(self, context))]
@@ -475,7 +492,9 @@ impl UserApiClient {
         context: &auth::Context,
         capture_id: i32,
     ) -> Result<(), ApiError> {
-        super::unarchive_capture(&self.db, context, capture_id).await
+        super::unarchive_capture(&self.db, context, capture_id).await?;
+        self.watermark.bump(context.user_id()).await;
+        Ok(())
     }
 
     fn illumination_task(

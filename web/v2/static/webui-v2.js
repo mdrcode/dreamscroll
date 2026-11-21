@@ -175,12 +175,50 @@ function setupTaskStatusEvents() {
         return Array.from(captureIds);
     }
 
+    // The rendered token is what this page already reflects; catch-up compares it
+    // with the server's current one. Pages without a feed render no element, so
+    // the parameter is simply absent.
+    function renderedWatermark() {
+        const element = document.getElementById('user-watermark');
+        return element ? element.dataset.watermark || '' : '';
+    }
+
     function eventsUrlForConnection() {
-        const captureIds = captureIdsForCatchup();
-        if (captureIds.length === 0) return '/events';
         const params = new URLSearchParams();
-        params.set('capture_ids', captureIds.join(','));
-        return '/events?' + params.toString();
+        const captureIds = captureIdsForCatchup();
+        if (captureIds.length > 0) {
+            params.set('capture_ids', captureIds.join(','));
+        }
+        const watermark = renderedWatermark();
+        if (watermark) {
+            params.set('watermark', watermark);
+        }
+        const query = params.toString();
+        return query ? '/events?' + query : '/events';
+    }
+
+    // A user_watermark frame means the page predates the server's state. Equality is
+    // the dedupe: an upload reloads the feed itself, and its frame arrives with
+    // the token that reload just rendered.
+    // The watermark is user state; the feed is simply the only surface that
+    // renders it today, so that is what a change re-renders.
+    function handleWatermarkChange() {
+        // Reloading now would replace the card around the caret and discard an
+        // unsaved note; the next reconnect retries.
+        if (isFeedEditorFocused()) return;
+        if (document.body && document.body.dataset.feedContentMode === 'archived') {
+            window.location.reload();
+            return;
+        }
+        reloadFeedFrame();
+    }
+
+    function isFeedEditorFocused() {
+        const active = document.activeElement;
+        if (!active) return false;
+        if (active.tagName !== 'TEXTAREA' && active.tagName !== 'INPUT') return false;
+        const feed = document.getElementById('card-feed');
+        return !!(feed && feed.contains(active));
     }
 
     const activeWindowMs = 2 * 60 * 1000; // Close SSE after 2 min without input
@@ -233,7 +271,7 @@ function setupTaskStatusEvents() {
             lastHeartbeatAt = Date.now();
             armHeartbeatTimeout(currentSource);
         });
-        currentSource.addEventListener('task-status', function (event) {
+        currentSource.addEventListener('task_status', function (event) {
             if (source !== currentSource) return;
             let update;
             try {
@@ -243,6 +281,20 @@ function setupTaskStatusEvents() {
                 return;
             }
             dispatchTaskStatus(update);
+        });
+        currentSource.addEventListener('user_watermark', function (event) {
+            if (source !== currentSource) return;
+            let update;
+            try {
+                update = JSON.parse(event.data);
+            } catch (_error) {
+                console.error('Ignoring malformed Dreamscroll SSE payload.');
+                return;
+            }
+            const watermark = update && update.payload ? update.payload.watermark : null;
+            if (typeof watermark !== 'string' || watermark.length === 0) return;
+            if (watermark === renderedWatermark()) return;
+            handleWatermarkChange();
         });
         currentSource.onerror = function () {
             if (source !== currentSource) return;

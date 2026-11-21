@@ -1,15 +1,52 @@
 use chrono::{DateTime, Utc};
-use serde::{Deserialize, Serialize};
+use serde::{Deserialize, Deserializer, Serialize, Serializer};
 
 use crate::model;
 use crate::task::{TaskRunStatus, timing::TaskTimingEstimate};
 
 pub const CURRENT_SCHEMA_VERSION: u8 = 4;
 
-#[derive(Clone, Debug, Deserialize, Eq, PartialEq, Serialize)]
-#[serde(rename_all = "snake_case")]
+#[derive(Clone, Debug, Eq, PartialEq)]
 pub enum ServerEventKind {
     TaskStatus,
+    /// The user's state watermark, sent as a reading: compare it with the token
+    /// you rendered. No comparison of its own — the client owns equality.
+    UserWatermark,
+}
+
+impl ServerEventKind {
+    /// The one wire word for this kind. It is used verbatim as both the JSON
+    /// `event_type` and the SSE frame name, so a kind is spelled exactly once.
+    pub fn as_str(&self) -> &'static str {
+        match self {
+            Self::TaskStatus => "task_status",
+            Self::UserWatermark => "user_watermark",
+        }
+    }
+
+    pub fn from_wire(word: &str) -> Option<Self> {
+        match word {
+            "task_status" => Some(Self::TaskStatus),
+            "user_watermark" => Some(Self::UserWatermark),
+            _ => None,
+        }
+    }
+}
+
+// Hand-written rather than `derive(rename_all)`: the derive would be a second
+// spelling that `as_str` could silently disagree with.
+impl Serialize for ServerEventKind {
+    fn serialize<S: Serializer>(&self, serializer: S) -> Result<S::Ok, S::Error> {
+        serializer.serialize_str(self.as_str())
+    }
+}
+
+impl<'de> Deserialize<'de> for ServerEventKind {
+    fn deserialize<D: Deserializer<'de>>(deserializer: D) -> Result<Self, D::Error> {
+        let word = String::deserialize(deserializer)?;
+        Self::from_wire(&word)
+            .ok_or_else(|| serde::de::Error::custom(format!("unknown server event kind {word:?}")))
+    }
 }
 
 /// Base container for all server events streamed to clients via SSE
@@ -64,6 +101,54 @@ pub struct TaskStatusPayload {
     /// Client-facing processing estimate carried by the event.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub estimated_duration_ms_p50: Option<i64>,
+}
+
+/// A user's state advanced: what the page rendered no longer matches the current
+/// watermark. A hint to re-fetch, never a source of truth.
+pub type WatermarkUpdate = ServerEventEnvelope<WatermarkPayload>;
+
+#[derive(Clone, Debug, Deserialize, Eq, PartialEq, Serialize)]
+pub struct WatermarkPayload {
+    /// Opaque token; only string equality is meaningful.
+    pub watermark: String,
+}
+
+impl WatermarkUpdate {
+    /// `entity_type = "user"`: the event is about the recipient's whole feed, not
+    /// one entity. The envelope's entity fields are required, so the user stands in.
+    pub fn from_user(user_id: i32, watermark: impl Into<String>, timestamp: DateTime<Utc>) -> Self {
+        let mut event = ServerEventEnvelope::new(
+            ServerEventKind::UserWatermark,
+            timestamp,
+            "user",
+            user_id,
+            WatermarkPayload {
+                watermark: watermark.into(),
+            },
+        );
+        event.entity_owner_id = Some(user_id);
+        event
+    }
+}
+
+/// Everything a stream can carry besides a heartbeat.
+///
+/// The union is what lets one `LISTEN` fanout and one broadcast channel serve
+/// several event kinds; routing always goes through [`Self::owner_id`].
+#[derive(Clone, Debug, Eq, PartialEq)]
+pub enum ServerEvent {
+    TaskStatus(TaskStatusUpdate),
+    UserWatermark(WatermarkUpdate),
+}
+
+impl ServerEvent {
+    /// The user whose streams receive this event.
+    pub fn owner_id(&self) -> Option<i32> {
+        match self {
+            Self::TaskStatus(update) => update.entity_owner_id,
+            Self::UserWatermark(update) => update.entity_owner_id,
+        }
+    }
 }
 
 impl ServerEventEnvelope<TaskStatusPayload> {
@@ -146,5 +231,21 @@ mod tests {
         assert_eq!(update.entity_id, 91);
         assert_eq!(update.payload.status, TaskRunStatus::CompleteSuccess);
         assert_eq!(update.event_type, ServerEventKind::TaskStatus);
+    }
+
+    #[test]
+    fn watermark_update_has_stable_wire_shape_and_routing_owner() {
+        let update = WatermarkUpdate::from_user(7, "810.806.13", timestamp());
+
+        assert_eq!(
+            serde_json::to_string(&update).unwrap(),
+            r#"{"schema_version":4,"event_type":"user_watermark","timestamp":"2026-09-21T18:42:10Z","entity_type":"user","entity_id":7,"entity_owner_id":7,"payload":{"watermark":"810.806.13"}}"#,
+        );
+        assert_eq!(update.entity_owner_id, Some(7));
+        assert_eq!(
+            ServerEvent::UserWatermark(update).owner_id(),
+            Some(7),
+            "feed changes route by the user whose feed advanced"
+        );
     }
 }

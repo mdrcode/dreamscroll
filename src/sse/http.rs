@@ -2,7 +2,7 @@
 //!
 //! [`super`] models what the server announces and how an announcement reaches a
 //! process; this module turns that into the frames a browser receives over HTTP:
-//! the `task-status`/`heartbeat` frame names, heartbeat cadence, stream lifetime,
+//! the `task_status`/`user_watermark`/`heartbeat` frame names, heartbeat cadence, stream lifetime,
 //! and shutdown.
 
 use std::time::Duration;
@@ -11,24 +11,33 @@ use axum::response::sse;
 use futures_util::{Stream, StreamExt, stream};
 use tokio::sync::{broadcast, watch};
 
-use super::TaskStatusUpdate;
+use super::{ServerEvent, ServerEventEnvelope, TaskStatusUpdate, WatermarkUpdate};
 
 /// One frame of the HTTP SSE stream: a payload or a liveness tick.
 ///
-/// Axum's `Event` cannot express "this frame is a heartbeat rather than a task
-/// status", so the stream vocabulary lives here, next to the framing.
+/// Axum's `Event` cannot express "this frame is a liveness tick rather than an
+/// event payload", so the stream vocabulary lives here, next to the framing.
 #[derive(Debug, Eq, PartialEq)]
 pub enum HttpStreamItem {
     Heartbeat,
     TaskStatus(TaskStatusUpdate),
+    UserWatermark(WatermarkUpdate),
+}
+
+impl From<ServerEvent> for HttpStreamItem {
+    fn from(event: ServerEvent) -> Self {
+        match event {
+            ServerEvent::TaskStatus(update) => Self::TaskStatus(update),
+            ServerEvent::UserWatermark(update) => Self::UserWatermark(update),
+        }
+    }
 }
 
 impl From<HttpStreamItem> for sse::Event {
     fn from(item: HttpStreamItem) -> Self {
         match item {
-            HttpStreamItem::TaskStatus(update) => sse::Event::default()
-                .event("task-status")
-                .data(filtered_json(&update)),
+            HttpStreamItem::TaskStatus(update) => sse_event_frame(&update),
+            HttpStreamItem::UserWatermark(update) => sse_event_frame(&update),
             // Axum omits empty data fields, and EventSource does not dispatch
             // data-less events.
             HttpStreamItem::Heartbeat => sse::Event::default().event("heartbeat").data("1"),
@@ -36,24 +45,38 @@ impl From<HttpStreamItem> for sse::Event {
     }
 }
 
+/// One envelope frame. The frame name is the kind's own wire word, so the
+/// browser's listener string and the JSON `event_type` are the same spelling.
+fn sse_event_frame<E>(envelope: &ServerEventEnvelope<E>) -> sse::Event
+where
+    E: Clone + serde::Serialize,
+{
+    sse::Event::default()
+        .event(envelope.event_type.as_str())
+        .data(sse_filtered_payload(envelope))
+}
+
 /// The SSE payload: the same envelope minus the routing-only `entity_owner_id`.
 ///
 /// One `Serialize` impl serves two destinations, and only `pg_notify` needs the
 /// owner (to route across instances). Serde attributes are per type, so the field
 /// is cleared here and `skip_serializing_if` omits it.
-fn filtered_json(update: &TaskStatusUpdate) -> String {
-    let mut filtered = update.clone();
+fn sse_filtered_payload<E>(envelope: &ServerEventEnvelope<E>) -> String
+where
+    E: Clone + serde::Serialize,
+{
+    let mut filtered = envelope.clone();
     filtered.entity_owner_id = None;
     serde_json::to_string(&filtered).unwrap_or_else(|error| {
-        tracing::error!(error = ?error, "Failed to serialize task-status update");
+        tracing::error!(error = ?error, "Failed to serialize server event");
         "{}".to_string()
     })
 }
 
 pub fn make_sse_stream(
     user_id: i32,
-    catchup: Option<Vec<TaskStatusUpdate>>,
-    events_rx: broadcast::Receiver<TaskStatusUpdate>,
+    initial: Vec<HttpStreamItem>,
+    events_rx: broadcast::Receiver<ServerEvent>,
     shutdown: watch::Receiver<bool>,
     deadline: tokio::time::Instant,
     heartbeat_interval: Duration,
@@ -85,9 +108,9 @@ pub fn make_sse_stream(
                         match received {
                             Ok(event) => {
                                 // Routing: this connection only carries its own user.
-                                if event.entity_owner_id == Some(user_id) {
+                                if event.owner_id() == Some(user_id) {
                                     return Some((
-                                        HttpStreamItem::TaskStatus(event),
+                                        event.into(),
                                         (events_rx, user_id, shutdown, deadline, next_heartbeat),
                                     ));
                                 }
@@ -110,13 +133,7 @@ pub fn make_sse_stream(
             }
         },
     );
-    let catchup_events = stream::iter(
-        catchup
-            .into_iter()
-            .flatten()
-            .map(HttpStreamItem::TaskStatus),
-    );
-    catchup_events.chain(live_events)
+    stream::iter(initial).chain(live_events)
 }
 
 #[cfg(test)]
@@ -138,7 +155,7 @@ mod tests {
         let (_shutdown_sender, shutdown_receiver) = watch::channel(false);
         let mut events = Box::pin(make_sse_stream(
             7,
-            Some(vec![catchup.clone()]),
+            vec![HttpStreamItem::TaskStatus(catchup.clone())],
             receiver,
             shutdown_receiver,
             tokio::time::Instant::now() + Duration::from_secs(10),
@@ -156,7 +173,11 @@ mod tests {
 
         // Live delivery is user-wide, not limited to the initial entity IDs.
         sender
-            .send(task_status_event(7, 999, TaskRunStatus::CompleteSuccess))
+            .send(ServerEvent::TaskStatus(task_status_event(
+                7,
+                999,
+                TaskRunStatus::CompleteSuccess,
+            )))
             .unwrap();
         let live = tokio::time::timeout(Duration::from_secs(1), events.next())
             .await
@@ -175,7 +196,7 @@ mod tests {
         let (_shutdown_sender, shutdown_receiver) = watch::channel(false);
         let mut events = Box::pin(make_sse_stream(
             7,
-            None,
+            Vec::new(),
             receiver,
             shutdown_receiver,
             tokio::time::Instant::now() + Duration::from_secs(10),
@@ -183,10 +204,18 @@ mod tests {
         ));
 
         sender
-            .send(task_status_event(8, 43, TaskRunStatus::InProgress))
+            .send(ServerEvent::TaskStatus(task_status_event(
+                8,
+                43,
+                TaskRunStatus::InProgress,
+            )))
             .unwrap();
         sender
-            .send(task_status_event(7, 44, TaskRunStatus::InProgress))
+            .send(ServerEvent::TaskStatus(task_status_event(
+                7,
+                44,
+                TaskRunStatus::InProgress,
+            )))
             .unwrap();
 
         let item = tokio::time::timeout(Duration::from_secs(1), events.next())
@@ -209,15 +238,23 @@ mod tests {
         // Overflow the one-slot buffer before the stream polls: the receiver
         // reports `Lagged` and a dropped terminal status could strand the UI.
         sender
-            .send(task_status_event(7, 42, TaskRunStatus::InProgress))
+            .send(ServerEvent::TaskStatus(task_status_event(
+                7,
+                42,
+                TaskRunStatus::InProgress,
+            )))
             .unwrap();
         sender
-            .send(task_status_event(7, 42, TaskRunStatus::CompleteSuccess))
+            .send(ServerEvent::TaskStatus(task_status_event(
+                7,
+                42,
+                TaskRunStatus::CompleteSuccess,
+            )))
             .unwrap();
 
         let mut events = Box::pin(make_sse_stream(
             7,
-            None,
+            Vec::new(),
             receiver,
             shutdown_receiver,
             tokio::time::Instant::now() + Duration::from_secs(10),
@@ -238,7 +275,7 @@ mod tests {
         let (shutdown_sender, shutdown_receiver) = watch::channel(false);
         let mut events = Box::pin(make_sse_stream(
             7,
-            None,
+            Vec::new(),
             receiver,
             shutdown_receiver,
             tokio::time::Instant::now() + Duration::from_secs(10),
@@ -260,7 +297,7 @@ mod tests {
         let (_shutdown_sender, shutdown_receiver) = watch::channel(false);
         let mut events = Box::pin(make_sse_stream(
             7,
-            None,
+            Vec::new(),
             receiver,
             shutdown_receiver,
             tokio::time::Instant::now() + Duration::from_secs(10),
@@ -288,7 +325,7 @@ mod tests {
 
         let update = task_status_event(77, 42, TaskRunStatus::InProgress);
         let frame = render_frame(HttpStreamItem::TaskStatus(update)).await;
-        assert!(frame.lines().any(|line| line == "event: task-status"));
+        assert!(frame.lines().any(|line| line == "event: task_status"));
         let data = frame
             .lines()
             .find_map(|line| line.strip_prefix("data: "))
@@ -300,6 +337,56 @@ mod tests {
             payload.get("entity_owner_id").is_none(),
             "the routing-only owner is not part of the browser payload"
         );
+
+        let update = WatermarkUpdate::from_user(77, "810.806.13", Utc::now());
+        let frame = render_frame(HttpStreamItem::UserWatermark(update)).await;
+        assert!(frame.lines().any(|line| line == "event: user_watermark"));
+        let data = frame
+            .lines()
+            .find_map(|line| line.strip_prefix("data: "))
+            .expect("user watermark frame carries a data field");
+        let payload: serde_json::Value = serde_json::from_str(data).unwrap();
+        assert_eq!(payload["event_type"], "user_watermark");
+        assert_eq!(payload["payload"]["watermark"], "810.806.13");
+        assert!(payload.get("entity_owner_id").is_none());
+    }
+
+    #[tokio::test]
+    async fn user_watermarks_are_forwarded_only_to_their_owner() {
+        let (sender, receiver) = broadcast::channel(8);
+        let (_shutdown_sender, shutdown_receiver) = watch::channel(false);
+        let mut events = Box::pin(make_sse_stream(
+            7,
+            Vec::new(),
+            receiver,
+            shutdown_receiver,
+            tokio::time::Instant::now() + Duration::from_secs(10),
+            Duration::from_secs(20),
+        ));
+
+        sender
+            .send(ServerEvent::UserWatermark(WatermarkUpdate::from_user(
+                8,
+                "1.1.0",
+                Utc::now(),
+            )))
+            .unwrap();
+        sender
+            .send(ServerEvent::UserWatermark(WatermarkUpdate::from_user(
+                7,
+                "2.1.0",
+                Utc::now(),
+            )))
+            .unwrap();
+
+        let item = tokio::time::timeout(Duration::from_secs(1), events.next())
+            .await
+            .expect("the recipient's watermark should arrive")
+            .unwrap();
+        let HttpStreamItem::UserWatermark(update) = item else {
+            panic!("expected a user watermark frame");
+        };
+        assert_eq!(update.payload.watermark, "2.1.0");
     }
 
     async fn render_frame(item: HttpStreamItem) -> String {
@@ -322,7 +409,7 @@ mod tests {
         let deadline = tokio::time::Instant::now() + Duration::from_millis(20);
         let mut events = Box::pin(make_sse_stream(
             7,
-            None,
+            Vec::new(),
             receiver,
             shutdown_receiver,
             deadline,

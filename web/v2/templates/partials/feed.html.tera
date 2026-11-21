@@ -1,3 +1,5 @@
+<span id="user-watermark" data-watermark="{{ watermark | default(value="") }}" hidden></span>
+
 {% if cards | length == 0 %}
 <div class="empty-state">{{ feed_empty_message | default(value="No cards to show.") }}</div>
 {% endif %}

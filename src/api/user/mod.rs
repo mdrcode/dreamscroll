@@ -1,5 +1,8 @@
 pub mod client;
 
+mod watermark;
+pub use watermark::{UserWatermark, Watermark};
+
 mod get_capture;
 pub use get_capture::*;
 

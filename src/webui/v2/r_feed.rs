@@ -37,11 +37,19 @@ async fn make_context(
     query: &ContentSpec,
 ) -> Result<Context, api::ApiError> {
     let page_snapshot_at = state.current_db_timestamp().await?;
+    // Before the cards: a capture committing in between costs one extra refresh
+    // instead of being reported as already seen.
+    let watermark = state
+        .user_api
+        .watermark()
+        .current(context_user.user_id())
+        .await?;
     let cards = render_content(&state.user_api, context_user, query).await?;
 
     let mut context = state.template_context();
     context.insert("page_kind", &"feed");
     context.insert("page_snapshot_at", &page_snapshot_at);
+    context.insert("watermark", &watermark.token);
     context.insert("cards", &cards);
     Ok(context)
 }

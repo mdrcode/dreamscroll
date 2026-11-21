@@ -36,7 +36,7 @@ impl ServerEventListener {
     /// version, malformed); only a transport failure is returned, because that is
     /// what ends the fan-out. SQLx 0.9 reconnects after intermittent connection
     /// loss on its own.
-    pub async fn recv(&mut self) -> anyhow::Result<Option<TaskStatusUpdate>> {
+    pub async fn recv(&mut self) -> anyhow::Result<Option<ServerEvent>> {
         let notification = self
             .listener
             .recv()
@@ -56,7 +56,7 @@ impl ServerEventListener {
 pub fn spawn_local_fanout(
     mut listener: ServerEventListener,
     mut shutdown: watch::Receiver<bool>,
-) -> broadcast::Sender<TaskStatusUpdate> {
+) -> broadcast::Sender<ServerEvent> {
     let (sender, _) = broadcast::channel(128); // TODO where did 128 come from?
     let task_sender = sender.clone();
 
@@ -94,7 +94,7 @@ pub fn spawn_local_fanout(
 /// A bad payload must never stop the fan-out: skipping keeps live updates working,
 /// and a `schema_version` bump during a rolling deploy would otherwise kill the
 /// listener on every instance still running the previous build.
-fn decode_server_event(payload: &str) -> Option<TaskStatusUpdate> {
+fn decode_server_event(payload: &str) -> Option<ServerEvent> {
     let value: Value = match serde_json::from_str(payload) {
         Ok(value) => value,
         Err(error) => {
@@ -132,7 +132,12 @@ fn decode_server_event(payload: &str) -> Option<TaskStatusUpdate> {
     // Matching the enum turns a new kind into a compile error here rather than a
     // notification that is silently dropped.
     match kind {
-        ServerEventKind::TaskStatus => decode_task_status_update(value),
+        ServerEventKind::TaskStatus => {
+            decode_task_status_update(value).map(ServerEvent::TaskStatus)
+        }
+        ServerEventKind::UserWatermark => {
+            decode_watermark_update(value).map(ServerEvent::UserWatermark)
+        }
     }
 }
 
@@ -157,6 +162,28 @@ fn decode_task_status_update(value: Value) -> Option<TaskStatusUpdate> {
     Some(event)
 }
 
+/// Decode the `user_watermark` body of an envelope that already passed the version
+/// and kind gates.
+fn decode_watermark_update(value: Value) -> Option<WatermarkUpdate> {
+    let event: WatermarkUpdate = match serde_json::from_value(value) {
+        Ok(event) => event,
+        Err(error) => {
+            tracing::warn!(error = ?error, "Skipping malformed user-watermark event");
+            return None;
+        }
+    };
+    if !event.entity_owner_id.is_some_and(|owner_id| owner_id > 0) {
+        tracing::warn!("Skipping user-watermark event without an entity owner");
+        return None;
+    }
+    if event.payload.watermark.is_empty() {
+        tracing::warn!("Skipping user-watermark event with an empty watermark");
+        return None;
+    }
+
+    Some(event)
+}
+
 #[cfg(test)]
 mod tests {
     use std::time::Duration;
@@ -169,8 +196,21 @@ mod tests {
 
     #[test]
     fn decodes_task_status_event() {
-        let event = decode_server_event(TASK_STATUS).expect("task-status payload should decode");
+        let Some(ServerEvent::TaskStatus(event)) = decode_server_event(TASK_STATUS) else {
+            panic!("task-status payload should decode as a task status");
+        };
         assert_eq!(event.payload.run_id, "b91a7c4f-7e8a-4bf8-9a76-c81e258ec113");
+        assert_eq!(event.entity_owner_id, Some(7));
+    }
+
+    #[test]
+    fn decodes_user_watermark_event() {
+        let payload = r#"{"schema_version":4,"event_type":"user_watermark","timestamp":"2026-09-21T18:42:10Z","entity_type":"user","entity_id":7,"entity_owner_id":7,"payload":{"watermark":"810.806.13"}}"#;
+
+        let Some(ServerEvent::UserWatermark(event)) = decode_server_event(payload) else {
+            panic!("user-watermark payload should decode as a user watermark");
+        };
+        assert_eq!(event.payload.watermark, "810.806.13");
         assert_eq!(event.entity_owner_id, Some(7));
     }
 
@@ -249,29 +289,30 @@ mod tests {
             ..task_status.clone()
         };
         notifier
-            .notify(&from_a_newer_build)
+            .publish(&ServerEvent::TaskStatus(from_a_newer_build))
             .await
             .expect("unsupported notification should publish");
 
         notifier
-            .notify(&task_status)
+            .publish(&ServerEvent::TaskStatus(task_status.clone()))
             .await
             .expect("task status notification should publish");
 
         let received = receive_matching_entity(&mut receiver, event_id).await;
-        assert_eq!(received, task_status);
+        assert_eq!(received, ServerEvent::TaskStatus(task_status));
 
         shutdown_tx.send(true).expect("fanout is still subscribed");
     }
 
     async fn receive_matching_entity(
-        receiver: &mut broadcast::Receiver<TaskStatusUpdate>,
+        receiver: &mut broadcast::Receiver<ServerEvent>,
         entity_id: i32,
-    ) -> TaskStatusUpdate {
+    ) -> ServerEvent {
         tokio::time::timeout(Duration::from_secs(5), async {
             loop {
                 let event = receiver.recv().await.expect("fanout should remain open");
-                if event.entity_id == entity_id {
+                if matches!(&event, ServerEvent::TaskStatus(update) if update.entity_id == entity_id)
+                {
                     return event;
                 }
             }
