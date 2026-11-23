@@ -25,6 +25,7 @@ VERDICTS = {
     498: ("clear improvement", "Keep v2."),
     504: ("clear improvement", "Keep v2."),
     538: ("clear improvement", "Keep v2."),
+    541: ("clear improvement", "Keep v2; the exact image record plus origin/debate essays is the right stack."),
 }
 
 
