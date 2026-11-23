@@ -1,6 +1,6 @@
 # illumination: one image, one structured reading
 
-Status: v2, prompt `capture_illumination_v2.4`. Implemented in `v2/`; called only through
+Status: v2, prompt `capture_illumination_v2.5`. Implemented in `v2/`; called only through
 `logic::illuminate::exec` on the illumination worker.
 
 Provider behavior — endpoints, `store`, retention, the output-token ceiling, and thought-summary
