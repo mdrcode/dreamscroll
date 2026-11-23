@@ -30,6 +30,7 @@ VERDICTS = {
     714: ("regression", "Restore the Home Economics Substack and Sunderji interview; drop Atlas and the generic Whole Foods background."),
     728: ("borderline", "Keep NPG or Art Fund, not both; prefer an actual portrait gallery if available."),
     730: ("clear improvement", "Keep v2; free paper plus gravity-model context and optional narrative."),
+    742: ("improvement", "Keep v2; it explains the urban/archaeological contrast better than the single-monument stack."),
 }
 
 
