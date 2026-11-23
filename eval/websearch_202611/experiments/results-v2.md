@@ -60,8 +60,12 @@ choices, not copying the curated stack.
 
 ## Remaining failure
 
-**402** still has `roykuhlman.com` as a cover-year archive. The title is legible, so the no-opaque rule
-did not remove it. The missing rule is exact-object specificity:
+**402 is a regression.** v2 removed John Pistelli's reader-facing review and replaced it with
+`roykuhlman.com`'s 1956 cover-year gallery, which is still not the exact Evergreen jacket. The
+warning admits the object is not itemized. v2 gained Post45/PRINT context and a Gutenberg text, but
+lost the honest review and kept the opaque archive.
+
+The missing rule is exact-object specificity:
 
 > For a specific artwork/cover/image, prefer a page showing that exact object. Do not use a
 > year/catalogue/portfolio index unless the capture is about the collection or designer. If the exact
