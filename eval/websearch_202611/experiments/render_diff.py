@@ -54,6 +54,7 @@ VERDICTS = {
     792: ("clear improvement", "Keep v2; thesis legend and later assessment complete the full-text and philosophical core."),
     794: ("improvement", "v2 swaps a second Ferrara interview for a critic's filmography tour, balancing creator and critic."),
     795: ("improvement", "v2 swaps a Vimeo upload for Kinolab's archived close-viewing clip of the same scene."),
+    796: ("clear improvement", "Keep v2; illustrator, archive, critical reading, tradition, and original-canvas provenance."),
 }
 
 
