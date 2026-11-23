@@ -37,6 +37,38 @@ directly:
   --exclude-domains facebook.com
 ```
 
+## Full run
+
+50 captures, 3 queries each, advanced + basic, 20 results per query:
+
+```bash
+CAPTURES=$(paste -sd, eval/websearch_202611/selection.txt)
+
+./eval/websearch_202611/eval_tavily_search.py \
+  --capture-ids "$CAPTURES" --queries-per-capture 3 --depth advanced --max-results 20 \
+  --exclude-domains facebook.com \
+  --out /tmp/websearch-advanced.md \
+  --jsonl-out eval/websearch_202611/tavily/runs/advanced.jsonl
+
+./eval/websearch_202611/eval_tavily_search.py \
+  --capture-ids "$CAPTURES" --queries-per-capture 3 --depth basic --max-results 20 \
+  --exclude-domains facebook.com \
+  --out /tmp/websearch-basic.md \
+  --jsonl-out eval/websearch_202611/tavily/runs/basic.jsonl
+
+./eval/websearch_202611/render_capture.py \
+  --run advanced=eval/websearch_202611/tavily/runs/advanced.jsonl \
+  --run basic=eval/websearch_202611/tavily/runs/basic.jsonl \
+  --exclude-captures 799,801,802,803,804,805,806,807,808,809,810 \
+  --out-dir eval/websearch_202611/tavily
+```
+
+300 requests total, 450 Tavily credits (~$3.60 PAYG), up to 6,000 result rows. Smoke runs use
+`advanced-smoke.jsonl` / `basic-smoke.jsonl`; do not include those in the full render.
+
+Known stale illumination: **815** is labeled fabricated in its illumination, but the event is real
+and post-cutoff. That is the freshness failure the capture is meant to test.
+
 ## Method
 
 | | |
