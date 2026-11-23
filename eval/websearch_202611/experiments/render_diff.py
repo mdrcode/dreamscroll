@@ -59,7 +59,7 @@ VERDICTS = {
     798: ("equivalent", "v2 preserves a balanced v1 stack: record, moment, review, performance, cast memory."),
     800: ("improvement", "v2 adds letter-writing context and biography; drops a tangential Google joke."),
     811: ("clear improvement", "Keep v2; the non-player fact and credited scan archive are exactly what the capture needs."),
-    815: ("excluded", "Stale illumination: v2 follows the reporting correctly. Re-evaluate after prompt v2.5."),
+    815: ("improvement", "v2 trades Verge/Yahoo for NBC and a video account; the official release and BBC remain."),
 }
 
 

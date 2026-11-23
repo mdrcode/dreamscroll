@@ -34,15 +34,13 @@ All 50 captures reviewed.
 | verdict | count |
 | --- | ---: |
 | clear improvement | 30 |
-| improvement | 7 |
+| improvement | 8 |
 | equivalent | 4 |
 | borderline | 5 |
 | regression | 3 |
-| excluded — stale illumination | 1 |
 
-Positive (clear improvement + improvement): **37 / 49 valid**. Regressions: **402, 714, 766**.
-Borderlines: **100, 138, 350, 683, 728**. **815 is excluded**: its illumination cut off before the
-event and called real reporting fabricated, so it is an upstream failure, not a synthesis result.
+Positive (clear improvement + improvement): **38 / 50**. Regressions: **402, 714, 766**.
+Borderlines: **100, 138, 350, 683, 728**.
 
 The synthesis failures cluster into two prompt-level rules:
 
@@ -65,7 +63,7 @@ The synthesis failures cluster into two prompt-level rules:
 | 778 | Google Developers Blog restored; arXiv, Unsloth, YouTube, MindStudio. |
 | 800 | Claim dedupe worked: no Crime Reads + Gizmodo duplicate stack; archive and documentary added. |
 | 811 | Flickr archive restored; Nintendo Life, Cook and Becker, YouTube. |
-| 815 | Excluded: stale illumination called the real event fabricated; conflict recorded in `warnings`. |
+| 815 | Re-illuminated with v2.5; Tavily and both syntheses regenerated. v2 uses NBC, the NVIDIA release, Wikipedia, BBC, and YouTube. |
 
 ## Borderline cases
 
@@ -102,12 +100,6 @@ analysis is the point of the capture; restore those two cards.
 **766 is also a regression.** v2 replaces the specific "Destroy All Software With Gary Bernhardt"
 talk with the site homepage, and the Pragmatic Engineer firsthand account with a Black Duck vendor
 blog. For a specific parody, the specific talk and practitioner account are the point.
-
-**815 is excluded, not a synthesis regression.** Its illumination predates the news story and
-labels a real, post-cutoff event as fabricated. v2 correctly follows the reporting and records the
-conflict. The fix is upstream: illumination prompt `capture_illumination_v2.5` now requires a dated
-claim near or after the model's cutoff to be attributed and caveated, not asserted as fact or
-called mock. Re-evaluate 815 only after regenerating its illumination.
 
 The missing synthesis rule is exact-object specificity:
 

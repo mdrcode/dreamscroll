@@ -37,28 +37,7 @@ MARKET = {
 WEAK = {"trip.com", "yelp.com", "zillow.com", "mapquest.com", "tripadvisor.com"}
 OFFICIAL_EXTRA = {
     "cousteau.org", "charlesdowding.co.uk", "eamesfoundation.org", "eamesoffice.com",
-    "knoll.com", "nationaltrust.org.uk", "nvidianews.nvidia.com",
-}
-
-# The 815 illumination is stale; use the real event and lead with the primary/current sources.
-OVERRIDES = {
-    815: {
-        "title": "NVIDIA's board reinstates Jensen Huang as CEO",
-        "summary": (
-            "NVIDIA's board reinstated Jensen Huang as President, CEO, and board director on "
-            "November 23, 2026, less than two weeks after he resigned. The official announcement "
-            "and coverage below cover the event and its governance context."
-        ),
-    }
-}
-CURATED = {
-    815: [
-        "nvidianews.nvidia.com/news/nvidia-board-reinstates",
-        "observer.com/2026/11/",
-        "nytimes.com/2026/11/10/",
-        "marfapublicradio.org/2026-11-23/",
-        "sec.gov/Archives/edgar/data/1045810/000104581026000021/",
-    ]
+    "knoll.com", "nationaltrust.org.uk",
 }
 
 # Second pass for captures called out in the human audit.
@@ -419,15 +398,13 @@ def main():
         if second_pass and cid not in CURATED2:
             continue
         created, summary = captures.get(cid, ("", ""))
-        override = OVERRIDES.get(cid, {})
-        summary = override.get("summary", summary)
         created_date = dt.date.fromisoformat(created) if created else None
         fresh_month = None
         if created_date and (dt.date.today() - created_date).days <= 30:
             fresh_month = f"{created_date.year}/{created_date.month:02d}"
-        curated = CURATED2.get(cid) if second_pass else CURATED.get(cid)
+        curated = CURATED2.get(cid) if second_pass else None
         chosen = pick(adv[cid] + bas[cid], summary, fresh_month, curated)
-        title = override.get("title") or clean(summary, 110) or f"Capture {cid}"
+        title = clean(summary, 110) or f"Capture {cid}"
         lines = [
             f"# {title}",
             "",

@@ -15,8 +15,7 @@ does it return results worth saving, not just results that mention the subject?
 | advanced | 150 | 2,910 | 0 | 0 | 0 | 36 |
 | basic | 150 | 2,994 | 0 | 0 | 0 | 3 |
 
-815 freshness verified in both depths: Observer, Marfa Public Radio, and NVIDIA Newsroom all
-surfaced the reinstatement. See [`analysis.md`](analysis.md) for the URL/domain comparison and
+See [`analysis.md`](analysis.md) for the URL/domain comparison and
 [`quality-review.md`](quality-review.md) for the capture-by-capture quality review and
 [`incremental-queries.md`](incremental-queries.md) for the value of Q2/Q3. The findings below are
 from earlier smaller passes; this 50-capture run is the current data set.
@@ -95,11 +94,6 @@ Each depth writes a progress sidecar (`completed`, `total`, `percent`, `results`
 jq . eval/websearch_202611/tavily/runs/advanced-progress.json
 ```
 
-Known stale illumination: **815** is labeled fabricated in its illumination, but the event is real
-and post-cutoff. That is the freshness failure the capture is meant to test. Illumination prompt
-`capture_illumination_v2.5` now requires dated post-cutoff claims to be attributed and caveated;
-regenerate 815's illumination before using it to score synthesis.
-
 ## Prototype user view
 
 Each capture folder has `synthesis1.md`: the first user-facing card stack prototype, selecting five
@@ -111,8 +105,7 @@ out in the human audit; see [`synthesis-review.md`](synthesis-review.md).
 ./eval/websearch_202611/prototype_synthesis.py --mode synthesis2
 ```
 
-The generated files are local and gitignored. 815 is manually overridden because its illumination is
-stale and calls the real event fabricated.
+The generated files are local and gitignored.
 
 ## Method
 
