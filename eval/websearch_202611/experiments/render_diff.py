@@ -68,7 +68,9 @@ def main():
             "",
         ]
         if v2.get("warnings"):
-            lines += ["**Warnings:** " + " ".join(v2["warnings"]), ""]
+            lines += ["## Warnings", ""]
+            lines += [f"- {warning}" for warning in v2["warnings"]]
+            lines += [""]
         lines += [
             "## Diff",
             "",
