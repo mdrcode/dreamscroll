@@ -36,6 +36,7 @@ VERDICTS = {
     758: ("clear improvement", "Keep v2; it focuses on the specific Schridde campaign and artist instead of general Googie explainers."),
     762: ("equivalent", "v2 preserves a strong v1 stack: full text, reception, translation, theology, plot."),
     764: ("clear improvement", "Keep v2; channel plus first-party guide, neutral overview, and RHS caveats beat a single video."),
+    766: ("regression", "Restore the specific Bernhardt talk and Pragmatic Engineer; drop Black Duck and the site homepage."),
 }
 
 

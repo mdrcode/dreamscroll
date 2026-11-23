@@ -75,6 +75,10 @@ lost the honest review and kept the opaque archive.
 replaces them with generic Whole Foods background and an Atlas site-selection post. The author's own
 analysis is the point of the capture; restore those two cards.
 
+**766 is also a regression.** v2 replaces the specific "Destroy All Software With Gary Bernhardt"
+talk with the site homepage, and the Pragmatic Engineer firsthand account with a Black Duck vendor
+blog. For a specific parody, the specific talk and practitioner account are the point.
+
 The missing rule is exact-object specificity:
 
 > For a specific artwork/cover/image, prefer a page showing that exact object. Do not use a
