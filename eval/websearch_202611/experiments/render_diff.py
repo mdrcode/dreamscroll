@@ -47,6 +47,7 @@ VERDICTS = {
     779: ("clear improvement", "Keep v2; the Teich dating guide lets a reader handle the object itself."),
     780: ("clear improvement", "Keep v2; it names the people, gives the founding account, and adds original TV footage."),
     781: ("improvement", "v2 is more teachable, though it loses the UChicago Law Review article."),
+    784: ("clear improvement", "Keep v2; it anchors the stack in the surviving profile page and Anderson's own account."),
 }
 
 
