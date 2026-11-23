@@ -4,8 +4,11 @@
 
 ## Retained from the first 25
 
-All except **793** (Ash Page / rural New Mexico photo). Local-history and photography coverage is
-stronger in 775, 779, and 790; 793 was a weak, ambiguous probe.
+All except **793** (Ash Page / rural New Mexico photo) and **812** (*Violent City*).
+
+- 793 was a weak, ambiguous local/photo probe; local coverage is stronger in 775, 779, and 790.
+- 812 was traded for **815**; film is already well represented (199, 683, 790, 794, 795, 798), and
+  812 was the most redundant crime-film case.
 
 ## Added
 
@@ -37,9 +40,10 @@ stronger in 775, 779, and 790; 793 was a weak, ambiguous probe.
 | 784 | Tom Anderson / Myspace | internet history, platform culture |
 | 788 | James Cameron / Deepsea Challenger | exploration, submersible engineering |
 | 792 | Kissinger Harvard thesis | intellectual history, primary text |
+| 815 | invented NVIDIA/Jensen Huang reinstatement | freshness, satire/false-claim verification, corporate governance |
 
 ## Coverage after the pass
 
 Film, art, literature, history, science/exploration, engineering/systems, AI/software, games/comics,
-architecture/design, music, economics, and lifestyle. Films remain represented but are no longer the
-dominant category.
+architecture/design, music, economics, lifestyle, and current-events/false-claim verification. Films
+remain represented but are no longer the dominant category.
