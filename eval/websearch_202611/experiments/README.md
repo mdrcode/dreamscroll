@@ -38,7 +38,9 @@ Automated checks:
 
 Human/LLM rubric (1–5):
 
-- usefulness, relevance, novelty, source-role fit, redundancy, trust/paywall handling.
+- usefulness, relevance, novelty, source-role fit, redundancy, trust/paywall handling;
+- credit high-quality blogs/YouTube that add first-hand evidence, demonstration, or interpretation,
+  and penalize reaction/SEO/aggregator content.
 
 Compare pairwise against `synthesis2` on the 19 audited captures, but label it as a **recovery**
 metric. Compare against `synthesis1` and the quality review on all 50. Freeze the prompt before any

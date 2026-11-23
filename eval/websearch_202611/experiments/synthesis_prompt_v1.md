@@ -33,8 +33,10 @@ Produce **five cards** and a one-sentence synthesis. The cards should feel like 
 6. **Narrative over record.** Metadata records (MARC, CONA, catalog entries) and marketplace/product
    pages are not next reads. Do not give them a card.
 7. **Paywall.** At most one gated/paywalled source; mark it `paywalled: true`; do not make it card 1.
-8. **YouTube/blogs are eligible.** Use them when they are the best way to hear, watch, or learn the
-   thing. Do not penalize them merely for being video/blog.
+8. **High-quality blogs and YouTube are encouraged.** Actively prefer them when they offer
+   first-hand expertise, a demonstration, an interview, original footage/images, close reading, or a
+   distinctive argument. Judge by evidence, author, originality, and depth — not by format. Avoid
+   reaction videos, SEO aggregators, listicle farms, and low-effort reposts.
 9. **No forced match.** If no candidate strongly matches the capture, say so in `warnings`; use the
    closest art-historical/contextual sources instead of pretending.
 10. **Verbatim evidence.** `snippet` must be a contiguous substring of the candidate's supplied
