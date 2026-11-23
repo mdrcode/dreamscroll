@@ -73,6 +73,15 @@ Do not add these captures to websearch eval sets without a deliberate reason:
 The eval project itself lives at
 [`eval/websearch_202611/`](../../eval/websearch_202611/README.md).
 
+## Provider domain exclusion
+
+Every websearch eval run must exclude `facebook.com` **at retrieval time**, not post-filter it.
+
+- Tavily: `exclude_domains: ["facebook.com"]`.
+- Parallel Search: `advanced_settings.source_policy.exclude_domains: ["facebook.com"]` (apex domain
+  covers subdomains; do not use `turbo` if path filters are needed).
+- If a provider cannot exclude domains, post-filter and record the deviation in the run notes.
+
 # Thinking level
 
 | file | job |
