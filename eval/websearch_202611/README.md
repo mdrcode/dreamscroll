@@ -31,6 +31,7 @@ eval/websearch_202611/
   analysis.md               advanced-vs-basic URL/domain meta-analysis
   quality-review.md         capture-by-capture quality ratings
   incremental-queries.md    value of Q2 and Q3 per depth
+  synthesis-review.md       human audit + second-pass resolutions
   eval_tavily_search.py     retrieval / JSONL
   render_capture.py         per-capture Markdown
   prototype_synthesis.py    five-card user-facing mock per capture
@@ -98,11 +99,13 @@ and post-cutoff. That is the freshness failure the capture is meant to test.
 
 ## Prototype user view
 
-Each capture folder now has `synthesis.md`: a mock of the user-facing card stack, selecting five
-strong sources across all queries and both depths.
+Each capture folder has `synthesis1.md`: the first user-facing card stack prototype, selecting five
+strong sources across all queries and both depths. `synthesis2.md` exists for the 19 captures called
+out in the human audit; see [`synthesis-review.md`](synthesis-review.md).
 
 ```bash
 ./eval/websearch_202611/prototype_synthesis.py
+./eval/websearch_202611/prototype_synthesis.py --mode synthesis2
 ```
 
 The generated files are local and gitignored. 815 is manually overridden because its illumination is
