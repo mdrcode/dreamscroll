@@ -46,6 +46,7 @@ VERDICTS = {
     778: ("clear improvement", "Keep v2; first-party edge post replaces a third-party run guide, and the model/API conflation is avoided."),
     779: ("clear improvement", "Keep v2; the Teich dating guide lets a reader handle the object itself."),
     780: ("clear improvement", "Keep v2; it names the people, gives the founding account, and adds original TV footage."),
+    781: ("improvement", "v2 is more teachable, though it loses the UChicago Law Review article."),
 }
 
 
