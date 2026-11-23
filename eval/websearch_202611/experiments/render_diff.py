@@ -41,6 +41,7 @@ VERDICTS = {
     768: ("improvement", "v2 is more coherent on dream-work and insomnia, but the painting is still unidentified and the blog is weak."),
     769: ("clear improvement", "Keep v2; it matches the 8th Division and the disembarkation image far more precisely."),
     770: ("clear improvement", "Keep v2; the Chaitin anecdote directly supports the capture, and Encyclopedia.com was redundant."),
+    774: ("clear improvement", "Keep v2; cover sequence and Wraith War context make the single-issue cover legible."),
 }
 
 
