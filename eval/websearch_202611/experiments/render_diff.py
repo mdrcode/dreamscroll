@@ -38,6 +38,7 @@ VERDICTS = {
     764: ("clear improvement", "Keep v2; channel plus first-party guide, neutral overview, and RHS caveats beat a single video."),
     766: ("regression", "Restore the specific Bernhardt talk and Pragmatic Engineer; drop Black Duck and the site homepage."),
     767: ("equivalent", "v2 preserves a strong v1 stack: tag engineering, phone detection, research gap, demo, project hub."),
+    768: ("improvement", "v2 is more coherent on dream-work and insomnia, but the painting is still unidentified and the blog is weak."),
 }
 
 
