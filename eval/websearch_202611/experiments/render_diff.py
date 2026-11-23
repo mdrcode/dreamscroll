@@ -44,6 +44,7 @@ VERDICTS = {
     774: ("clear improvement", "Keep v2; cover sequence and Wraith War context make the single-issue cover legible."),
     775: ("clear improvement", "Keep v2; same-corner photo, local streetscape essay, and the advertised concert footage close the loop."),
     778: ("clear improvement", "Keep v2; first-party edge post replaces a third-party run guide, and the model/API conflation is avoided."),
+    779: ("clear improvement", "Keep v2; the Teich dating guide lets a reader handle the object itself."),
 }
 
 
