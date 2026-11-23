@@ -85,13 +85,6 @@ def main():
             f"**v2 synthesis:** {clean(v2.get('synthesis'), 500)}",
             "",
         ]
-        verdict = VERDICTS.get(cid)
-        lines += ["## Verdict", ""]
-        if verdict:
-            label, recommendation = verdict
-            lines += [f"**{label}.** {recommendation}", ""]
-        else:
-            lines += ["Not yet reviewed.", ""]
         if v2.get("warnings"):
             lines += ["## Warnings", ""]
             lines += [f"- {warning}" for warning in v2["warnings"]]
@@ -120,7 +113,14 @@ def main():
         lines += ["## v1 stack (compact)", ""]
         for c in v1["cards"]:
             lines.append(f"- {clean(c['title'], 110)} (`{urllib.parse.urlparse(c['url']).netloc.removeprefix('www.')}`)")
-        lines += ["", f"Raw: `runs/prompt-v2/capture-{cid}.json`, `runs/prompt-v1/capture-{cid}.json`.", ""]
+        lines += ["", "## Verdict", ""]
+        verdict = VERDICTS.get(cid)
+        if verdict:
+            label, recommendation = verdict
+            lines += [f"**{label}.** {recommendation}", ""]
+        else:
+            lines += ["Not yet reviewed.", ""]
+        lines += [f"Raw: `runs/prompt-v2/capture-{cid}.json`, `runs/prompt-v1/capture-{cid}.json`.", ""]
         (out_dir / f"capture-{cid}.md").write_text("\n".join(lines))
         rows.append((cid, len(added), len(removed), len(kept), len(v2.get("warnings", []))))
 
