@@ -63,59 +63,13 @@ in place — the pair is the instrument.
 
 # Discovery provider evals
 
-Separate from the illuminator: these measure whether a search provider surfaces something worth
-saving, not whether the model can describe it.
+The websearch eval is now a project under
+[`eval/websearch_202611/`](../../eval/websearch_202611/README.md).
+It owns the scripts, raw JSONL, and per-capture sheets.
 
-| file | job |
-| --- | --- |
-| `tavily-quality-20261121.md` | quick Tavily eval on 10 local captures: first query vs first 3 queries, KEEP/MIXED/BAD ratings, source-quality findings, verdict |
-| `eval/tavily/*.jsonl` | raw rows; local, gitignored |
-| `eval/tavily/advanced/index.md` | advanced-depth per-capture index; local, gitignored |
-| `eval/tavily/basic/index.md` | basic-depth mirror of the same captures; local, gitignored |
-| `eval/tavily/{advanced,basic}/capture-*.md` | one sheet per capture: illumination, all suggested searches, every query/result; local, gitignored |
-
-Current eval set: **25 captures**. Excluded as not useful for source-quality evaluation: gradients
-801–806 and 810; Japanese landscape/photo captures 799, 807, 808, 809. Raw JSONL retains their rows.
-
-Reproduce the retrieval with `util/eval-tavily-search.py`; ratings are human judgement, not an LLM
-judge. The sample is directional, not a benchmark.
-
-```bash
-./util/eval-tavily-search.py --n 10 --queries-per-capture 3 \
-  --exclude-domains facebook.com \
-  --out /tmp/tavily-2026-11-21.md \
-  --jsonl-out eval/tavily/tavily-quality-2026-11-21.jsonl
-./util/render-tavily-eval.py \
-  --jsonl eval/tavily/tavily-quality-2026-11-21.jsonl \
-  --exclude-captures 799,801,802,803,804,805,806,807,808,809,810 \
-  --out-dir eval/tavily/advanced
-```
-
-`--exclude-domains` maps to Tavily's `exclude_domains` (max 150). Tavily applies it during
-retrieval, so it returns a different top 5 rather than a post-filtered list. The current readable
-sheets exclude `facebook.com`; the unfiltered JSONL is kept for comparison.
-
-For a recent-capture pass, add `--latest`; it selects by `created_at` instead of random sampling.
-Keep the capture sheets in the same folder and let the IDs distinguish the sets:
-
-```bash
-./util/eval-tavily-search.py --latest --n 20 --queries-per-capture 3 \
-  --exclude-domains facebook.com \
-  --out /tmp/tavily-recent-20.md \
-  --jsonl-out eval/tavily/tavily-quality-recent-20-2026-11-21.jsonl
-./util/render-tavily-eval.py \
-  --jsonl eval/tavily/tavily-quality-multiquery-no-facebook-2026-11-21.jsonl \
-           eval/tavily/tavily-quality-recent-20-2026-11-21.jsonl \
-           eval/tavily/tavily-quality-selected-2026-11-21.jsonl \
-  --exclude-captures 799,801,802,803,804,805,806,807,808,809,810 \
-  --out-dir eval/tavily/advanced
-```
-
-`eval/tavily/basic/index.md` mirrors the same 25 captures at `basic` depth. The two are **not
-subsets**: across the full 36-capture run, only 2/108 queries had identical top-5 URLs and 16 had
-zero overlap. Treat them as different retrievers, not quality tiers.
-
-Generated capture sheets contain local content and are gitignored.
+Current set: **25 captures** after excluding gradients 801–806/810 and Japanese photos
+799/807/808/809. Tavily advanced and basic are rendered side by side; raw data stays local and
+gitignored.
 
 # Thinking level
 

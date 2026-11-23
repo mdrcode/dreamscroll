@@ -6,6 +6,23 @@ captures are the user's own content; raw result sheets are local artifacts, not 
 **Question:** is Tavily good enough to be the v1 search provider for per-user discovery? Specifically:
 does it return results worth saving, not just results that mention the subject?
 
+## Layout
+
+```text
+eval/websearch_202611/
+  README.md                 this file
+  eval_tavily_search.py     retrieval / JSONL
+  render_capture.py         per-capture Markdown
+  tavily/
+    index.md                generated
+    runs/                   raw JSONL (ignored)
+    capture-<id>/
+      advanced.md
+      basic.md
+  parallel/
+    README.md               no runs yet
+```
+
 ## Method
 
 | | |
@@ -21,16 +38,24 @@ does it return results worth saving, not just results that mention the subject?
 Reproduce:
 
 ```bash
-./util/eval-tavily-search.py --n 10 --queries-per-capture 1 --depth advanced \
+./eval/websearch_202611/eval_tavily_search.py --n 10 --queries-per-capture 1 --depth advanced \
   --out /tmp/tavily-first-2026-11-21.md \
-  --jsonl-out eval/tavily/tavily-quality-2026-11-21.jsonl
-./util/eval-tavily-search.py --capture-ids 541,683,374,504,199,498,538,306,779,460 \
+  --jsonl-out eval/websearch_202611/tavily/runs/advanced-first.jsonl
+./eval/websearch_202611/eval_tavily_search.py --capture-ids 541,683,374,504,199,498,538,306,779,460 \
   --queries-per-capture 3 --depth advanced \
   --out /tmp/tavily-multiquery-2026-11-21.md \
-  --jsonl-out eval/tavily/tavily-quality-multiquery-2026-11-21.jsonl
-./util/render-tavily-eval.py \
-  --jsonl eval/tavily/tavily-quality-multiquery-2026-11-21.jsonl \
-  --out-dir eval/tavily/advanced
+  --jsonl-out eval/websearch_202611/tavily/runs/advanced-multiquery.jsonl
+./eval/websearch_202611/eval_tavily_search.py --capture-ids 793,794,795,796,797,798,799,800,801,802,803,804,805,806,807,808,809,810,811,812 \
+  --queries-per-capture 3 --depth advanced \
+  --out /tmp/tavily-recent-20.md \
+  --jsonl-out eval/websearch_202611/tavily/runs/advanced-recent-20.jsonl
+./eval/websearch_202611/render_capture.py \
+  --run advanced=eval/websearch_202611/tavily/runs/advanced-multiquery.jsonl \
+  --run advanced=eval/websearch_202611/tavily/runs/advanced-recent-20.jsonl \
+  --run advanced=eval/websearch_202611/tavily/runs/advanced-selected.jsonl \
+  --run basic=eval/websearch_202611/tavily/runs/basic.jsonl \
+  --exclude-captures 799,801,802,803,804,805,806,807,808,809,810 \
+  --out-dir eval/websearch_202611/tavily
 ```
 
 ## Results
@@ -296,8 +321,8 @@ worst case: the obvious thing the user already knows.
 
 ## Next
 
-1. Run the same 30 queries against Parallel (GCP Marketplace) and Exa enterprise, blind, and compare
-   KEEP rate, source quality, latency, and cost per KEEP.
+1. Run the same 30 queries against Parallel via MCP, blind, and compare KEEP rate, source quality,
+   latency, and cost per KEEP.
 2. Expand to 30–50 captures once the query planner exists; the current `suggested_searches` are a proxy,
    not the planner.
 3. Add a domain-reputation filter and known-entity dedup before the next eval; measure how much of the
@@ -306,23 +331,17 @@ worst case: the obvious thing the user already knows.
 
 ## Local artifacts
 
-- `eval/tavily/advanced/index.md` — advanced sheets, 25 curated captures.
-- `eval/tavily/basic/index.md` — basic-depth mirror of the same 25 captures.
-- `eval/tavily/{advanced,basic}/capture-*.md` — illumination + all suggested searches + every
+- `tavily/index.md` — provider index; links every capture folder.
+- `tavily/capture-<id>/{advanced,basic}.md` — illumination + all suggested searches + every
   query/result.
-- `eval/tavily/tavily-quality-2026-11-21.jsonl` — first-query raw rows.
-- `eval/tavily/tavily-quality-multiquery-2026-11-21.jsonl` — three-query raw rows, unfiltered.
-- `eval/tavily/tavily-quality-multiquery-no-facebook-2026-11-21.jsonl` — three-query raw rows,
-  `facebook.com` excluded; the readable sheets use this run.
-- `eval/tavily/tavily-quality-recent-20-2026-11-21.jsonl` — recent-20 pass, Facebook excluded.
-- `eval/tavily/tavily-quality-selected-2026-11-21.jsonl` — selected captures 768, 775, 778, 781,
-  789, 790.
-- `eval/tavily/tavily-quality-768-basic-2026-11-21.jsonl` — basic-depth probe of capture 768.
-- `eval/tavily/tavily-quality-basic-2026-11-23.jsonl` — basic-depth mirror of all 36 captures.
-- Re-render the sheets without new API calls:
-  `./util/render-tavily-eval.py --jsonl eval/tavily/tavily-quality-multiquery-no-facebook-2026-11-21.jsonl eval/tavily/tavily-quality-recent-20-2026-11-21.jsonl eval/tavily/tavily-quality-selected-2026-11-21.jsonl --exclude-captures 799,801,802,803,804,805,806,807,808,809,810 --out-dir eval/tavily/advanced`
-- Basic mirror: `./util/render-tavily-eval.py --jsonl eval/tavily/tavily-quality-basic-2026-11-23.jsonl --exclude-captures 799,801,802,803,804,805,806,807,808,809,810 --out-dir eval/tavily/basic`.
-- Generated from local dev captures; the capture sheets and raw rows are gitignored.
+- `tavily/runs/advanced-multiquery.jsonl` — three-query raw rows, unfiltered.
+- `tavily/runs/advanced-recent-20.jsonl` — recent-20 raw rows.
+- `tavily/runs/advanced-selected.jsonl` — selected captures 768, 775, 778, 781, 789, 790.
+- `tavily/runs/basic.jsonl` — basic-depth mirror of all 36 captures.
+- Re-render without new API calls:
+  `./eval/websearch_202611/render_capture.py --run advanced=eval/websearch_202611/tavily/runs/advanced-multiquery.jsonl --run advanced=eval/websearch_202611/tavily/runs/advanced-recent-20.jsonl --run advanced=eval/websearch_202611/tavily/runs/advanced-selected.jsonl --run basic=eval/websearch_202611/tavily/runs/basic.jsonl --exclude-captures 799,801,802,803,804,805,806,807,808,809,810 --out-dir eval/websearch_202611/tavily`
+- Generated from local dev captures; `tavily/capture-*`, `tavily/runs/`, and `tavily/index.md` are
+  gitignored.
 
 *Method and ratings are directional. The next eval should use a blind provider comparison and a
 second human rater.*

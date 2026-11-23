@@ -9,9 +9,9 @@ This is intentionally not a benchmark harness. It is a fast way to answer:
 "would I save any of these results for this capture?"
 
 Usage:
-    TAVILY_API_KEY=tvly-... ./util/eval-tavily-search.py
-    ./util/eval-tavily-search.py --dry-run --n 5
-    ./util/eval-tavily-search.py --depth basic --n 20 --queries-per-capture 1
+    TAVILY_API_KEY=tvly-... ./eval/websearch_202611/eval_tavily_search.py
+    ./eval/websearch_202611/eval_tavily_search.py --dry-run --n 5
+    ./eval/websearch_202611/eval_tavily_search.py --depth basic --n 20 --queries-per-capture 1
 
 The report contains Tavily results for your own local captures. Keep it local
 unless you decide it is safe to commit.
@@ -30,7 +30,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+ROOT = pathlib.Path(__file__).resolve().parents[2]
 CONTAINER = "dreamscroll-db-1"
 DEFAULT_USER = "dreamscroll_pg_user"
 DEFAULT_DB = "dreamscroll_dev1"
@@ -300,7 +300,10 @@ def main():
         help="comma-separated domains to exclude (Tavily max 150)",
     )
     parser.add_argument("--dry-run", action="store_true", help="no Tavily calls; write the query sheet")
-    parser.add_argument("--out", default=f"plan/eval/tavily-quality-{dt.date.today().isoformat()}.md")
+    parser.add_argument(
+        "--out",
+        default=f"eval/websearch_202611/tavily/runs/report-{dt.date.today().isoformat()}.md",
+    )
     parser.add_argument(
         "--jsonl-out",
         help="raw JSONL path; defaults to --out with a .jsonl suffix",
