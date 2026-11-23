@@ -33,6 +33,7 @@ VERDICTS = {
     742: ("improvement", "Keep v2; it explains the urban/archaeological contrast better than the single-monument stack."),
     743: ("clear improvement", "Keep v2; edition history explains the accidental 39/48, and Piano Street adds a specific guide."),
     747: ("equivalent", "v2 leaves a strong v1 stack intact: lineage, recollection, footage, playable copy, provenance."),
+    758: ("clear improvement", "Keep v2; it focuses on the specific Schridde campaign and artist instead of general Googie explainers."),
 }
 
 
