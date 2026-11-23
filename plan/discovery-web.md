@@ -1,0 +1,406 @@
+# Web access for the discovery agent
+
+**Status:** Research — active (2026-11-21). Input to [discovery-agent.md](discovery-agent.md).
+
+**Question:** how should the agent search, read, and verify the web — which APIs, at what cost, with
+what security posture?
+
+**Short answer:** use **Tavily Search/Extract** as the default retrieval layer and **Parallel Search
+via MCP** as the second provider for broad/hard threads and index diversity. Add no third provider
+in v1. Do not build a browser agent in v1. Every recommended URL must resolve from a stored tool
+result, and every quote must be found in a fetched page.
+
+---
+
+## 1. The jobs to be done
+
+The agent needs four distinct web capabilities, and they are not interchangeable:
+
+| Job | Question | Best shape | Examples |
+| --- | --- | --- | --- |
+| **Search** | what exists about this thread? | ranked results + dense excerpts | Tavily Search, Parallel Search |
+| **Similarity** | what is like this page/idea? | semantic query over the same index | Tavily semantic query |
+| **Read** | what does this page actually say? | clean markdown/highlights, canonical URL | Tavily Extract, Parallel Extract |
+| **Entity** | what is this thing, canonically? | structured record + aliases + related | Wikidata, Wikipedia, domain APIs |
+| **Browse** | what does this JS-heavy page show? | headless browser | not in v1 |
+
+Most discovery runs need search, similarity, read, and entity. Browse is a rare fallback. Treating
+"web access" as one API is how systems end up with a browser for pages that a text extractor could
+read.
+
+---
+
+## 2. The landscape
+
+Prices are list, per 1,000 requests unless noted, as of 2026-11-21. Always verify on the provider's
+current price sheet. **v1 uses Tavily and Parallel via MCP; the rest of this landscape is background,
+not a commitment.**
+
+### 2.1 Search and similarity
+
+| Provider | Price | Index/approach | Result shape | Notes |
+| --- | --- | --- | --- | --- |
+| **Exa** | Lite $4; Auto $7; Deep $12; Deep-reasoning $15 | neural/embeddings over its own index | ranked URLs + highlights/text/summary | `findSimilar` is unique; contents included up to 10 results |
+| **Parallel** | Turbo/Fast $1; Basic/Advanced $5 | own web-scale index | objective + keyword queries → excerpts | strongest hard-search accuracy; token-efficient |
+| **Brave** | Search $5; Answers $4 + tokens | independent 30B+ page index | web results / LLM context | independent index; good source support |
+| **Tavily** | $8 per 1k credits (basic 1, advanced 2) | RAG-oriented | results + extracted content + answer | easy, widely integrated; weaker on hard multi-hop |
+| **Perplexity** | Search $5; Fast $1 | own index | ranked results + page text snippets | fast/cheap; 20 results; search-only |
+| **Linkup** | $5 standard; $6 sourced answer; $50 deep | premium data partners | sources/snippets, sourced answer, structured | deep mode for hard research; fetch $1/1k |
+| **Google grounding** | 5k free/month, then $14/1k | Google Search, model-integrated | synthesized answer + inline citations + search calls | convenient; limited raw-result control |
+
+### 2.2 Read/extract
+
+| Provider | Price | What it does | Notes |
+| --- | --- | --- | --- |
+| **Exa Contents** | $1/1k pages per content type | text, highlights, summary; JS/PDF handling | same call as search; `maxAgeHours` for freshness |
+| **Firecrawl** | 1 credit/page; JSON +4; injection check +4 | scrape/crawl/map/search/interact | $99/100k credits ≈ $1/1k pages; good fallback |
+| **Jina Reader** | metered; free/low-volume tier | URL → markdown; browser engine, selectors, OCR | `r.jina.ai`; good for quick extraction |
+| **Parallel Extract** | included in search tiers / extract API | page excerpts/full content | pairs with Parallel Search |
+| **Browserbase** | $0.10–0.12/browser-hour; fetch $0.5–1/1k | headless browsers, captcha, stealth | overkill unless JS-gated |
+
+### 2.3 Browsing
+
+| Provider | Price | When |
+| --- | --- | --- |
+| **Browserbase** | $0.10–0.12/browser-hour + proxies | JS-heavy, interactive, captcha |
+| **Firecrawl `/interact`** | 2 credits/browser minute | light interaction, screenshots |
+| **Steel / Browser Use** | usage-based | open-source/self-host alternatives |
+| **Playwright on Cloud Run** | infra cost | only if we must own it; not v1 |
+
+A browser is a **fallback for a specific URL**, not the agent's primary interface. It is slower,
+more expensive, harder to secure, and harder to cite than an extractor.
+
+---
+
+## 3. Accuracy and cost evidence
+
+Search API benchmarks disagree because they use different agents, questions, and judges. The useful
+signal is the spread and the cost per successful task, not a single winner.
+
+### 3.1 Parallel's vendor benchmark (biased, but detailed)
+
+On a 50-question BrowseComp sample, September 2026, same agent, varying only the search API
+([Parallel, 2026](https://parallel.ai/articles/best-ai-search-for-agents)):
+
+| Tool | Frontier tier | Low-cost tier |
+| --- | ---: | ---: |
+| Parallel Advanced / Fast | **74%** | 44% at $11.8 per 1k questions |
+| Perplexity Search | **74%** at $275 per 1k questions | 46% at $37.1 |
+| Exa Auto | 70% at $971 per 1k questions | 36% |
+| Tavily | 66% | 32% |
+
+Parallel is the author, so read it as a vendor claim. The interesting part is the cost spread: the
+same agent scores very differently depending on the retrieval tool, and the most expensive run is
+not the most accurate.
+
+### 3.2 Independent indices
+
+- **Artificial Analysis Search Index** (November 2026, fixed GPT-5.6 Luna agent): Parallel Advanced
+  #1 at 83; Parallel Fast 82; Exa Auto and Perplexity Medium 80; Brave LLM Context 75. Parallel used
+  ~82k model tokens per task vs Exa ~155k — token efficiency is part of the cost.
+- **AIMultiple Agentic Search API Benchmark** (November 2026): Parallel Advanced 87.0% answer
+  accuracy, Exa Fast 82.6%, Brave 77.9%; Perplexity fastest/cheapest per correct answer; Brave had
+  the highest share of source-supported excerpts (96.8%).
+- **Vals AI Web Search Index** (2026-11-17): Claude Opus 5.5 + Parallel Fast 57.5% at $2.27/task;
+  Anthropic native search 53.7% at $3.48.
+
+The convergence that matters for v1: **Parallel is strongest on hard, multi-hop factual search;
+Tavily is the simpler RAG-oriented retrieval layer.** Discovery needs both: Tavily as the default,
+Parallel for broad/hard threads and a second view of the web.
+
+### 3.3 What benchmarks miss for discovery
+
+BrowseComp asks "find this fact." Discovery asks "what would this person find interesting next?"
+A provider can win BrowseComp and still return the same five SEO listicles for every query. The
+discovery eval must measure:
+
+- novelty relative to the user's existing captures;
+- source diversity;
+- excerpt usefulness (can the model write a grounded `why_this`?);
+- URL validity and canonicalization;
+- cost per **useful candidate**, not per request.
+
+---
+
+## 4. Recommendation
+
+### 4.1 v1 stack
+
+| Job | Provider | Why |
+| --- | --- | --- |
+| Search, default | **Tavily Search** | one call, extracted snippets, simple per-user card |
+| Search, second | **Parallel Search via MCP** | broad/hard threads and index diversity |
+| Read | **Tavily Extract**; Parallel Extract fallback | same vendors; no extra reader dependency |
+| Similarity | **Tavily semantic query** | no separate similarity vendor in v1 |
+| Entity | **Wikidata/Wikipedia** | canonical ids, aliases, related entities; free |
+
+### 4.2 Add after the bake-off
+
+- **No third search provider in v1.** Add one only if the two-provider eval shows a recall or
+  diversity ceiling.
+- **No browser in v1.** Add browser tooling only for a named set of JS-gated domains; never as the
+  default reader.
+
+### 4.3 Why two providers
+
+A single index gives a single view of the web. Tavily is the default for per-user discovery;
+Parallel via MCP is the second view for broad/hard threads. The tool layer normalizes results so the
+model does not care which provider answered. Two is enough for v1; breadth beyond that is a
+distraction until the eval proves a ceiling.
+
+---
+
+## 5. Tool contracts
+
+The agent sees a small, stable interface; providers are implementation details.
+
+### 5.1 `discovery_search`
+
+```json
+{
+  "objective": "Find recent long-form writing about Japanese joinery and repair aesthetics",
+  "queries": ["japanese joinery repair", "kintsugi woodwork", "wabi sabi furniture"],
+  "recency_days": 365,
+  "domains": ["example.com"],
+  "num_results": 10
+}
+```
+
+Returns:
+
+```json
+{
+  "results": [
+    {
+      "result_id": "exa:abc123",
+      "title": "...",
+      "url": "https://...",
+      "canonical_url": "https://...",
+      "source": "example.com",
+      "published_at": "2026-03-04",
+      "excerpt": "...",
+      "provider": "exa",
+      "score": 0.82
+    }
+  ],
+  "provider": "exa",
+  "cost_usd": 0.007
+}
+```
+
+Rules:
+
+- Normalize `canonical_url` and strip tracking parameters before returning.
+- Include `result_id`; the model must use it in `url_ref`, not the raw URL.
+- Truncate excerpts to a token budget; include a hint if more is available.
+- Return provider/cost for the run ledger.
+
+### 5.2 `discovery_similar`
+
+```json
+{"seed_url": "https://...", "seed_text": "...", "num_results": 10, "recency_days": 730}
+```
+
+No dedicated `findSimilar` in v1. For a seed page, extract its text and run Tavily semantic search;
+for seed text, pass it as the query. The result shape is the same as `discovery_search`.
+
+### 5.3 `discovery_read`
+
+```json
+{"url": "https://...", "focus": "the argument about repair and sustainability", "max_chars": 12000}
+```
+
+Returns:
+
+```json
+{
+  "page_id": "page:def456",
+  "url": "https://...",
+  "canonical_url": "https://...",
+  "title": "...",
+  "published_at": "2026-03-04",
+  "content_markdown": "...",
+  "highlights": ["..."],
+  "content_hash": "sha256:...",
+  "fetched_at": "...",
+  "status": "ok"
+}
+```
+
+Rules:
+
+- Prefer highlights for the focus; fall back to bounded markdown.
+- If the page redirects to a homepage or a soft-404, return `status: "soft_404"` and do not let the
+  model recommend it.
+- Cache by URL + content hash; respect `maxAgeHours`.
+- Block private IPs, metadata endpoints, `file://`, and non-HTTP schemes (SSRF).
+- Cap content size and content types; do not execute scripts.
+
+### 5.4 `discovery_entity`
+
+```json
+{"name": "Japanese joinery", "type": "concept", "language": "en"}
+```
+
+Returns canonical id, label, description, aliases, type, related entities, and source URLs. Start
+with Wikidata/Wikipedia; add domain APIs (TMDB, OpenLibrary, MusicBrainz, Spotify) when the entity
+type warrants it.
+
+### 5.5 `discovery_seen`
+
+```json
+{"url": "https://...", "entity_id": "wikidata:Q..."}
+```
+
+Returns `seen`, `saved`, `dismissed`, `captured`, with capture ids and timestamps. This is the
+cheapest way to enforce novelty and avoid repeat exposure.
+
+### 5.6 `discovery_propose`
+
+The only write-shaped tool: a typed array of items with `url_ref`, `evidence_refs`, `entity_refs`,
+`why_this`, and a confidence. It does not write to the database directly; it returns a proposal to
+the pipeline, which verifies and persists.
+
+---
+
+## 6. URL verification pipeline
+
+This is the part that turns a search result into a trustworthy discovery.
+
+```mermaid
+flowchart LR
+  R[raw result] --> C[canonicalize]
+  C --> D{seen / dup?}
+  D -- yes --> X[drop]
+  D -- no --> L[liveness]
+  L --> S{soft-404 / homepage?}
+  S -- yes --> X
+  S -- no --> Q{domain reputation}
+  Q -- bad --> X
+  Q -- ok --> G[quote grounding]
+  G --> E[entity check]
+  E --> F[freshness / safety]
+  F --> P[persist ready]
+```
+
+Checks:
+
+| Check | Implementation | Failure |
+| --- | --- | --- |
+| Canonicalization | lowercase host, strip `utm_*`/`fbclid`/`gclid`, resolve redirects, normalize slash | use canonical for dedup |
+| Liveness | GET with timeout, follow ≤5 redirects | `dead`, `timeout` |
+| Soft-404 | final URL is root, title/body matches site root, known patterns | `soft_404` |
+| Domain reputation | allow/deny lists, TLD heuristics, parked-page patterns, malware feed | `blocked` |
+| Quote grounding | normalize whitespace, find span in fetched text | `ungrounded` |
+| Entity | resolve to canonical id; reject ambiguous | `ambiguous` |
+| Seen | URL/canonical/entity in captures/items/feedback | `seen` |
+| Freshness | published_at within thread window | `stale` |
+| Safety | classifier for unsafe content; allowlist for sensitive topics | `unsafe` |
+| Paywall/auth | detect login wall; do not bypass | `unreadable` |
+
+Retain rejected items with a reason. They are the eval's negative examples and the debugging trail.
+
+---
+
+## 7. Security and privacy
+
+### 7.1 Prompt injection
+
+Every fetched page is untrusted. The defenses are structural:
+
+- **No write tools.** The agent cannot save, follow, send, or mutate.
+- **Fixed verbs.** Only search/similar/read/entity/seen/propose.
+- **Data, not instructions.** Label fetched content as evidence; never concatenate it into the
+  system prompt as instructions.
+- **Structured output.** The final proposal is a schema; free text is bounded.
+- **URL provenance.** The model cannot emit an arbitrary URL; it references a tool result.
+- **Quarantine reader.** Prefer highlights/extracts; strip scripts, hidden text, and HTML comments;
+  cap length.
+- **Domain reputation + allowlist.** Block known spam, malware, parked domains, and URL shorteners
+  that hide the destination.
+
+The residual risk is **selection**: injected content can try to make itself rank higher or crowd out
+other sources. Mitigations: provider diversity, deterministic scoring, source caps per domain, and
+user feedback. The security literature is explicit that design patterns lock the action but not the
+argument ([ARMO, 2026](https://www.armosec.io/blog/design-patterns-for-securing-llm-agents)).
+
+### 7.2 SSRF and fetch safety
+
+- Allow only `http`/`https`.
+- Resolve DNS and block private/link-local/loopback/metadata IP ranges; re-check after redirects.
+- Cap redirects, response size, and content types.
+- Do not forward cookies or auth headers to arbitrary domains.
+- Use a dedicated egress identity/proxy for fetches.
+- Rate-limit per domain and globally.
+
+### 7.3 Privacy
+
+- Do not send raw captures, annotations, or user identifiers to search providers.
+- Abstract queries where possible; keep the specific context in the model, not the query.
+- Log ids/hashes, not full prompts, in production.
+- Give the user a way to inspect/delete their taste profile and discovery history.
+- Respect `robots.txt`; identify the bot where required.
+- Link out; do not republish full content. Keep an allow/deny list per domain.
+
+---
+
+## 8. The web-access bake-off
+
+### 8.1 Design
+
+- **Queries:** 20–30 synthetic discovery threads derived from real snapshots, stratified by domain
+  (media, place, product, idea, person).
+- **Providers:** Tavily Basic/Advanced and Parallel Fast/Advanced via MCP.
+- **Fixed:** the agent, model, prompt, and verifier. Only the search tool changes.
+- **Measure:** relevance@10, novelty@10, source diversity, excerpt sufficiency (can a model write a
+  grounded why?), URL validity, latency p50/p95, cost per request, cost per useful candidate.
+- **Runs:** 2–3 per query; report medians and ranges.
+- **Human check:** 50–100 results rated by two people; calibrate an LLM judge against them.
+
+### 8.2 Decision rule
+
+Pick the provider with the best **cost per useful candidate**, not the best raw accuracy. A provider
+that returns 10 valid, diverse, excerpt-rich results for $0.007 beats one that returns 10 marginally
+better results for $0.05.
+
+### 8.3 What would change the answer
+
+- If Tavily misses too much of the long tail, weight Parallel more.
+- If excerpts are too thin for `why_this`, add a read step or use the other provider's extractor.
+- If latency dominates, use Tavily Basic or Parallel Fast.
+- If cost dominates, cache aggressively and reduce searches before changing providers.
+- If JS-gated pages are essential, add a browser fallback for a named domain list.
+
+---
+
+## 9. Recommendation summary
+
+1. **Tavily Search/Extract** as the default discovery provider.
+2. **Parallel Search via MCP** as the second provider for broad/hard threads.
+3. **Wikidata/Wikipedia** for entities.
+4. **No third provider** in v1; add one only if the eval shows a ceiling.
+5. **No browser** in v1; add it only for a named, valuable domain set.
+6. **No free-form URLs**; every item references a tool result.
+7. **Verify before persist**; rejected items are eval data.
+8. **Cache provider responses per user**; no cross-user discovery pool.
+9. **Respect privacy and `robots.txt`**; link out, don't republish.
+
+---
+
+## Sources
+
+- Tavily, *Search API* and *Extract API*, accessed 2026-11-21.
+  https://docs.tavily.com/documentation/api-reference/endpoint/search
+- Tavily, *Credits & pricing*, accessed 2026-11-21.
+  https://docs.tavily.com/documentation/api-credits
+- Parallel, *Search API quickstart*, accessed 2026-11-21.
+  https://docs.parallel.ai/search/search-quickstart
+- Parallel, *API pricing*, accessed 2026-11-21.
+  https://docs.parallel.ai/getting-started/pricing
+- ARMO, *Design Patterns for Securing LLM Agents Against Prompt Injection: What Every Pattern Leaves
+  Open*, 2026-08-20.
+  https://www.armosec.io/blog/design-patterns-for-securing-llm-agents
+- OpenAI, *Building agents — safety*. https://developers.openai.com/api/docs/guides/agent-builder-safety
+
+*Research provenance: primary provider docs fetched with `read`. Prices change; verify before
+purchase.*
