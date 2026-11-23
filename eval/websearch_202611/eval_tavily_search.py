@@ -279,6 +279,16 @@ def write_report(path, captures, rows, args):
     return stats
 
 
+def write_progress(path, state):
+    path = pathlib.Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    payload = dict(state)
+    payload["updated_at"] = dt.datetime.now(dt.timezone.utc).isoformat()
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(json.dumps(payload, indent=2) + "\n")
+    tmp.replace(path)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--n", type=int, default=15, help="captures to sample (default 15)")
@@ -309,6 +319,10 @@ def main():
         "--jsonl-out",
         help="raw JSONL path; defaults to --out with a .jsonl suffix",
     )
+    parser.add_argument(
+        "--progress-file",
+        help="optional JSON sidecar updated after every query",
+    )
     args = parser.parse_args()
     if not 1 <= args.max_results <= 20:
         sys.exit("--max-results must be between 1 and 20")
@@ -331,28 +345,62 @@ def main():
     if not captures:
         sys.exit("no captures with illuminations found")
 
+    tasks = [
+        (capture, query)
+        for capture in captures
+        for query in queries_for(capture, args.queries_per_capture)
+    ]
+    progress = {
+        "depth": args.depth,
+        "started_at": dt.datetime.now(dt.timezone.utc).isoformat(),
+        "completed": 0,
+        "total": len(tasks),
+        "percent": 0.0,
+        "results": 0,
+        "errors": 0,
+        "last_capture_id": None,
+        "last_query": None,
+        "done": False,
+    }
+    if args.progress_file:
+        write_progress(args.progress_file, progress)
+
     rows = []
-    for capture in captures:
-        for query in queries_for(capture, args.queries_per_capture):
-            row = {
-                "capture_id": capture["id"],
-                "query": query,
-                "exclude_domains": exclude_domains,
-            }
-            if args.dry_run:
-                row["response"] = {"results": [], "response_time": 0}
-            else:
-                try:
-                    row["response"] = tavily_search(
-                        api_key, query, args.depth, args.max_results, exclude_domains
-                    )
-                except urllib.error.HTTPError as error:
-                    row["error"] = f"HTTP {error.code}: {error.read().decode()[:300]}"
-                except Exception as error:
-                    row["error"] = str(error)
-                time.sleep(0.3)
-            rows.append(row)
-            print(f"{capture['id']}: {query}")
+    for capture, query in tasks:
+        row = {
+            "capture_id": capture["id"],
+            "query": query,
+            "exclude_domains": exclude_domains,
+        }
+        if args.dry_run:
+            row["response"] = {"results": [], "response_time": 0}
+        else:
+            try:
+                row["response"] = tavily_search(
+                    api_key, query, args.depth, args.max_results, exclude_domains
+                )
+            except urllib.error.HTTPError as error:
+                row["error"] = f"HTTP {error.code}: {error.read().decode()[:300]}"
+            except Exception as error:
+                row["error"] = str(error)
+            time.sleep(0.3)
+        rows.append(row)
+        print(f"{capture['id']}: {query}")
+
+        if args.progress_file:
+            progress["completed"] += 1
+            progress["percent"] = round(100 * progress["completed"] / progress["total"], 1)
+            progress["results"] += len((row.get("response") or {}).get("results") or [])
+            if row.get("error"):
+                progress["errors"] += 1
+            progress["last_capture_id"] = capture["id"]
+            progress["last_query"] = query
+            write_progress(args.progress_file, progress)
+
+    if args.progress_file:
+        progress["done"] = True
+        progress["percent"] = 100.0
+        write_progress(args.progress_file, progress)
 
     out = pathlib.Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)

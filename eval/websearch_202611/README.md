@@ -48,13 +48,15 @@ CAPTURES=$(paste -sd, eval/websearch_202611/selection.txt)
   --capture-ids "$CAPTURES" --queries-per-capture 3 --depth advanced --max-results 20 \
   --exclude-domains facebook.com \
   --out /tmp/websearch-advanced.md \
-  --jsonl-out eval/websearch_202611/tavily/runs/advanced.jsonl
+  --jsonl-out eval/websearch_202611/tavily/runs/advanced.jsonl \
+  --progress-file eval/websearch_202611/tavily/runs/advanced-progress.json
 
 ./eval/websearch_202611/eval_tavily_search.py \
   --capture-ids "$CAPTURES" --queries-per-capture 3 --depth basic --max-results 20 \
   --exclude-domains facebook.com \
   --out /tmp/websearch-basic.md \
-  --jsonl-out eval/websearch_202611/tavily/runs/basic.jsonl
+  --jsonl-out eval/websearch_202611/tavily/runs/basic.jsonl \
+  --progress-file eval/websearch_202611/tavily/runs/basic-progress.json
 
 ./eval/websearch_202611/render_capture.py \
   --run advanced=eval/websearch_202611/tavily/runs/advanced.jsonl \
@@ -65,6 +67,13 @@ CAPTURES=$(paste -sd, eval/websearch_202611/selection.txt)
 
 300 requests total, 450 Tavily credits (~$3.60 PAYG), up to 6,000 result rows. Smoke runs use
 `advanced-smoke.jsonl` / `basic-smoke.jsonl`; do not include those in the full render.
+
+Each depth writes a progress sidecar (`completed`, `total`, `percent`, `results`, `errors`,
+`last_capture_id`, `last_query`, `done`) after every query. Read it without tailing the log:
+
+```bash
+jq . eval/websearch_202611/tavily/runs/advanced-progress.json
+```
 
 Known stale illumination: **815** is labeled fabricated in its illumination, but the event is real
 and post-cutoff. That is the freshness failure the capture is meant to test.
