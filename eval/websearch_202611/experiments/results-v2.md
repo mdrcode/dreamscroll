@@ -79,6 +79,11 @@ analysis is the point of the capture; restore those two cards.
 talk with the site homepage, and the Pragmatic Engineer firsthand account with a Black Duck vendor
 blog. For a specific parody, the specific talk and practitioner account are the point.
 
+**815 is a premise regression.** The capture is a mock/speculative NVIDIA newsroom announcement, but
+v2 treats the reinstatement as a real event and drops the newsroom card itself. The warning admits
+the contradiction. A stack must either preserve the mock framing and artifact, or correct the
+capture summary; it cannot silently switch premises.
+
 The missing rule is exact-object specificity:
 
 > For a specific artwork/cover/image, prefer a page showing that exact object. Do not use a
