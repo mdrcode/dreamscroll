@@ -293,7 +293,7 @@ def main():
     )
     parser.add_argument("--queries-per-capture", type=int, default=2)
     parser.add_argument("--depth", choices=["basic", "advanced"], default="advanced")
-    parser.add_argument("--max-results", type=int, default=5)
+    parser.add_argument("--max-results", type=int, default=20)
     parser.add_argument(
         "--exclude-domains",
         default="",
@@ -309,6 +309,8 @@ def main():
         help="raw JSONL path; defaults to --out with a .jsonl suffix",
     )
     args = parser.parse_args()
+    if not 1 <= args.max_results <= 20:
+        sys.exit("--max-results must be between 1 and 20")
 
     api_key = env_file().get("TAVILY_API_KEY") or __import__("os").environ.get("TAVILY_API_KEY")
     if not args.dry_run and not api_key:

@@ -30,7 +30,8 @@ eval/websearch_202611/
 | source | latest illumination per capture in local Postgres (`dreamscroll_dev1`) |
 | sample | 10 captures, deduped by opening summary, then random |
 | queries | illumination `suggested_searches`: pass 1 = first query only; pass 2 = first 3 queries on the same captures |
-| API | Tavily Search, `search_depth=advanced`, `max_results=5`, no raw content, no answer |
+| API | Tavily Search, `search_depth=advanced`, `max_results=20`, no raw content, no answer |
+| note | first pass used 5 results/query; the 2026-11-23 rerun uses Tavily's maximum 20 |
 | rating | assistant judgement, per query: `KEEP` = at least one result worth saving/reading; `MIXED` = relevant but canonical/UGC/weak; `BAD` = none worth saving |
 | cost/latency | script records median `response_time`; Tavily did not report credits in the response |
 | caveat | not a random statistical sample; queries are illumination suggestions, not the discovery planner; ratings are one reader's judgement |

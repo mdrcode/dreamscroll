@@ -67,9 +67,15 @@ The websearch eval is now a project under
 [`eval/websearch_202611/`](../../eval/websearch_202611/README.md).
 It owns the scripts, raw JSONL, and per-capture sheets.
 
-Current set: **25 captures** after excluding gradients 801–806/810 and Japanese photos
-799/807/808/809. Tavily advanced and basic are rendered side by side; raw data stays local and
-gitignored.
+Current set: **25 captures**. Tavily advanced and basic are rendered side by side; raw data stays
+local and gitignored.
+
+Excluded from websearch eval sets (do not re-add without a deliberate reason):
+
+- **Gradients:** `801`, `802`, `803`, `804`, `805`, `806`, `810` — near-identical maroon gradient
+  images with no searchable entity; queries collapse to color-palette/stock results.
+- **Japanese landscape/photo:** `799`, `807`, `808`, `809` — Mount Fuji / Enoden / coastal photos
+  with no stable named subject beyond the place.
 
 # Thinking level
 
