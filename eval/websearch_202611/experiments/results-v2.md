@@ -17,9 +17,12 @@
 
 | comparison | exact 5/5 | distribution | mean shared |
 | --- | ---: | --- | ---: |
-| v2 vs `synthesis2` (19) | **0** | 0:3, 1:7, 2:5, 3:4 | **1.53 / 5** |
-| v1 vs `synthesis2` (19) | 0 | 0:2, 1:6, 2:7, 3:4 | 1.68 / 5 |
-| v2 vs v1 (50) | **6** | 1:1, 2:17, 3:18, 4:8, 5:6 | — |
+| v2 vs `synthesis2` (19) | **0** | 0:3, 1:7, 2:6, 3:3 | **1.47 / 5** |
+| v1 vs `synthesis2` (19) | 0 | 0:2, 1:6, 2:8, 3:3 | 1.63 / 5 |
+| v2 vs v1 (50) | **4** | 1:5, 2:14, 3:18, 4:9, 5:4 | — |
+
+URL normalization retains meaningful query strings (`youtube.com/watch?v=...`). An earlier pass
+stripped them and under-counted changes.
 
 Exact-set recovery is not the target; the shift is expected. The prompt is making independent
 choices, not copying the curated stack.

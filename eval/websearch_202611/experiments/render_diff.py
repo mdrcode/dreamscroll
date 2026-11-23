@@ -12,7 +12,10 @@ EXP = ROOT / "experiments"
 
 def norm(url):
     p = urllib.parse.urlparse(url)
-    return p.netloc.lower().removeprefix("www.") + p.path.rstrip("/")
+    host = p.netloc.lower().removeprefix("www.")
+    path = p.path.rstrip("/") or "/"
+    q = [(k, v) for k, v in urllib.parse.parse_qsl(p.query) if not k.startswith("utm_") and k not in {"fbclid", "gclid"}]
+    return host + path + (("?" + urllib.parse.urlencode(q)) if q else "")
 
 
 def clean(text, limit=480):
