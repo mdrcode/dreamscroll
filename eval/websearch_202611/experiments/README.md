@@ -3,21 +3,15 @@
 **Scope:** prompt-only synthesis over the frozen 50-capture candidate pools. No Tavily, Parallel,
 or other retrieval calls.
 
-## Sets — and what is contaminated
+## Evaluation set
 
-All 50 captures were reviewed, and the prompt rules were derived from that review. There is **no
-clean holdout inside the 50**.
+All 50 captures are **development**. All were reviewed, and the prompt rules were derived from that
+review, so there is no clean holdout inside the 50.
 
-- **Development:** the 19 captures with `synthesis2.md`. These are directly polluted by the audit and
-  the human edits.
-- **Regression set:** the other 31 captures. They were not directly edited, but the global rules were
-  informed by their review. Use them to catch regressions, **not** to claim generalization.
-- **Clean test:** new captures not in the 50, selected after the prompt is frozen. This is the only
-  set that can support a generalization claim.
-- **Reference:** `synthesis2.md` is a comparator, not gold. It measures how well a prompt recovers a
-  human-curated edit under known contamination.
-
-Do not describe the 31 as a holdout.
+- Optimize on all 50; report results as development evidence.
+- `synthesis2.md` is a comparator on the 19 audited captures, not gold.
+- A real test requires **new captures outside the 50**, frozen prompt, no further tuning.
+- Do not call any subset of the 50 a holdout.
 
 ## Inputs
 
@@ -46,11 +40,11 @@ Human/LLM rubric (1–5):
 
 - usefulness, relevance, novelty, source-role fit, redundancy, trust/paywall handling.
 
-Compare pairwise against `synthesis2` on the development set, but label it as a **recovery** metric.
-After the prompt plateaus, run the 31 regression captures once and compare against `synthesis1` and
-the quality review. Freeze the prompt before the clean test.
+Compare pairwise against `synthesis2` on the 19 audited captures, but label it as a **recovery**
+metric. Compare against `synthesis1` and the quality review on all 50. Freeze the prompt before any
+new-capture test.
 
 ## Hill-climb
 
-Change one rule at a time. Keep a changelog. Do not tune on new test captures. A rule that only helps
-the 19 is overfit to the human edits; the 31 can catch regressions but cannot prove generalization.
+Change one rule at a time. Keep a changelog. Do not tune on new test captures. Results on the 50 are
+development evidence, not a generalization claim.
