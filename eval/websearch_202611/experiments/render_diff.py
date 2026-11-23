@@ -53,6 +53,7 @@ VERDICTS = {
     790: ("clear improvement", "Keep v2; artist page, Butte-specific film review, and Hopper context bridge photo and cinema."),
     792: ("clear improvement", "Keep v2; thesis legend and later assessment complete the full-text and philosophical core."),
     794: ("improvement", "v2 swaps a second Ferrara interview for a critic's filmography tour, balancing creator and critic."),
+    795: ("improvement", "v2 swaps a Vimeo upload for Kinolab's archived close-viewing clip of the same scene."),
 }
 
 
