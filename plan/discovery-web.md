@@ -128,8 +128,9 @@ discovery eval must measure:
 
 | Job | Provider | Why |
 | --- | --- | --- |
-| Search, default | **Tavily Search** | one call, extracted snippets, simple per-user card |
+| Search, default | **Tavily Search, `basic`, 20 results** | same top results as advanced; cheaper; use a tail filter |
 | Search, second | **Parallel Search via MCP** | broad/hard threads and index diversity |
+| Search, escalate | **Tavily `advanced`** | only for ambiguous/hard queries or when snippet depth must support `why_this` |
 | Read | **Tavily Extract**; Parallel Extract fallback | same vendors; no extra reader dependency |
 | Similarity | **Tavily semantic query** | no separate similarity vendor in v1 |
 | Entity | **Wikidata/Wikipedia** | canonical ids, aliases, related entities; free |

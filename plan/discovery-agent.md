@@ -546,9 +546,11 @@ Tavily is the default for per-user discovery; Parallel is the second provider fo
 and source diversity. Keep one normalized tool contract so the agent does not care which provider
 answered. Add no third provider in v1.
 
-**Measured:** the Tavily eval's prior 25-capture pass (now expanded to a 50-capture selection under
-[`eval/websearch_202611/`](../eval/websearch_202611/README.md)) found that the first query is weak,
-additional angles help, and source quality is the bottleneck.
+**Measured:** the 50-capture Tavily eval under
+[`eval/websearch_202611/`](../eval/websearch_202611/README.md) found that additional query facets add
+most of the unique coverage, but `basic` at 20 results returns nearly the same top results as
+`advanced` (mean Jaccard 0.853, 112/150 identical sets). Default to **Tavily basic at 20**; escalate
+to advanced only for ambiguous/hard queries or when the snippet itself must support `why_this`.
 
 **Do not build a browser agent in v1.** A headless browser is expensive, slow, and increases the
 attack surface. Add browser tooling only for pages that are genuinely JS-gated and valuable, behind
