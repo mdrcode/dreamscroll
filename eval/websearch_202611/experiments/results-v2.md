@@ -53,6 +53,10 @@ choices, not copying the curated stack.
   explainer, original ResNet paper, Wikipedia, and research-taste video. But it overcorrects on
   first-party research: it keeps the Google blog and drops *Attention Is All You Need*, the actual
   paper. Better fix: swap the Wikipedia Sutskever card for the Attention paper.
+- **350 Edificio Bacardí** — v2 removes the metadata records and generic Art Deco explainer, but its
+  “original visual source” is an exterior photo, while the capture is specifically the interior
+  lobby. The warning is honest, but the stack does not satisfy the capture. Prefer a photo/video that
+  actually shows the lobby; otherwise keep a narrative source and state the visual gap.
 
 ## Remaining failure
 
