@@ -32,6 +32,7 @@ eval/websearch_202611/
   quality-review.md         capture-by-capture quality ratings
   incremental-queries.md    value of Q2 and Q3 per depth
   synthesis-review.md       human audit + second-pass resolutions
+  experiments/              prompt-only synthesis experiment
   eval_tavily_search.py     retrieval / JSONL
   render_capture.py         per-capture Markdown
   prototype_synthesis.py    five-card user-facing mock per capture
