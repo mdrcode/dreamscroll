@@ -42,6 +42,7 @@ VERDICTS = {
     769: ("clear improvement", "Keep v2; it matches the 8th Division and the disembarkation image far more precisely."),
     770: ("clear improvement", "Keep v2; the Chaitin anecdote directly supports the capture, and Encyclopedia.com was redundant."),
     774: ("clear improvement", "Keep v2; cover sequence and Wraith War context make the single-issue cover legible."),
+    775: ("clear improvement", "Keep v2; same-corner photo, local streetscape essay, and the advertised concert footage close the loop."),
 }
 
 
