@@ -56,6 +56,7 @@ VERDICTS = {
     795: ("improvement", "v2 swaps a Vimeo upload for Kinolab's archived close-viewing clip of the same scene."),
     796: ("clear improvement", "Keep v2; illustrator, archive, critical reading, tradition, and original-canvas provenance."),
     797: ("clear improvement", "Keep v2; full letter, friendship frame, press critique, and a skeptical reading of the notebooks."),
+    798: ("equivalent", "v2 preserves a balanced v1 stack: record, moment, review, performance, cast memory."),
 }
 
 
