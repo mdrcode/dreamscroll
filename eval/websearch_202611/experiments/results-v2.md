@@ -60,6 +60,9 @@ choices, not copying the curated stack.
 - **683 Wake in Fright** — v2 gains the original trailer and NFSA restoration story, but loses the
   DGA oral history and BFI New Wave context; Guardian and Metrograph overlap on the drinking-culture
   reading. Best fix: keep trailer/NFSA, replace one of the overlapping essays with DGA or BFI.
+- **728 Conrad portraits** — v2 adds the NPG record but keeps both NPG and Art Fund on the same
+  Epstein bust, while the exact six-panel photo study is missing. Prefer an actual portrait gallery;
+  keep only one bust-context card.
 
 ## Remaining failure
 
