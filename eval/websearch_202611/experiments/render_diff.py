@@ -31,6 +31,7 @@ VERDICTS = {
     728: ("borderline", "Keep NPG or Art Fund, not both; prefer an actual portrait gallery if available."),
     730: ("clear improvement", "Keep v2; free paper plus gravity-model context and optional narrative."),
     742: ("improvement", "Keep v2; it explains the urban/archaeological contrast better than the single-monument stack."),
+    743: ("clear improvement", "Keep v2; edition history explains the accidental 39/48, and Piano Street adds a specific guide."),
 }
 
 
