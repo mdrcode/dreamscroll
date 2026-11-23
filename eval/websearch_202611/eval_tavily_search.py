@@ -293,6 +293,7 @@ def main():
     )
     parser.add_argument("--queries-per-capture", type=int, default=2)
     parser.add_argument("--depth", choices=["basic", "advanced"], default="advanced")
+    # Policy: max results without extra per-result charges. Tavily's cap is 20.
     parser.add_argument("--max-results", type=int, default=20)
     parser.add_argument(
         "--exclude-domains",

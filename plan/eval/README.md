@@ -79,11 +79,17 @@ Excluded from websearch eval sets (do not re-add without a deliberate reason):
 
 ## Result-count policy
 
-Always request `max_results=20`, Tavily's maximum. The provider default is 10, but Search credits
-are charged **per request**, not per result: basic is 1 credit and advanced is 2 credits regardless
-of whether the request returns 5, 10, or 20 results. Twenty results therefore causes no overage; it
-only increases the JSONL/snippet payload and the downstream triage work. Search is called with
+Always request the **maximum results the provider allows without incurring extra charges**. The
+number is provider-specific; it is not a universal 20.
+
+For Tavily, that maximum is **20** (`max_results` default is 10). Search credits are charged **per
+request**, not per result: basic is 1 credit and advanced is 2 credits regardless of whether the
+request returns 5, 10, or 20 results. So Tavily's 20 causes no overage; it only increases the
+JSONL/snippet payload and downstream triage work. Search is called with
 `include_raw_content=false` and `include_answer=false`; Extract is a separate step.
+
+For any new provider, look up the result cap and the billing unit before setting the default. If the
+provider charges per result, cap at the included allowance instead.
 
 Sources: [Tavily Search API](https://docs.tavily.com/documentation/api-reference/endpoint/search),
 [Tavily credits](https://docs.tavily.com/documentation/api-credits).
