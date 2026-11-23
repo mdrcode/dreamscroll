@@ -27,6 +27,29 @@ stripped them and under-counted changes.
 Exact-set recovery is not the target; the shift is expected. The prompt is making independent
 choices, not copying the curated stack.
 
+## Walkthrough verdicts
+
+All 50 captures reviewed.
+
+| verdict | count |
+| --- | ---: |
+| clear improvement | 30 |
+| improvement | 7 |
+| equivalent | 4 |
+| borderline | 5 |
+| regression | 4 |
+
+Positive (clear improvement + improvement): **41 / 50**. Regressions: **402, 714, 766, 815**.
+Borderlines: **100, 138, 350, 683, 728**.
+
+The failures cluster into three prompt-level rules:
+
+1. **Specificity inversion** — replacing a specific artifact, talk, or author page with a generic
+   background or vendor blog (402, 714, 766).
+2. **Premise adoption** — following reported facts over the capture's own framing (815).
+3. **Redundant authority** — keeping two cards on the same object or claim when one would do
+   (683, 728).
+
 ## Targeted audit fixes
 
 | capture | v2 result |
