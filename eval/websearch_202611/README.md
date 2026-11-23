@@ -16,8 +16,8 @@ does it return results worth saving, not just results that mention the subject?
 | basic | 150 | 2,994 | 0 | 0 | 0 | 3 |
 
 815 freshness verified in both depths: Observer, Marfa Public Radio, and NVIDIA Newsroom all
-surfaced the reinstatement. The findings below are from earlier smaller passes; this 50-capture run
-is the current data set.
+surfaced the reinstatement. See [`analysis.md`](analysis.md) for the URL/domain comparison. The
+findings below are from earlier smaller passes; this 50-capture run is the current data set.
 
 ## Layout
 
@@ -26,6 +26,7 @@ eval/websearch_202611/
   README.md                 this file
   selection.txt             the 50 curated capture ids
   selection.md              why the additions were chosen
+  analysis.md               advanced-vs-basic URL/domain meta-analysis
   eval_tavily_search.py     retrieval / JSONL
   render_capture.py         per-capture Markdown
   tavily/
@@ -301,6 +302,9 @@ advanced only improves the snippets, not the candidate set.
 
 ### Advanced vs basic mirror
 
+> Historical: this comparison used **5 results/query**. At 20 results the depths converge
+> substantially; use [`analysis.md`](analysis.md) for the current 50-capture comparison.
+
 > Current rendered eval set excludes gradients 801–806 and 810, and Japanese landscape/photo
 > captures 799, 807, 808, and 809. That leaves **25 captures**. The comparison below is from the
 > full 36-capture run; raw JSONL still contains all rows.
@@ -406,7 +410,8 @@ worst case: the obvious thing the user already knows.
 
 ## Next
 
-1. Analyze the 50-capture Tavily run: keeper rate, source mix, advanced/basic overlap, freshness.
+1. Use [`analysis.md`](analysis.md) to choose the default depth for the candidate pool; advanced is
+   mostly tail pruning at 20 results.
 2. Run the same 50 captures against Parallel via MCP, blind, and compare the same metrics.
 3. Add a domain-reputation filter and known-entity dedup; measure the social/UGC drop.
 4. If the KEEP rate holds at 30%+ with the real planner, Tavily is a credible v1.
