@@ -6,6 +6,19 @@ captures are the user's own content; raw result sheets are local artifacts, not 
 **Question:** is Tavily good enough to be the v1 search provider for per-user discovery? Specifically:
 does it return results worth saving, not just results that mention the subject?
 
+## Current run — 2026-11-23
+
+50 curated captures, 3 suggested queries each, both depths, `max_results=20`:
+
+| depth | queries | results | empty | errors | Facebook URLs | queries <20 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| advanced | 150 | 2,910 | 0 | 0 | 0 | 36 |
+| basic | 150 | 2,994 | 0 | 0 | 0 | 3 |
+
+815 freshness verified in both depths: Observer, Marfa Public Radio, and NVIDIA Newsroom all
+surfaced the reinstatement. The findings below are from earlier smaller passes; this 50-capture run
+is the current data set.
+
 ## Layout
 
 ```text
@@ -65,8 +78,7 @@ CAPTURES=$(paste -sd, eval/websearch_202611/selection.txt)
   --out-dir eval/websearch_202611/tavily
 ```
 
-300 requests total, 450 Tavily credits (~$3.60 PAYG), up to 6,000 result rows. Smoke runs use
-`advanced-smoke.jsonl` / `basic-smoke.jsonl`; do not include those in the full render.
+300 requests total, 450 Tavily credits (~$3.60 PAYG), up to 6,000 result rows.
 
 Each depth writes a progress sidecar (`completed`, `total`, `percent`, `results`, `errors`,
 `last_capture_id`, `last_query`, `done`) after every query. Read it without tailing the log:
@@ -394,12 +406,9 @@ worst case: the obvious thing the user already knows.
 
 ## Next
 
-1. Run the same 30 queries against Parallel via MCP, blind, and compare KEEP rate, source quality,
-   latency, and cost per KEEP.
-2. Expand to 30–50 captures once the query planner exists; the current `suggested_searches` are a proxy,
-   not the planner.
-3. Add a domain-reputation filter and known-entity dedup before the next eval; measure how much of the
-   social/UGC pollution disappears.
+1. Analyze the 50-capture Tavily run: keeper rate, source mix, advanced/basic overlap, freshness.
+2. Run the same 50 captures against Parallel via MCP, blind, and compare the same metrics.
+3. Add a domain-reputation filter and known-entity dedup; measure the social/UGC drop.
 4. If the KEEP rate holds at 30%+ with the real planner, Tavily is a credible v1.
 
 ## Local artifacts
@@ -407,12 +416,10 @@ worst case: the obvious thing the user already knows.
 - `tavily/index.md` — provider index; links every capture folder.
 - `tavily/capture-<id>/{advanced,basic}.md` — illumination + all suggested searches + every
   query/result.
-- `tavily/runs/advanced-multiquery.jsonl` — three-query raw rows, unfiltered.
-- `tavily/runs/advanced-recent-20.jsonl` — recent-20 raw rows.
-- `tavily/runs/advanced-selected.jsonl` — selected captures 768, 775, 778, 781, 789, 790.
-- `tavily/runs/basic.jsonl` — basic-depth mirror of all 36 captures.
+- `tavily/runs/advanced.jsonl` — 50-capture advanced raw rows.
+- `tavily/runs/basic.jsonl` — 50-capture basic raw rows.
 - Re-render without new API calls:
-  `./eval/websearch_202611/render_capture.py --run advanced=eval/websearch_202611/tavily/runs/advanced-multiquery.jsonl --run advanced=eval/websearch_202611/tavily/runs/advanced-recent-20.jsonl --run advanced=eval/websearch_202611/tavily/runs/advanced-selected.jsonl --run basic=eval/websearch_202611/tavily/runs/basic.jsonl --exclude-captures 799,801,802,803,804,805,806,807,808,809,810 --out-dir eval/websearch_202611/tavily`
+  `./eval/websearch_202611/render_capture.py --run advanced=eval/websearch_202611/tavily/runs/advanced.jsonl --run basic=eval/websearch_202611/tavily/runs/basic.jsonl --exclude-captures 799,801,802,803,804,805,806,807,808,809,810 --out-dir eval/websearch_202611/tavily`
 - Generated from local dev captures; `tavily/capture-*`, `tavily/runs/`, and `tavily/index.md` are
   gitignored.
 
