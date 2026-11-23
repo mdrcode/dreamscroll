@@ -61,38 +61,17 @@ Reproduce an arm with `dreamscroll_api illuminate <capture_id> --web-search fals
 --persist-projection false`; nothing projected, so the graph is untouched. Keep the baseline raw
 in place — the pair is the instrument.
 
-# Discovery provider evals
+# Websearch eval exclusions
 
-The websearch eval is now a project under
-[`eval/websearch_202611/`](../../eval/websearch_202611/README.md).
-It owns the scripts, raw JSONL, and per-capture sheets.
-
-Current set: **25 captures**. Tavily advanced and basic are rendered side by side; raw data stays
-local and gitignored.
-
-Excluded from websearch eval sets (do not re-add without a deliberate reason):
+Do not add these captures to websearch eval sets without a deliberate reason:
 
 - **Gradients:** `801`, `802`, `803`, `804`, `805`, `806`, `810` — near-identical maroon gradient
   images with no searchable entity; queries collapse to color-palette/stock results.
 - **Japanese landscape/photo:** `799`, `807`, `808`, `809` — Mount Fuji / Enoden / coastal photos
   with no stable named subject beyond the place.
 
-## Result-count policy
-
-Always request the **maximum results the provider allows without incurring extra charges**. The
-number is provider-specific; it is not a universal 20.
-
-For Tavily, that maximum is **20** (`max_results` default is 10). Search credits are charged **per
-request**, not per result: basic is 1 credit and advanced is 2 credits regardless of whether the
-request returns 5, 10, or 20 results. So Tavily's 20 causes no overage; it only increases the
-JSONL/snippet payload and downstream triage work. Search is called with
-`include_raw_content=false` and `include_answer=false`; Extract is a separate step.
-
-For any new provider, look up the result cap and the billing unit before setting the default. If the
-provider charges per result, cap at the included allowance instead.
-
-Sources: [Tavily Search API](https://docs.tavily.com/documentation/api-reference/endpoint/search),
-[Tavily credits](https://docs.tavily.com/documentation/api-credits).
+The eval project itself lives at
+[`eval/websearch_202611/`](../../eval/websearch_202611/README.md).
 
 # Thinking level
 

@@ -36,9 +36,22 @@ eval/websearch_202611/
 | cost/latency | script records median `response_time`; Tavily did not report credits in the response |
 | caveat | not a random statistical sample; queries are illumination suggestions, not the discovery planner; ratings are one reader's judgement |
 
-Result-count policy: request the maximum the provider allows without extra charges. For Tavily that
-is 20 (default 10); Search credits are per request (basic 1, advanced 2), not per result, so 20 does
-not trigger overage. See [`plan/eval/README.md`](../../plan/eval/README.md#result-count-policy).
+## Result-count policy
+
+Request the **maximum results the provider allows without incurring extra charges**. The number is
+provider-specific; it is not a universal 20.
+
+For Tavily, that maximum is **20** (`max_results` default is 10). Search credits are charged **per
+request**, not per result: basic is 1 credit and advanced is 2 credits regardless of whether the
+request returns 5, 10, or 20 results. So Tavily's 20 causes no overage; it only increases the
+JSONL/snippet payload and downstream triage work. Search is called with
+`include_raw_content=false` and `include_answer=false`; Extract is a separate step.
+
+For any new provider, look up the result cap and billing unit before setting the default. If the
+provider charges per result, cap at the included allowance instead.
+
+Sources: [Tavily Search API](https://docs.tavily.com/documentation/api-reference/endpoint/search),
+[Tavily credits](https://docs.tavily.com/documentation/api-credits).
 
 Reproduce:
 
