@@ -546,7 +546,7 @@ Tavily is the default for per-user discovery; Parallel is the second provider fo
 and source diversity. Keep one normalized tool contract so the agent does not care which provider
 answered. Add no third provider in v1.
 
-**Measured:** the current Tavily eval (25 captures, advanced/basic sheets under
+**Measured:** the Tavily eval's prior 25-capture pass (now expanded to a 50-capture selection under
 [`eval/websearch_202611/`](../eval/websearch_202611/README.md)) found that the first query is weak,
 additional angles help, and source quality is the bottleneck.
 
