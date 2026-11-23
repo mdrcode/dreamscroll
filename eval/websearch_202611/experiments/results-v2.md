@@ -46,6 +46,10 @@ choices, not copying the curated stack.
   drops the official Cousteau Society page and an accessible NatGeo narrative for a paywalled JSTOR
   article. A real tradeoff, not a clear win. Best per-capture fix: restore Cousteau Society and drop
   either JSTOR or one of the overview cards.
+- **138 Sutskever reading list** — v2 removes the duplicate list and adds the Google Transformer
+  explainer, original ResNet paper, Wikipedia, and research-taste video. But it overcorrects on
+  first-party research: it keeps the Google blog and drops *Attention Is All You Need*, the actual
+  paper. Better fix: swap the Wikipedia Sutskever card for the Attention paper.
 
 ## Remaining failure
 
