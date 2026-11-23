@@ -26,6 +26,7 @@ VERDICTS = {
     504: ("clear improvement", "Keep v2."),
     538: ("clear improvement", "Keep v2."),
     541: ("clear improvement", "Keep v2; the exact image record plus origin/debate essays is the right stack."),
+    683: ("borderline", "Keep the trailer and NFSA; replace Guardian or Metrograph with the DGA oral history or BFI New Wave context."),
 }
 
 

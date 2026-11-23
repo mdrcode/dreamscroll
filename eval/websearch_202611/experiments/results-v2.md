@@ -57,6 +57,9 @@ choices, not copying the curated stack.
   “original visual source” is an exterior photo, while the capture is specifically the interior
   lobby. The warning is honest, but the stack does not satisfy the capture. Prefer a photo/video that
   actually shows the lobby; otherwise keep a narrative source and state the visual gap.
+- **683 Wake in Fright** — v2 gains the original trailer and NFSA restoration story, but loses the
+  DGA oral history and BFI New Wave context; Guardian and Metrograph overlap on the drinking-culture
+  reading. Best fix: keep trailer/NFSA, replace one of the overlapping essays with DGA or BFI.
 
 ## Remaining failure
 
