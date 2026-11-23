@@ -51,6 +51,7 @@ VERDICTS = {
     788: ("clear improvement", "Keep v2; engineering, dive report, Trieste lineage, vehicle tour, and Cameron's motive."),
     789: ("clear improvement", "Keep v2; primary claim, measured reporting, Lean walkthrough, and verified narrower bound."),
     790: ("clear improvement", "Keep v2; artist page, Butte-specific film review, and Hopper context bridge photo and cinema."),
+    792: ("clear improvement", "Keep v2; thesis legend and later assessment complete the full-text and philosophical core."),
 }
 
 
