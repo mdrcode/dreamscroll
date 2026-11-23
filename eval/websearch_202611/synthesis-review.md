@@ -83,6 +83,28 @@ synthesis.
 | 811 | Wanted the original Flickr source. | Flickr archive card 1; Nintendo Life, Kotaku archive, Cook and Becker, Zelda Dungeon. |
 | 815 | Good. | Kept first-pass stack; no `synthesis2.md` generated. |
 
+## Second-pass review
+
+The second pass was a clear improvement overall, but it exposed five policy gaps.
+
+| capture | review | assessment |
+| ---: | --- | --- |
+| 306 | JSTOR is useful but gated/paywalled; torn. | Keep at most one gated scholarly source, label it paywalled, and do not lead with it. Pair it with an accessible close reading. |
+| 350 | Links 4 and 5 are useless. | Correct: Getty CONA and the LOC MARC record are metadata records, not browsing content. Replace with the LOC photo page or a narrative architecture source. |
+| 402 | Link 5 is unclear. | It is Roy Kuhlman’s portfolio of Grove Press covers; relevant to the cover design, but too opaque as a general card. Prefer Post45/Evergreen Review unless the capture is explicitly about the designer. |
+| 775 | Still weak. | Correct. The queries split Tower Records, the 1982 concert, and North Beach; results are archival records, not a narrative. This is a query-generation gap, not just ranking. |
+| 778 | Links 2, 3, and 4 are dupes. | Correct: Hugging Face paper, DeepMind publication, and alphaXiv are three representations of the same paper. Dedupe by paper/arXiv/entity, not URL. |
+| 794 | Links 2 and 3 seem pointless. | They are NYC screening listings (Metrograph/Roxy), chosen as “availability” cards. They are local and time-sensitive; remove unless the capture is about a current screening. |
+| 800 | Feels dupe-ish. | Correct: Crime Reads, Gizmodo, and Chris Routledge all circle the same Chandler science-fiction letter. Keep one letter article, one broader Chandler context, one book review, and one primary/archive. |
+
+### Rules this exposes
+
+1. **Paywall labeling.** Keep a gated source only when it adds a unique argument; label it and never make it the lead.
+2. **Entity-level dedupe.** Dedupe by paper/arXiv/DOI/title/claim, not just canonical URL. 778 is the clear failure.
+3. **Durable vs ephemeral.** Screening/event/ticket pages decay. Prefer reviews, essays, archives, and official durable pages unless the capture is explicitly about an event.
+4. **Narrative vs record.** Metadata records (CONA, MARC, catalog entries) are evidence, not a next read. They can support a card but should not be one of five.
+5. **Claim-level redundancy.** 800’s three cards are different domains but the same story. Dedupe by claim, not domain.
+
 ## Outputs
 
 - `synthesis1.md` — original 50-capture prototype.
