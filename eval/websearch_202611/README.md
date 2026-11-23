@@ -11,6 +11,7 @@ does it return results worth saving, not just results that mention the subject?
 ```text
 eval/websearch_202611/
   README.md                 this file
+  selection.txt             the 25 curated capture ids
   eval_tavily_search.py     retrieval / JSONL
   render_capture.py         per-capture Markdown
   tavily/
@@ -21,6 +22,17 @@ eval/websearch_202611/
       basic.md
   parallel/
     README.md               no runs yet
+```
+
+## Selection
+
+`selection.txt` is the 25-capture curated set. Use it directly:
+
+```bash
+./eval/websearch_202611/eval_tavily_search.py \
+  --capture-ids "$(paste -sd, eval/websearch_202611/selection.txt)" \
+  --queries-per-capture 3 --depth advanced --max-results 20 \
+  --exclude-domains facebook.com
 ```
 
 ## Method
