@@ -39,6 +39,7 @@ VERDICTS = {
     766: ("regression", "Restore the specific Bernhardt talk and Pragmatic Engineer; drop Black Duck and the site homepage."),
     767: ("equivalent", "v2 preserves a strong v1 stack: tag engineering, phone detection, research gap, demo, project hub."),
     768: ("improvement", "v2 is more coherent on dream-work and insomnia, but the painting is still unidentified and the blog is weak."),
+    769: ("clear improvement", "Keep v2; it matches the 8th Division and the disembarkation image far more precisely."),
 }
 
 
