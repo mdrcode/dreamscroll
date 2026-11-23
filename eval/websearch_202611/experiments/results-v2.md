@@ -1,0 +1,52 @@
+# Prompt v2 — results
+
+**Run:** 50 captures, 10 batches, frozen candidate pools, no retrieval calls.
+**Files:** `runs/prompt-v2/capture-<id>.json`.
+
+## Validation
+
+- 50/50 JSON files parse.
+- 5 cards, 5 distinct domains per capture.
+- Every URL exists in its input pool.
+- Every snippet is a verbatim substring of the supplied candidate.
+- No non-English Wikipedia.
+- No paywall violations (max one, never first).
+- 25 captures emitted warnings, mostly “no exact match” or “pool is thin.”
+
+## Comparison
+
+| comparison | exact 5/5 | distribution | mean shared |
+| --- | ---: | --- | ---: |
+| v2 vs `synthesis2` (19) | **0** | 0:3, 1:7, 2:5, 3:4 | **1.53 / 5** |
+| v1 vs `synthesis2` (19) | 0 | 0:2, 1:6, 2:7, 3:4 | 1.68 / 5 |
+| v2 vs v1 (50) | **6** | 1:1, 2:17, 3:18, 4:8, 5:6 | — |
+
+Exact-set recovery is not the target; the shift is expected. The prompt is making independent
+choices, not copying the curated stack.
+
+## Targeted audit fixes
+
+| capture | v2 result |
+| ---: | --- |
+| 199 | No Lynch biography; Open Culture, Cineaste, BFI, The Point, Cultural Impact. |
+| 306 | No JSTOR; Poetry Foundation/Wikipedia/Interesting Literature/Substack/YouTube. |
+| 350 | No Spanish Wikipedia or metadata records; Modern Magazine, Wikipedia, ArtDeco, Visura, YouTube. |
+| 374 | No `.ru` replica shop; Linda archive, Modernist Style, Wrensilva, Beatles Bible, REKNIT video. |
+| 402 | Improved, but **still includes Roy Kuhlman’s cover archive**. |
+| 743 | Includes listening/video and score sources. |
+| 764 | Includes Dowding video and official guide. |
+| 778 | Google Developers Blog restored; arXiv, Unsloth, YouTube, MindStudio. |
+| 800 | Claim dedupe worked: no Crime Reads + Gizmodo duplicate stack; archive and documentary added. |
+| 811 | Flickr archive restored; Nintendo Life, Cook and Becker, YouTube. |
+| 815 | Sources report the real reinstatement; conflict recorded in `warnings`. |
+
+## Remaining failure
+
+**402** still has `roykuhlman.com` as a cover-year archive. The title is legible, so the no-opaque rule
+did not remove it. The missing rule is exact-object specificity:
+
+> For a specific artwork/cover/image, prefer a page showing that exact object. Do not use a
+> year/catalogue/portfolio index unless the capture is about the collection or designer. If the exact
+> object is unavailable, say so in `warnings` and use a narrative source.
+
+That is the next single-rule iteration.
