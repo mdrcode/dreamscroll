@@ -59,7 +59,7 @@ VERDICTS = {
     798: ("equivalent", "v2 preserves a balanced v1 stack: record, moment, review, performance, cast memory."),
     800: ("improvement", "v2 adds letter-writing context and biography; drops a tangential Google joke."),
     811: ("clear improvement", "Keep v2; the non-player fact and credited scan archive are exactly what the capture needs."),
-    815: ("regression", "Restore the NVIDIA Newsroom mock and frame it as mock/speculative; v2 adopts the contested event as fact."),
+    815: ("excluded", "Stale illumination: v2 follows the reporting correctly. Re-evaluate after prompt v2.5."),
 }
 
 

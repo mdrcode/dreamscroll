@@ -37,17 +37,18 @@ All 50 captures reviewed.
 | improvement | 7 |
 | equivalent | 4 |
 | borderline | 5 |
-| regression | 4 |
+| regression | 3 |
+| excluded — stale illumination | 1 |
 
-Positive (clear improvement + improvement): **41 / 50**. Regressions: **402, 714, 766, 815**.
-Borderlines: **100, 138, 350, 683, 728**.
+Positive (clear improvement + improvement): **37 / 49 valid**. Regressions: **402, 714, 766**.
+Borderlines: **100, 138, 350, 683, 728**. **815 is excluded**: its illumination cut off before the
+event and called real reporting fabricated, so it is an upstream failure, not a synthesis result.
 
-The failures cluster into three prompt-level rules:
+The synthesis failures cluster into two prompt-level rules:
 
 1. **Specificity inversion** — replacing a specific artifact, talk, or author page with a generic
    background or vendor blog (402, 714, 766).
-2. **Premise adoption** — following reported facts over the capture's own framing (815).
-3. **Redundant authority** — keeping two cards on the same object or claim when one would do
+2. **Redundant authority** — keeping two cards on the same object or claim when one would do
    (683, 728).
 
 ## Targeted audit fixes
@@ -64,7 +65,7 @@ The failures cluster into three prompt-level rules:
 | 778 | Google Developers Blog restored; arXiv, Unsloth, YouTube, MindStudio. |
 | 800 | Claim dedupe worked: no Crime Reads + Gizmodo duplicate stack; archive and documentary added. |
 | 811 | Flickr archive restored; Nintendo Life, Cook and Becker, YouTube. |
-| 815 | Sources report the real reinstatement; conflict recorded in `warnings`. |
+| 815 | Excluded: stale illumination called the real event fabricated; conflict recorded in `warnings`. |
 
 ## Borderline cases
 
@@ -102,12 +103,13 @@ analysis is the point of the capture; restore those two cards.
 talk with the site homepage, and the Pragmatic Engineer firsthand account with a Black Duck vendor
 blog. For a specific parody, the specific talk and practitioner account are the point.
 
-**815 is a premise regression.** The capture is a mock/speculative NVIDIA newsroom announcement, but
-v2 treats the reinstatement as a real event and drops the newsroom card itself. The warning admits
-the contradiction. A stack must either preserve the mock framing and artifact, or correct the
-capture summary; it cannot silently switch premises.
+**815 is excluded, not a synthesis regression.** Its illumination predates the news story and
+labels a real, post-cutoff event as fabricated. v2 correctly follows the reporting and records the
+conflict. The fix is upstream: illumination prompt `capture_illumination_v2.5` now requires a dated
+claim near or after the model's cutoff to be attributed and caveated, not asserted as fact or
+called mock. Re-evaluate 815 only after regenerating its illumination.
 
-The missing rule is exact-object specificity:
+The missing synthesis rule is exact-object specificity:
 
 > For a specific artwork/cover/image, prefer a page showing that exact object. Do not use a
 > year/catalogue/portfolio index unless the capture is about the collection or designer. If the exact

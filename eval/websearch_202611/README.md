@@ -96,7 +96,9 @@ jq . eval/websearch_202611/tavily/runs/advanced-progress.json
 ```
 
 Known stale illumination: **815** is labeled fabricated in its illumination, but the event is real
-and post-cutoff. That is the freshness failure the capture is meant to test.
+and post-cutoff. That is the freshness failure the capture is meant to test. Illumination prompt
+`capture_illumination_v2.5` now requires dated post-cutoff claims to be attributed and caveated;
+regenerate 815's illumination before using it to score synthesis.
 
 ## Prototype user view
 
