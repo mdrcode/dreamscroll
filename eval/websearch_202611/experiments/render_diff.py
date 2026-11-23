@@ -9,6 +9,24 @@ import urllib.parse
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 EXP = ROOT / "experiments"
 
+VERDICTS = {
+    100: ("borderline", "Keep the Simone and afterlife cards, but restore the official Cousteau Society page; drop JSTOR or one overview."),
+    138: ("borderline", "Keep v2’s source mix, but swap the Wikipedia Sutskever card for the actual Attention paper."),
+    169: ("clear improvement", "Keep v2."),
+    199: ("improvement", "Keep v2 over v1, though it is still person-heavy; do not force a per-capture fix yet."),
+    276: ("clear improvement", "Keep v2."),
+    306: ("clear improvement", "Keep v2."),
+    350: ("borderline", "Prefer a photo/video that actually shows the lobby; otherwise keep a narrative source and state the visual gap."),
+    374: ("clear improvement", "Keep v2."),
+    402: ("regression", "Drop the cover-year archive and restore John Pistelli’s review."),
+    460: ("clear improvement", "Keep v2."),
+    475: ("clear improvement", "Keep v2."),
+    490: ("clear improvement", "Keep v2."),
+    498: ("clear improvement", "Keep v2."),
+    504: ("clear improvement", "Keep v2."),
+    538: ("clear improvement", "Keep v2."),
+}
+
 
 def norm(url):
     p = urllib.parse.urlparse(url)
@@ -67,6 +85,13 @@ def main():
             f"**v2 synthesis:** {clean(v2.get('synthesis'), 500)}",
             "",
         ]
+        verdict = VERDICTS.get(cid)
+        lines += ["## Verdict", ""]
+        if verdict:
+            label, recommendation = verdict
+            lines += [f"**{label}.** {recommendation}", ""]
+        else:
+            lines += ["Not yet reviewed.", ""]
         if v2.get("warnings"):
             lines += ["## Warnings", ""]
             lines += [f"- {warning}" for warning in v2["warnings"]]
@@ -104,10 +129,13 @@ def main():
         "",
         "One page per capture. Each page shows the v2 stack, the added/removed cards, and the editorial rationale.",
         "",
-        "| capture | added | removed | kept | warnings |",
-        "| ---: | ---: | ---: | ---: | ---: |",
+        "| capture | added | removed | kept | warnings | verdict |",
+        "| ---: | ---: | ---: | ---: | ---: | --- |",
     ]
-    index += [f"| [{cid}](capture-{cid}.md) | {a} | {r} | {k} | {w} |" for cid, a, r, k, w in rows]
+    index += [
+        f"| [{cid}](capture-{cid}.md) | {a} | {r} | {k} | {w} | {VERDICTS.get(cid, ('not reviewed', ''))[0]} |"
+        for cid, a, r, k, w in rows
+    ]
     (out_dir / "index.md").write_text("\n".join(index) + "\n")
     print(f"wrote {len(rows)} review pages + index")
 
