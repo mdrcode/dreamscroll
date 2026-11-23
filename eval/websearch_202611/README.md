@@ -16,8 +16,9 @@ does it return results worth saving, not just results that mention the subject?
 | basic | 150 | 2,994 | 0 | 0 | 0 | 3 |
 
 815 freshness verified in both depths: Observer, Marfa Public Radio, and NVIDIA Newsroom all
-surfaced the reinstatement. See [`analysis.md`](analysis.md) for the URL/domain comparison. The
-findings below are from earlier smaller passes; this 50-capture run is the current data set.
+surfaced the reinstatement. See [`analysis.md`](analysis.md) for the URL/domain comparison and
+[`quality-review.md`](quality-review.md) for the capture-by-capture quality review. The findings
+below are from earlier smaller passes; this 50-capture run is the current data set.
 
 ## Layout
 
@@ -27,6 +28,7 @@ eval/websearch_202611/
   selection.txt             the 50 curated capture ids
   selection.md              why the additions were chosen
   analysis.md               advanced-vs-basic URL/domain meta-analysis
+  quality-review.md         capture-by-capture quality ratings
   eval_tavily_search.py     retrieval / JSONL
   render_capture.py         per-capture Markdown
   tavily/
