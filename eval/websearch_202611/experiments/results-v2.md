@@ -40,6 +40,13 @@ choices, not copying the curated stack.
 | 811 | Flickr archive restored; Nintendo Life, Cook and Becker, YouTube. |
 | 815 | Sources report the real reinstatement; conflict recorded in `warnings`. |
 
+## Borderline cases
+
+- **100 Cousteau / Conshelf II** — v2 is richer on Simone and the *Homo aquaticus* frame, but it
+  drops the official Cousteau Society page and an accessible NatGeo narrative for a paywalled JSTOR
+  article. A real tradeoff, not a clear win. Best per-capture fix: restore Cousteau Society and drop
+  either JSTOR or one of the overview cards.
+
 ## Remaining failure
 
 **402** still has `roykuhlman.com` as a cover-year archive. The title is legible, so the no-opaque rule
