@@ -36,6 +36,10 @@ eval/websearch_202611/
 | cost/latency | script records median `response_time`; Tavily did not report credits in the response |
 | caveat | not a random statistical sample; queries are illumination suggestions, not the discovery planner; ratings are one reader's judgement |
 
+Why 20: Tavily's default is 10 and max is 20; Search credits are per request (basic 1, advanced 2),
+not per result, so 20 does not trigger overage. See
+[`plan/eval/README.md`](../../plan/eval/README.md#result-count-policy).
+
 Reproduce:
 
 ```bash

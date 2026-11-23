@@ -77,6 +77,17 @@ Excluded from websearch eval sets (do not re-add without a deliberate reason):
 - **Japanese landscape/photo:** `799`, `807`, `808`, `809` — Mount Fuji / Enoden / coastal photos
   with no stable named subject beyond the place.
 
+## Result-count policy
+
+Always request `max_results=20`, Tavily's maximum. The provider default is 10, but Search credits
+are charged **per request**, not per result: basic is 1 credit and advanced is 2 credits regardless
+of whether the request returns 5, 10, or 20 results. Twenty results therefore causes no overage; it
+only increases the JSONL/snippet payload and the downstream triage work. Search is called with
+`include_raw_content=false` and `include_answer=false`; Extract is a separate step.
+
+Sources: [Tavily Search API](https://docs.tavily.com/documentation/api-reference/endpoint/search),
+[Tavily credits](https://docs.tavily.com/documentation/api-credits).
+
 # Thinking level
 
 | file | job |
