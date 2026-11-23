@@ -33,6 +33,7 @@ eval/websearch_202611/
   incremental-queries.md    value of Q2 and Q3 per depth
   eval_tavily_search.py     retrieval / JSONL
   render_capture.py         per-capture Markdown
+  prototype_synthesis.py    five-card user-facing mock per capture
   tavily/
     index.md                generated
     runs/                   raw JSONL (ignored)
@@ -94,6 +95,18 @@ jq . eval/websearch_202611/tavily/runs/advanced-progress.json
 
 Known stale illumination: **815** is labeled fabricated in its illumination, but the event is real
 and post-cutoff. That is the freshness failure the capture is meant to test.
+
+## Prototype user view
+
+Each capture folder now has `synthesis.md`: a mock of the user-facing card stack, selecting five
+strong sources across all queries and both depths.
+
+```bash
+./eval/websearch_202611/prototype_synthesis.py
+```
+
+The generated files are local and gitignored. 815 is manually overridden because its illumination is
+stale and calls the real event fabricated.
 
 ## Method
 
