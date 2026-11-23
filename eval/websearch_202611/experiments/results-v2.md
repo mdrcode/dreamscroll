@@ -68,6 +68,10 @@ choices, not copying the curated stack.
 warning admits the object is not itemized. v2 gained Post45/PRINT context and a Gutenberg text, but
 lost the honest review and kept the opaque archive.
 
+**714 is also a regression.** v2 removes Aziz Sunderji's Home Economics Substack and interview and
+replaces them with generic Whole Foods background and an Atlas site-selection post. The author's own
+analysis is the point of the capture; restore those two cards.
+
 The missing rule is exact-object specificity:
 
 > For a specific artwork/cover/image, prefer a page showing that exact object. Do not use a
