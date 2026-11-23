@@ -57,6 +57,7 @@ VERDICTS = {
     796: ("clear improvement", "Keep v2; illustrator, archive, critical reading, tradition, and original-canvas provenance."),
     797: ("clear improvement", "Keep v2; full letter, friendship frame, press critique, and a skeptical reading of the notebooks."),
     798: ("equivalent", "v2 preserves a balanced v1 stack: record, moment, review, performance, cast memory."),
+    800: ("improvement", "v2 adds letter-writing context and biography; drops a tangential Google joke."),
 }
 
 
