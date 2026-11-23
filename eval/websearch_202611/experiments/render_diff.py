@@ -34,6 +34,7 @@ VERDICTS = {
     743: ("clear improvement", "Keep v2; edition history explains the accidental 39/48, and Piano Street adds a specific guide."),
     747: ("equivalent", "v2 leaves a strong v1 stack intact: lineage, recollection, footage, playable copy, provenance."),
     758: ("clear improvement", "Keep v2; it focuses on the specific Schridde campaign and artist instead of general Googie explainers."),
+    762: ("equivalent", "v2 preserves a strong v1 stack: full text, reception, translation, theology, plot."),
 }
 
 
