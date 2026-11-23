@@ -40,10 +40,14 @@ All except **793** (Ash Page / rural New Mexico photo) and **812** (*Violent Cit
 | 784 | Tom Anderson / Myspace | internet history, platform culture |
 | 788 | James Cameron / Deepsea Challenger | exploration, submersible engineering |
 | 792 | Kissinger Harvard thesis | intellectual history, primary text |
-| 815 | invented NVIDIA/Jensen Huang reinstatement | freshness, satire/false-claim verification, corporate governance |
+| 815 | NVIDIA/Jensen Huang reinstatement (post-cutoff news) | freshness, stale-model correction, corporate governance |
+
+Note on 815: its illumination text calls the announcement fabricated. That is a model-cutoff error —
+the event is real and recent. The capture is included because retrieval should correct stale model
+knowledge, not because it is satire.
 
 ## Coverage after the pass
 
 Film, art, literature, history, science/exploration, engineering/systems, AI/software, games/comics,
-architecture/design, music, economics, lifestyle, and current-events/false-claim verification. Films
-remain represented but are no longer the dominant category.
+architecture/design, music, economics, lifestyle, and current-events/freshness. Films remain
+represented but are no longer the dominant category.
