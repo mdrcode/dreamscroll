@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""Render prompt-v1 → prompt-v2 per-capture review pages."""
+
+import json
+import pathlib
+import re
+import urllib.parse
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+EXP = ROOT / "experiments"
+
+
+def norm(url):
+    p = urllib.parse.urlparse(url)
+    return p.netloc.lower().removeprefix("www.") + p.path.rstrip("/")
+
+
+def clean(text, limit=480):
+    text = re.sub(r"\s+", " ", text or "").strip()
+    return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
+
+
+def load(path):
+    return json.loads(pathlib.Path(path).read_text())
+
+
+def card_lines(card):
+    domain = urllib.parse.urlparse(card["url"]).netloc.removeprefix("www.")
+    pay = " · **paywalled**" if card.get("paywalled") else ""
+    return [
+        f"### [{clean(card['title'], 120)}]({card['url']})",
+        "",
+        f"`{domain}` · {card.get('role', '?')}{pay}",
+        "",
+        f"> {clean(card.get('snippet'), 420)}",
+        "",
+        f"**Why:** {clean(card.get('why_this'), 300)}",
+        "",
+    ]
+
+
+def main():
+    out_dir = EXP / "review"
+    out_dir.mkdir(exist_ok=True)
+    rows = []
+    for f in sorted((EXP / "runs/prompt-v2").glob("capture-*.json")):
+        cid = int(f.stem.split("-")[1])
+        v2 = load(f)
+        v1p = EXP / f"runs/prompt-v1/capture-{cid}.json"
+        v1 = load(v1p) if v1p.exists() else {"cards": []}
+        inp = load(EXP / f"inputs/capture-{cid}.json")
+        capture = inp["capture"]
+        v1map = {norm(c["url"]): c for c in v1["cards"]}
+        v2map = {norm(c["url"]): c for c in v2["cards"]}
+        added = [v2map[u] for u in v2map if u not in v1map]
+        removed = [v1map[u] for u in v1map if u not in v2map]
+        kept = [v2map[u] for u in v2map if u in v1map]
+
+        lines = [
+            f"# Capture {cid} — prompt v1 → v2",
+            "",
+            f"**Summary:** {clean(capture.get('summary'), 600)}",
+            "",
+            f"**v2 synthesis:** {clean(v2.get('synthesis'), 500)}",
+            "",
+        ]
+        if v2.get("warnings"):
+            lines += ["**Warnings:** " + " ".join(v2["warnings"]), ""]
+        lines += [
+            "## Diff",
+            "",
+            f"- **Kept:** {len(kept)}",
+            f"- **Added:** {len(added)}",
+            f"- **Removed:** {len(removed)}",
+            "",
+        ]
+        if added:
+            lines += ["**Added in v2**", ""]
+            for c in added:
+                lines.append(f"- + {clean(c['title'], 110)} (`{urllib.parse.urlparse(c['url']).netloc.removeprefix('www.')}`)")
+            lines.append("")
+        if removed:
+            lines += ["**Removed from v1**", ""]
+            for c in removed:
+                lines.append(f"- − {clean(c['title'], 110)} (`{urllib.parse.urlparse(c['url']).netloc.removeprefix('www.')}`)")
+            lines.append("")
+        lines += ["## v2 stack", ""]
+        for card in v2["cards"]:
+            lines += card_lines(card)
+        lines += ["## v1 stack (compact)", ""]
+        for c in v1["cards"]:
+            lines.append(f"- {clean(c['title'], 110)} (`{urllib.parse.urlparse(c['url']).netloc.removeprefix('www.')}`)")
+        lines += ["", f"Raw: `runs/prompt-v2/capture-{cid}.json`, `runs/prompt-v1/capture-{cid}.json`.", ""]
+        (out_dir / f"capture-{cid}.md").write_text("\n".join(lines))
+        rows.append((cid, len(added), len(removed), len(kept), len(v2.get("warnings", []))))
+
+    index = [
+        "# Prompt v1 → v2 review",
+        "",
+        "One page per capture. Each page shows the v2 stack, the added/removed cards, and the editorial rationale.",
+        "",
+        "| capture | added | removed | kept | warnings |",
+        "| ---: | ---: | ---: | ---: | ---: |",
+    ]
+    index += [f"| [{cid}](capture-{cid}.md) | {a} | {r} | {k} | {w} |" for cid, a, r, k, w in rows]
+    (out_dir / "index.md").write_text("\n".join(index) + "\n")
+    print(f"wrote {len(rows)} review pages + index")
+
+
+if __name__ == "__main__":
+    main()

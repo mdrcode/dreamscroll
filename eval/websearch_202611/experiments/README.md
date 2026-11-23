@@ -29,6 +29,17 @@ eval/websearch_202611/experiments/runs/<prompt-version>/capture-<id>.json
 
 No writes to the capture folders.
 
+## Review pages
+
+Render v1→v2 pages with:
+
+```bash
+./eval/websearch_202611/experiments/render_diff.py
+```
+
+Open `experiments/review/index.md`; each capture page shows the v2 stack, added/removed cards, and
+editorial rationale. Generated pages are local/gitignored.
+
 ## Scoring
 
 Automated checks:
