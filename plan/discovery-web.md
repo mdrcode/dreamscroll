@@ -255,7 +255,9 @@ review is more directly about chronological/thematic networks, but the margin is
 Both led with the paper. Parallel was more investor-theory specific: Pascal Unger's venture/AI
 recommendation, Greenbackd's maxims, and Larry Summers's SSRN comment. Tavily kept the paper, a
 summary, a sidecar-investing application, the Farnam Street interview, and Wikipedia. Parallel had
-the sharper analytical set; Tavily was easier to enter.
+the sharper analytical set; Tavily was easier to enter. Verification note: Parallel's P1
+(`scholar.harvard.edu/.../investing_in_unknown_and_unknowable.pdf`) returns **403 Access Denied**;
+Tavily's T1 CFA PDF is the working copy (200, `application/pdf`, 1.7 MB).
 
 ---
 
