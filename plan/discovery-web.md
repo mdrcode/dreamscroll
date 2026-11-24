@@ -181,6 +181,10 @@ Runs: [eval/websearch_202611/parallel/README.md](../eval/websearch_202611/parall
 
 ### 4.6 Capture-level walkthrough notes
 
+Table notation: `[P#]` / `[T#]` is the link's **best rank anywhere in that provider's candidate
+set**, not its rank in the other provider's top five. `# > 5` means candidate-only; `[—]` means
+absent from the candidate set.
+
 **Capture 100 — Cousteau / Conshelf II: Tavily basic.** Tavily preserved the YouTube documentary
 and a film-specific page. Parallel basic's only film result was a Film at Lincoln Center Blu-ray
 purchase page at rank 20; Parallel advanced returned no film/video page despite the query
