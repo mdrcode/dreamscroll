@@ -415,6 +415,11 @@ on the director/primary voice; Parallel was better on criticism. Neither stack c
 Rosenbaum, Reelstreets, and Criterion; Tavily had the exact Vimeo clip and Criterion. Parallel was
 better on Demy/colour/locations; Tavily was better on the exact scene.
 
+**Capture 796 — Leyendecker Thanksgiving illustration: Tavily basic, narrow.** Parallel brought
+Rockwell Center, JSTOR Daily, NBC, and LOC to the Thanksgiving-football context; Tavily kept
+Artforum, Art Blart, and the Post archive. Parallel was more historical; Tavily was more art-critical
+and closer to the exact cover.
+
 ---
 
 ## 5. Tool contracts
