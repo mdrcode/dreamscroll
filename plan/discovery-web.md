@@ -694,6 +694,48 @@ Do not add a YouTube API dependency or key without explicit approval.
 
 ---
 
+## 11. Follow-ups — prompt, format, and access
+
+Keep discovery follow-ups here; do not distribute them into `plan/backlog.md` while this feature is
+in flight.
+
+- [ ] **Language preference in the synthesis prompt (v3.6 experiment).** Current prompt only bans
+  non-English Wikipedia; Parallel exposes no language filter (`advanced_settings.location` is a
+  country, not a language). Add a rule that prefers English when quality is comparable, allows a
+  non-English primary/stronger source when its relevance is legible, and never uses non-English
+  Wikipedia. Evidence: 460's Parallel stack includes a French *À bâbord* review; 350's Yachana card
+  is a Spanish PDF. Gate on captures 350 and 460, then the 50-capture set.
+- [ ] **Resolve raw PDFs to landing pages/DOIs.** Parallel returns `url`, `title`, `publish_date`,
+  and `excerpts` only — no content type or language. Detect PDFs with HEAD/GET (`Content-Type:
+  application/pdf`, `Content-Disposition`), resolve OJS `/article/download/<id>/<file>` to
+  `/article/view/<id>` or the DOI, and drop generic-title PDFs such as the `YACHANA` card.
+- [ ] **Prefer rendered HTML over raw source files.** When the candidate set contains the same
+  document in multiple formats, prefer the rendered/readable version for the card; raw `.md`, `.txt`,
+  and `.tex` files are often unreadable in browsers. Evidence: 792 Parallel P1 linked
+  `.../docs/kissinger_thesis.md`; Tavily T1 linked the rendered `.../kissinger_thesis.html`. Treat
+  raw source as a fallback, not the primary card.
+- [ ] **Named creator/source absence.** If the capture names a specific creator and artifact, and the
+  exact source is absent, require a warning; do not let generic topical articles satisfy the stack.
+  If the creator's homepage is present but its title/snippet is generic, resolve it to the specific
+  post or treat it as context, not a card. Evidence: 766 Parallel had `destroyallsoftware.com` at
+  candidate rank 20 with a generic screencast snippet; it selected five generic vibe-coding
+  analyses and warned about nothing. Actionability unclear; likely needs both a prompt rule and
+  candidate metadata.
+- [ ] **Originality/access rule for papers and editions.** When the candidate set contains multiple
+  copies of the same work, collapse them to one card: prefer the direct artifact over a summary, and
+  the free full text over a paywalled publisher page; use the canonical/publisher page only when no
+  free copy exists. Evidence: 730 Parallel ranked the Maximum Progress summary #1 and the paywalled
+  QJE page #2, while the free author PDF sat at candidate rank 17 unselected; Tavily led with the
+  free PDF. Test 730 and 490 (CFA vs Harvard PDF).
+- [ ] **Synthesis prompt: say “candidate set,” and make object absence explicit.** The prompt says
+  “candidate pool” four times; replace it with “candidates” / “candidate set” so the input is
+  concrete. In the same edit, replace the exact-object bullet with “exact object or explicit
+  absence”: category pages (publisher series, catalog, designer homepage) are context, not the
+  object; if the exact cover/edition/artifact is absent, warn and rank evidence about it. Test 402
+  and 350; expect warnings and no proxy-first stacks.
+
+---
+
 ## Sources
 
 - Tavily, *Search API* and *Extract API*, accessed 2026-11-21.
