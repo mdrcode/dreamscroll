@@ -211,6 +211,12 @@ leaned into failure mechanics and the systems literature: the morning paper, Upt
 Psych Safety, and an Oxford resilience chapter. Tavily wins on Cook the person; Parallel wins on the
 systems literature.
 
+**Capture 306 — Milton, “Sonnet 19”: Parallel basic.** Both led with the Poetry Foundation text.
+Tavily kept Wikipedia, a general analysis, a Connotations essay, and a full-text copy. Parallel
+dropped Wikipedia for a Cambridge close reading, the Poetry For All episode, and a Mayo Clinic
+Proceedings article on Milton's blindness. Parallel was more varied and more grounded in the poem's
+actual problem; Tavily was conventional.
+
 ---
 
 ## 5. Tool contracts
