@@ -266,6 +266,12 @@ this file (git history keeps it) and recorded in `plan/archive/`.
   and `excerpts` only — no content type or language. Detect PDFs with HEAD/GET (`Content-Type:
   application/pdf`, `Content-Disposition`), resolve OJS `/article/download/<id>/<file>` to
   `/article/view/<id>` or the DOI, and drop generic-title PDFs such as the `YACHANA` card.
+- [ ] **Synthesis prompt: say “candidate set,” and make object absence explicit.** The prompt says
+  “candidate pool” four times; replace it with “candidates” / “candidate set” so the input is
+  concrete. In the same edit, replace the exact-object bullet with “exact object or explicit
+  absence”: category pages (publisher series, catalog, designer homepage) are context, not the
+  object; if the exact cover/edition/artifact is absent, warn and rank evidence about it. Test 402
+  and 350; expect warnings and no proxy-first stacks.
 
 ## Deferred — already scoped
 
