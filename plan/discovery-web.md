@@ -176,9 +176,23 @@ Full 50-capture runs exist for Parallel `basic` and `advanced`:
 - Search cost: **$0.015/capture** for `basic`/`advanced`, vs **$0.024** for Tavily basic.
 - Pilot: `basic` preserved exact objects best; `advanced` won on research depth; `fast` was rejected
   as the default because it collapsed the two-topic 538 capture to one facet.
-- Full subjective synthesis audit is still pending, so this is evidence, not a provider switch.
 
 Runs: [eval/websearch_202611/parallel/README.md](../eval/websearch_202611/parallel/README.md).
+
+### 4.6 Capture-level walkthrough notes
+
+**Capture 100 — Cousteau / Conshelf II: Tavily basic.** Tavily preserved the YouTube documentary
+and a film-specific page. Parallel basic's only film result was a Film at Lincoln Center Blu-ray
+purchase page at rank 20; Parallel advanced returned no film/video page despite the query
+`Jacques Cousteau World Without Sun documentary`. The YouTube miss is a real retrieval gap, not a
+purchase-link substitution. Parallel's Lapham's/Scuba Hall context was stronger, but the capture is
+a still from *World Without Sun*, so the primary artifact wins. Full subjective synthesis audit is
+still pending; this is evidence, not a provider switch.
+
+**Capture 138 — Sutskever 30-paper reading list: Tavily basic.** Parallel returned listicles and
+repos (Aman, maxpool, a GitHub markdown list) but missed ResNet and the Transformer. Tavily included
+the arXiv ResNet paper and Google's Transformer post. Parallel's annotated list is good context, but
+the capture is about the papers themselves, so Tavily wins.
 
 ---
 
