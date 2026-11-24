@@ -236,6 +236,11 @@ design page, PRINT's Kuhlman essay, and Post45's Grove Press avant-garde cover h
 Gutenberg text and a strong Pistelli review. Parallel had the Evergreen series list and a good LRB
 review, but fell back to Wikisource and melville.org.
 
+**Capture 460 — *The Island of Books* cover: Tavily basic.** Both stacks reviewed the novel and
+placed Fortier. Tavily added the Mont-Saint-Michel cartulary and a manuscript-discovery story,
+connecting to the novel's 15th-century thread. Parallel added translation coverage and a CBC event
+page, but no Mont-Saint-Michel history. Tavily was the better book-plus-place stack.
+
 ---
 
 ## 5. Tool contracts
