@@ -224,11 +224,17 @@ report describes the lobby firsthand, Prensa Latina has photos, and the JAE PDF 
 Parallel's Yachana card is opaque — the source is a legitimate peer-reviewed article, but the model
 surfaced the journal name instead of the article title. Tavily's YouTube card is weak. No clear edge.
 
-**Capture 374 — Paul McCartney at High Park Farm: Tavily basic, narrow.** Tavily was tighter to the
-photograph: Linda McCartney's own essay explicitly discusses "Paul, Scotland, 1970," and the stack
-also covered the Fair Isle sweater, Linda's Scottish photography, and High Park Farm. Parallel had
-the best single photo-set match in Far Out and the official farm Q&A, but drifted to the *Ram* demos
-and Linda's death.
+**Capture 374 — Paul McCartney at High Park Farm: Parallel basic, narrow.** Parallel had the
+strongest single match — Far Out's candid images of Paul with his camera taken by Linda — plus the
+official High Park Farm Q&A and the exact Ravelry sweater. Tavily kept Linda's own "Paul, Scotland,
+1970" essay and the sweater/farm trail, but was more about Linda's photography than the specific
+Paul-with-camera image.
+
+**Capture 402 — Melville, *Pierre* (Evergreen paperback): Tavily basic.** Neither stack had the
+exact Evergreen jacket, and neither warned. Tavily was clearly better on the cover: Roy Kuhlman's
+design page, PRINT's Kuhlman essay, and Post45's Grove Press avant-garde cover history, plus the
+Gutenberg text and a strong Pistelli review. Parallel had the Evergreen series list and a good LRB
+review, but fell back to Wikisource and melville.org.
 
 ---
 
