@@ -281,6 +281,11 @@ Know Your Meme image and added medieval-meme context from Tulane and Lampoon. Ta
 X post and a YouTube explainer but no exact image. Parallel was the better artifact-first stack;
 Tavily's YouTube card was the weakest.
 
+**Capture 683 — *Wake in Fright*: Parallel basic.** Parallel replaced Tavily's Wikipedia/generic
+cards with NFSA, Senses of Cinema, The Conversation, and Ebert — a much stronger film-critical stack.
+Tavily kept the trailer and BFI list. Parallel was better for criticism; Tavily was better for
+primary footage.
+
 ---
 
 ## 5. Tool contracts
