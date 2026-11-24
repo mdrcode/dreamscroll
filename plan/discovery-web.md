@@ -217,6 +217,12 @@ Wikipedia for a Cambridge close reading, the Poetry For All episode, and a Mayo 
 article on Milton's blindness. Parallel was more varied; Tavily was conventional. Neither stack is
 clearly better.
 
+**Capture 350 — Edificio Bacardí lobby: Parallel basic, narrow.** Neither stack found an exact
+lobby image or warned about it. Tavily was more legible: Modern Magazine, ArtDeco.org, a direct PIII
+article, Wikipedia, and a general 1930s Cuba video. Parallel was more specific to the interior: the
+SAH field report describes the lobby firsthand, Prensa Latina has photos, and the JAE PDF is
+scholarly. Parallel's Yachana card is opaque; Tavily's YouTube card is weak.
+
 ---
 
 ## 5. Tool contracts
@@ -373,6 +379,10 @@ Retain rejected items with a reason. They are the eval's negative examples and t
 Provider result fields do not carry an ad/popup signal: Tavily's `score` is relevance (the
 Interesting Literature result scored 0.73), and Parallel exposes rank only. Ad density must come
 from a fetch-time check or a cached domain-quality record, not from the search response.
+
+**Status: deferred, not actionable now.** Current synthesis is search-only and neither provider
+returns page-quality metadata. Revisit when the verification pipeline fetches pages or we add a
+cached domain-quality record.
 
 ---
 
