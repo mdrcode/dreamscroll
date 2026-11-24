@@ -432,6 +432,10 @@ criticism/naval context; Tavily on cast memory and primary footage.
 The New Yorker, plus Crime Reads and Quote Investigator; Tavily had the archive, Criminal Element,
 and Wikipedia. Parallel was better on the primary letter and literary context.
 
+**Capture 811 — Katsuya Terada, Link illustration: Parallel basic.** Parallel added the Time
+Extension interview, Zelda Dungeon's original-art page, and Zelda Wiki; Tavily kept Nintendo Life and
+Wikipedia. Parallel was better on the artist's own voice and the original art.
+
 ---
 
 ## 5. Tool contracts
