@@ -313,11 +313,10 @@ the StackExchange/meter explanation. Parallel's cards were more specific to Op. 
 were broader. Tavily warned that the joke was missing; Parallel silently substituted generic
 Nocturne material. Neither stack clearly wins.
 
-**Capture 747 — *Tank Wars*: Tavily basic, narrow.** Tavily kept a playable DOS copy and a gameplay
-video; Parallel had a playable ClassicReload copy plus Giant Bomb and a VCF forum thread. Tavily's
-fourth card is a fan/developer blog about the game, **not** Kenneth Morse's own account — the post
-explicitly asks how to contact Morse. Tavily remains slightly better on the playable game and
-footage, but the developer-account claim was wrong.
+**Capture 747 — *Tank Wars*: neutral.** Tavily kept a playable DOS copy and a gameplay video;
+Parallel had a playable ClassicReload copy plus Giant Bomb and a VCF forum thread. Tavily's fourth
+card is a fan/developer blog about the game, **not** Kenneth Morse's own account — the post
+explicitly asks how to contact Morse. With that correction, neither stack has a clear edge.
 
 ---
 
