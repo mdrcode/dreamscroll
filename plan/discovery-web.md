@@ -308,10 +308,14 @@ urbanism: Meridian, Archis, UNESCO, MERIP, and a satellite study. Tavily was mor
 satellite image, National Geographic, Designboom, a tourism-development paper, and Wikipedia.
 Neither had the exact photo, but Parallel actually addressed the city/pyramid contrast.
 
-**Capture 743 — Chopin Nocturne Op. 15 No. 1: Tavily basic, narrow.** Both failed the 39/48 joke:
-neither included the StackExchange/meter explanation. Parallel's cards were more specific to Op. 15
-No. 1; Tavily's were broader. But only Tavily warned that the joke was missing. Parallel silently
-substituted generic Nocturne material, which is the worse failure for this capture.
+**Capture 743 — Chopin Nocturne Op. 15 No. 1: neutral.** Both failed the 39/48 joke: neither included
+the StackExchange/meter explanation. Parallel's cards were more specific to Op. 15 No. 1; Tavily's
+were broader. Tavily warned that the joke was missing; Parallel silently substituted generic
+Nocturne material. Neither stack clearly wins.
+
+**Capture 747 — *Tank Wars*: Tavily basic.** Tavily kept a playable DOS copy and the developer's own
+account; Parallel substituted Giant Bomb, a forum, and ClassicReload. Tavily was better on the
+actual game and its maker; Parallel was weaker despite finding the same RGB archive.
 
 ---
 
