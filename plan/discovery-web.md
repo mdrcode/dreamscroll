@@ -205,6 +205,12 @@ list. Parallel replaced Tavily's Wikipedia/Substack filler with BFI, Senses of C
 Curated, and Far Out, all tied to Lynch's influences. Tavily's BFI list was about *Twin Peaks*, not
 the sixteen-film montage. Clear Parallel win.
 
+**Capture 276 — “How Complex Systems Fail”: Parallel basic, narrow.** Both led with the canonical
+paper. Tavily kept John Allspaw's Kitchen Soap WebOps analysis and Cook's career memoir. Parallel
+leaned into failure mechanics and the systems literature: the morning paper, Uptime Institute,
+Psych Safety, and an Oxford resilience chapter. Tavily wins on Cook the person; Parallel wins on the
+systems literature.
+
 ---
 
 ## 5. Tool contracts
