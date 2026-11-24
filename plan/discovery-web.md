@@ -436,9 +436,9 @@ and Wikipedia. Parallel was better on the primary letter and literary context.
 Extension interview, Zelda Dungeon's original-art page, and Zelda Wiki; Tavily kept Nintendo Life and
 Wikipedia. Parallel was better on the artist's own voice and the original art.
 
-**Capture 815 — NVIDIA reinstates Jensen Huang: Tavily basic, narrow.** Parallel's warning called the
-event "future-dated narrative reporting," which was misleading; Tavily had NYT/BBC/YouTube. Parallel
-had a stronger timeline (ABC, NBC) but weaker authority and a stale caveat.
+**Capture 815 — NVIDIA reinstates Jensen Huang: neutral.** Parallel's warning called the event
+"future-dated narrative reporting," which was misleading; Tavily had NYT/BBC/YouTube. Parallel had a
+stronger timeline (ABC, NBC) but weaker trade sources and a stale caveat. Neither stack clearly wins.
 
 ---
 
