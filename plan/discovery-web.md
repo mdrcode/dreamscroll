@@ -428,6 +428,10 @@ Constitution Center, and YouTube. Parallel was better on the primary source and 
 and FlickFilosopher; Tavily kept Rolling Stone and the trailer. Parallel was stronger on film
 criticism/naval context; Tavily on cast memory and primary footage.
 
+**Capture 800 — Raymond Chandler, 1953 letter: Parallel basic.** Parallel found Letters of Note and
+The New Yorker, plus Crime Reads and Quote Investigator; Tavily had the archive, Criminal Element,
+and Wikipedia. Parallel was better on the primary letter and literary context.
+
 ---
 
 ## 5. Tool contracts
