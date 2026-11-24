@@ -300,7 +300,8 @@ study was missing.
 Tavily had the free author PDF; Parallel had the QJE version and correctly flagged it paywalled.
 Parallel paired it with Sciences Po, Archaeology, and Livius; Tavily added the Walters tablet, WaPo
 narrative, and Wikipedia. Tavily was better on access to the exact paper; Parallel was better on the
-archaeological context.
+archaeological context. Parallel's QJE page was candidate rank 1; the free author PDF sat at
+candidate rank 17 unselected, and the synthesis put the Maximum Progress summary first.
 
 ---
 

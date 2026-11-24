@@ -267,6 +267,12 @@ this file (git history keeps it) and recorded in `plan/archive/`.
   and `excerpts` only — no content type or language. Detect PDFs with HEAD/GET (`Content-Type:
   application/pdf`, `Content-Disposition`), resolve OJS `/article/download/<id>/<file>` to
   `/article/view/<id>` or the DOI, and drop generic-title PDFs such as the `YACHANA` card.
+- [ ] **Originality/access rule for papers and editions.** When the candidate set contains multiple
+  copies of the same work, collapse them to one card: prefer the direct artifact over a summary, and
+  the free full text over a paywalled publisher page; use the canonical/publisher page only when no
+  free copy exists. Evidence: 730 Parallel ranked the Maximum Progress summary #1 and the paywalled
+  QJE page #2, while the free author PDF sat at candidate rank 17 unselected; Tavily led with the
+  free PDF. Test 730 and 490 (CFA vs Harvard PDF).
 - [ ] **Synthesis prompt: say “candidate set,” and make object absence explicit.** The prompt says
   “candidate pool” four times; replace it with “candidates” / “candidate set” so the input is
   concrete. In the same edit, replace the exact-object bullet with “exact object or explicit
