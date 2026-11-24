@@ -303,6 +303,11 @@ narrative, and Wikipedia. Tavily was better on access to the exact paper; Parall
 archaeological context. Parallel's QJE page was candidate rank 1; the free author PDF sat at
 candidate rank 17 unselected, and the synthesis put the Maximum Progress summary first.
 
+**Capture 742 — Cairo/Giza urban contrast: Parallel basic.** Parallel was dramatically better on the
+urbanism: Meridian, Archis, UNESCO, MERIP, and a satellite study. Tavily was more visual/tourism: a
+satellite image, National Geographic, Designboom, a tourism-development paper, and Wikipedia.
+Neither had the exact photo, but Parallel actually addressed the city/pyramid contrast.
+
 ---
 
 ## 5. Tool contracts
