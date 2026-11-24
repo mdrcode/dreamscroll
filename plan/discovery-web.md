@@ -211,11 +211,11 @@ leaned into failure mechanics and the systems literature: the morning paper, Upt
 Psych Safety, and an Oxford resilience chapter. Tavily wins on Cook the person; Parallel wins on the
 systems literature.
 
-**Capture 306 — Milton, “Sonnet 19”: Parallel basic.** Both led with the Poetry Foundation text.
-Tavily kept Wikipedia, a general analysis, a Connotations essay, and a full-text copy. Parallel
-dropped Wikipedia for a Cambridge close reading, the Poetry For All episode, and a Mayo Clinic
-Proceedings article on Milton's blindness. Parallel was more varied and more grounded in the poem's
-actual problem; Tavily was conventional.
+**Capture 306 — Milton, “Sonnet 19”: neutral.** Both led with the Poetry Foundation text. Tavily
+kept Wikipedia, a general analysis, a Connotations essay, and a full-text copy. Parallel dropped
+Wikipedia for a Cambridge close reading, the Poetry For All episode, and a Mayo Clinic Proceedings
+article on Milton's blindness. Parallel was more varied; Tavily was conventional. Neither stack is
+clearly better.
 
 ---
 
@@ -360,6 +360,7 @@ Checks:
 | Liveness | GET with timeout, follow ≤5 redirects | `dead`, `timeout` |
 | Soft-404 | final URL is root, title/body matches site root, known patterns | `soft_404` |
 | Domain reputation | allow/deny lists, TLD heuristics, parked-page patterns, malware feed | `blocked` |
+| Ad/popup density | count ad-tech markers (AdThrive/Raptive, DoubleClick), sticky ad units, subscribe modals in fetched HTML; cache by domain | `ad_heavy`; downrank, never card 1 |
 | Quote grounding | normalize whitespace, find span in fetched text | `ungrounded` |
 | Entity | resolve to canonical id; reject ambiguous | `ambiguous` |
 | Seen | URL/canonical/entity in captures/items/feedback | `seen` |
@@ -368,6 +369,10 @@ Checks:
 | Paywall/auth | detect login wall; do not bypass | `unreadable` |
 
 Retain rejected items with a reason. They are the eval's negative examples and the debugging trail.
+
+Provider result fields do not carry an ad/popup signal: Tavily's `score` is relevance (the
+Interesting Literature result scored 0.73), and Parallel exposes rank only. Ad density must come
+from a fetch-time check or a cached domain-quality record, not from the search response.
 
 ---
 
