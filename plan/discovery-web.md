@@ -252,6 +252,12 @@ graphic was absent; four cards were shared. Tavily's differentiator was the Clar
 essay; Parallel's was the Bryn Mawr review of *Plutarch's Lives: Parallelism and Purpose*. The BMCR
 review is more directly about chronological/thematic networks, but the margin is small.
 
+**Capture 490 — Zeckhauser, “Investing in the Unknown and Unknowable”: Parallel basic, narrow.**
+Both led with the paper. Parallel was more investor-theory specific: Pascal Unger's venture/AI
+recommendation, Greenbackd's maxims, and Larry Summers's SSRN comment. Tavily kept the paper, a
+summary, a sidecar-investing application, the Farnam Street interview, and Wikipedia. Parallel had
+the sharper analytical set; Tavily was easier to enter.
+
 ---
 
 ## 5. Tool contracts
