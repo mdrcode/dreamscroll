@@ -358,6 +358,11 @@ its Chaitin transcript supplies the primary anecdote. Source quality carries the
 review, ComicsAlliance history, and a reading order. Tavily was mostly fan blogs and Wikipedia.
 Parallel clearly won on the specific issue.
 
+**Capture 775 — San Francisco North Beach, 1982: neutral.** Tavily kept the exact 1976 same-corner
+photo and the exact December 11, 1982 Blasters setlist. Parallel gave broader North Beach/Tower
+history, 1980s neighborhood photos, and the English Beat tour page. Tavily was better on the
+artifact; Parallel on context. No clear edge.
+
 ---
 
 ## 5. Tool contracts
