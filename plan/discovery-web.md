@@ -318,6 +318,10 @@ Parallel had a playable ClassicReload copy plus Giant Bomb and a VCF forum threa
 card is a fan/developer blog about the game, **not** Kenneth Morse's own account — the post
 explicitly asks how to contact Morse. With that correction, neither stack has a clear edge.
 
+**Capture 758 — Schridde Motorola “House of the Future”: Tavily basic.** Parallel lost Flashbak's
+campaign image set and the Smithsonian/Googie context, replacing them with broader mid-century
+essays. That was a specificity failure on a specific illustration. Tavily was clearly better.
+
 ---
 
 ## 5. Tool contracts
