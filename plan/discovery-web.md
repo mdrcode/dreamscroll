@@ -344,10 +344,15 @@ unidentified. Parallel used stronger institutional art sources (Royal Academy, T
 Tavily had more specific insomnia/dream essays. Parallel was better authority; neither solved
 identification.
 
-**Capture 769 — Australian 8th Division, Singapore 1941: Parallel basic, slight.** Parallel got the
-primary PDF and AWM/Anzac archives but duplicated nma.gov.au and only had four domains; it warned
-honestly. Tavily was broader and more accessible. Parallel was better on archival depth; Tavily was
-better UX.
+**Capture 769 — Australian 8th Division, Singapore 1941: neutral.** Parallel got the primary PDF and
+AWM/Anzac archives but duplicated nma.gov.au and only had four domains; it warned honestly. Tavily
+was broader and more accessible. Parallel was better on archival depth; Tavily was better UX.
+Neither stack clearly wins.
+
+**Capture 770 — Gödel and empiricism: neutral.** Parallel had the stronger philosophical frame:
+Chaitin interview transcript, Edge, Prospect, and SEP. Tavily kept NDPR, arXiv, Marginalian, and
+Wikipedia. Only Tavily warned that Lev Dusseljee's cited paper was absent; Parallel did not. Source
+quality favored Parallel, honesty favored Tavily.
 
 ---
 
