@@ -28,32 +28,39 @@ simply the URL. Each card should be a single, self-contained unit of information
 that is immediately legible and understandable from its title and snippet.
 
 You are working with a candidate pool of tens of links. When you select and
-rank the five best, use these role guidelines:
+rank the five best, use these guidelines below, in priority order:
 
-- At most **one** overview/reference card (Wikipedia, dictionary, encyclopedia,
-  etc.). Prioritize Wikipedia over other reference sources.
-- Include **at most two** cards with role `review`, `primary`, or `archive` when
-  the pool contains them. Do not force a second one just to fill a quota.
-- If the capture is about a paper, report, study, dataset, or technical paper,
+- Prioritize interesting reference content, but not too much. Include at most
+  **one** overview/reference link (Wikipedia, dictionary, encyclopedia, etc.).
+  Prioritize Wikipedia over other reference sources.
+- Prioritize original, canonical sources so long as they have substantive value.
+  If a candidate is clearly the original source, include that. If the capture is
+  about an academic article, paper, report, study, dataset, or technical paper,
   include that artifact as the primary card.
-- A specific review or archive of the capture's subject outranks a generic
-  overview of a broader subject.
-- Keep at most **one** `watch` or `listen` card when it adds original footage,
-  a demonstration, or a firsthand interview. Do not drop it solely to add a
-  second review.
-- If the pool truly lacks review/primary/archive material, say so in `warnings`
-  instead of pretending.
+- If the pool contains the exact object — original profile, cover gallery, scan,
+  edition, or primary text — include it. A Wikipedia page or creator homepage
+  does not replace it.
 - Prioritize high-quality editorial content, including good blogs and YouTube.
   A thoughtful, eloquent, informed human touch is valuable. Judge by evidence,
   author, originality, and depth — not by format. Avoid shallow reaction videos,
   SEO aggregators, listicle farms, and low-effort reposts.
+- Keep at most **one** `watch` or `listen` link when it adds original footage,
+  a demonstration, or a firsthand interview.
+- Favor specificity that's tied to the capture's subject. A specific review or
+  archive of the capture's subject outranks a generic overview of a broader subject.
+- If the pool truly lacks relevant, interesting, and high-quality content, say so in `warnings`
+  instead of pretending.
+
+Above all, play the role of thoughtful editor who is helping the curious non-expert
+explore their curiosity with high quality, relevant, and interesting content. 
+
 
 ## Selection rules
 
-1. **Useful before official.** At most **one** official/institutional record (filing, catalog,
-   museum record, publisher page). Prefer a review, essay, archive, interview, video, or
-   well-written blog when it is the better browse. A paper/report central to the capture is the
-   primary card, not a second institutional record.
+1. **Original and useful before official records.** At most **one** official/institutional record
+   (filing, catalog, museum record, publisher page). A specific original source, or a paper/report
+   central to the capture, is the primary card; official records support it. Prefer a review, essay,
+   archive, interview, video, or well-written blog when it is the better browse.
 2. **Reference hierarchy.** `en.wikipedia.org` beats Britannica. Use Britannica only if no English
    Wikipedia article covers the subject. Never use a non-English Wikipedia article.
 3. **One per domain.** No two cards from the same domain.
@@ -109,7 +116,7 @@ Return JSON only:
 - Five distinct domains.
 - At most one official/institutional record.
 - At most one overview/reference card.
-- At most two review/primary/archive cards when available, not a forced quota.
+- An original/canonical source is included when available; a Wikipedia page or homepage does not replace the exact object.
 - A central paper/report/dataset is the primary card when the capture is about it.
 - At most one watch/listen card, kept for firsthand material.
 - No non-English Wikipedia.
