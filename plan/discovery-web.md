@@ -395,9 +395,11 @@ the submersible itself and visual access. Lean Tavily.
 and verification-focused (Lean 4, IHES, Quanta, Waterloo); Tavily was more mainstream (Nature,
 Anthropic, press). Parallel better addressed whether the proof was real; Tavily had more context.
 
-**Capture 790 — Wim Wenders, Butte, Montana 2003: Parallel basic.** Parallel got Wenders' own site,
-Design Observer, AnOther, and M&E; Tavily was more film-context heavy (Sony, Vantage, LA Times).
-Parallel was better on the photography series; Tavily was better on the film.
+**Capture 790 — Wim Wenders, Butte, Montana 2003: neutral.** Parallel put four of five cards on the
+same *Places, Strange and Quiet* exhibition/series: Aesthetica, Design Observer, AnOther, and
+Wenders' official gallery. They add different roles — review, curator interview, primary gallery —
+but over-concentrate one object. Tavily was more film-context heavy (Sony, Vantage, LA Times) and
+less photo-specific. Redundancy offsets Parallel's specificity.
 
 ---
 
