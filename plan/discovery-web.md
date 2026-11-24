@@ -183,7 +183,9 @@ Runs: [eval/websearch_202611/parallel/README.md](../eval/websearch_202611/parall
 
 Table notation: `[P#]` / `[T#]` is the link's **best rank anywhere in that provider's candidate
 set**, not its rank in the other provider's top five. `# > 5` means candidate-only; `[—]` means
-absent from the candidate set.
+absent from the candidate set. Canonicalize duplicate variants (`/comments`, trailing slash, tracking
+params) before taking the best rank; otherwise a rank-1 comments page can hide behind a rank-4
+article URL.
 
 **Capture 100 — Cousteau / Conshelf II: Tavily basic.** Tavily preserved the YouTube documentary
 and a film-specific page. Parallel basic's only film result was a Film at Lincoln Center Blu-ray
