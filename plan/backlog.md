@@ -255,6 +255,18 @@ this file (git history keeps it) and recorded in `plan/archive/`.
   a *new* run is unaffected. This is the supersede change and the only part of the illumination-history
   work that touches ingest. Tracked as a tolerated tradeoff in `plan/pragmatism.md`.
 
+### Discovery web (from 2026-11-24 walkthrough)
+
+- [ ] **Language preference in the synthesis prompt (v3.6 experiment).** Current prompt only bans
+  non-English Wikipedia; Parallel exposes no language filter (`advanced_settings.location` is a
+  country, not a language). Add a rule that prefers English when quality is comparable, allows a
+  non-English primary/stronger source when its relevance is legible, and never uses non-English
+  Wikipedia. Gate on capture 350 and the 50-capture set.
+- [ ] **Resolve raw PDFs to landing pages/DOIs.** Parallel returns `url`, `title`, `publish_date`,
+  and `excerpts` only — no content type or language. Detect PDFs with HEAD/GET (`Content-Type:
+  application/pdf`, `Content-Disposition`), resolve OJS `/article/download/<id>/<file>` to
+  `/article/view/<id>` or the DOI, and drop generic-title PDFs such as the `YACHANA` card.
+
 ## Deferred — already scoped
 
 Promote an item into **Next** when its trigger fires or it becomes the focus.
