@@ -259,10 +259,16 @@ the sharper analytical set; Tavily was easier to enter. Verification note: Paral
 (`scholar.harvard.edu/.../investing_in_unknown_and_unknowable.pdf`) returns **403 Access Denied**;
 Tavily's T1 CFA PDF is the working copy (200, `application/pdf`, 1.7 MB).
 
-**Capture 498 — Kipling's study at Bateman's: Parallel basic.** Both led with the National Trust.
-Parallel added the Kipling Society and Homes & Antiques, giving the house real literary and
-architectural context. Tavily kept Wikipedia and a YouTube visit. Parallel was the stronger
-editorial stack; Tavily was more accessible.
+**Capture 498 — Kipling's study at Bateman's: Parallel basic, slight lean.** Both led with the
+National Trust. Parallel added the Kipling Society and Homes & Antiques, giving the house real
+literary and architectural context. Tavily kept Wikipedia and a YouTube house visit. Parallel had
+the stronger editorial stack; Tavily's YouTube was genuinely useful, so this is a YouTube test case
+and only a slight Parallel lean.
+
+**Capture 504 — Cirque of the Towers relief map: Parallel basic.** Parallel found the exact
+shadedrelief 3D map; Tavily's primary was a maps.com product page. Both kept the Tom
+Patterson/cartographic-method context, but Tavily lacked the actual map. Clear Parallel win on the
+object.
 
 ---
 
@@ -521,6 +527,10 @@ Evidence from capture **100** (Cousteau / Conshelf II): the query set included
 `basic` returned only the Film at Lincoln Center Blu-ray purchase page at rank 20; Parallel
 `advanced` returned neither the video nor a film page. That is a retrieval/ranking gap, not a prompt
 or query gap.
+
+Second test case: capture **498** (Kipling's study at Bateman's). Tavily's YouTube house visit was
+genuinely useful; Parallel had the stronger editorial stack but no video. The capture is not about a
+film, so this tests whether a video-specific verb should trigger on place/space visits too.
 
 Idea: when a capture clearly concerns a film, performance, demo, music video, lecture, or other
 audiovisual artifact, have the planner emit a dedicated video query and execute a
