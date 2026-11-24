@@ -3,7 +3,11 @@
 **Scope:** prompt-only synthesis over the frozen 50-capture candidate pools. No Tavily, Parallel,
 or other retrieval calls.
 
-## Current state — 2026-11-23
+## Experiment status — 2026-11-23
+
+Canonical decisions live in
+[`plan/discovery-agent.md` §0](../../../plan/discovery-agent.md#0-decisions-from-the-first-eval-2026-11-23).
+This file records experiment mechanics and evidence.
 
 - **v2 is the evaluated reference** on the combined advanced+basic pool. All 50 captures have been
   reviewed.

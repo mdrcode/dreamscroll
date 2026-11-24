@@ -20,7 +20,11 @@ See [`analysis.md`](analysis.md) for the URL/domain comparison and
 [`incremental-queries.md`](incremental-queries.md) for the value of Q2/Q3. The findings below are
 from earlier smaller passes; this 50-capture run is the current data set.
 
-## Decisions — 2026-11-23
+## Decision record
+
+The canonical decisions live in
+[`plan/discovery-agent.md` §0](../plan/discovery-agent.md#0-decisions-from-the-first-eval-2026-11-23).
+This section keeps the evidence behind them.
 
 - **Tavily is good enough for “learn more” discovery.** It is a relevance engine, not the planner;
   the planner still supplies multiple angles and the verifier still filters source quality.

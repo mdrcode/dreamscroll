@@ -34,6 +34,28 @@ The first version should be deliberately small: one user (the founder), one prim
 provider, one strong model, five tools, a hard budget, and a human-rated eval set. The agent earns
 more autonomy and more scope only after the ledger shows it deserves them.
 
+## 0. Decisions from the first eval (2026-11-23)
+
+- **Tavily is good enough for “learn more.”** It is a relevance engine, not the planner; the
+  planner still supplies multiple angles and the verifier still filters source quality.
+- **Use Tavily `basic` by default.** Advanced mostly changes ranking, snippets, and context, not
+  unique high-value candidates: only **8 of 245** combined-pool cards were absent from the basic
+  pool across 50 captures.
+- **Use all three illumination queries.** Q1 alone supports ~49% of final cards; Q1+Q2 ~80%; all
+  three 100%. Q3 contributes ~20% unique cards, including reviews and primary sources.
+- **Basic-only synthesis is the quality-per-cost candidate.** It is roughly **59% cheaper per
+  capture** than advanced+basic; the remaining gap is secondary research/essay depth, not primary
+  objects.
+- **Use the basic-v3 prompt** with exact-object and primary-text preservation. Role balancing was
+  tested and rejected; it moved role counts without reliably improving subjective quality.
+- **v2 combined remains the evaluated reference; basic-v3 is not yet the production prompt.** The
+  basic-v3 prompt has a 10-capture pilot; a full 50-capture audit is the next gate.
+- **Treat prompt comparisons as multi-sample.** v2 at default temperature matched only 1/8 repeated
+  samples; even temperature 0 matched 6/10. Use N=3 consensus and subjective review, not one draw.
+
+Evidence and run mechanics: [eval/websearch_202611/README.md](../eval/websearch_202611/README.md)
+and [experiments/README.md](../eval/websearch_202611/experiments/README.md).
+
 ---
 
 ## 1. What we are building
