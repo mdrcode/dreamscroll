@@ -11,15 +11,17 @@ This file records experiment mechanics and evidence.
 
 - **v2 is the evaluated reference** on the combined advanced+basic pool. All 50 captures have been
   reviewed.
-- **basic-v3 is the best basic-only candidate.** It adds exact-object and primary-text preservation
-  to the role-free v2 structure; the pilot recovered the ROM cover gallery, the Myspace Tom profile,
-  and the Gutenberg text without observed regressions.
+- **The basic-v3 prompt is the best basic-only candidate.** It lives at
+  [`prompts/discovery_synthesis_tavily_basic.md`](../../../prompts/discovery_synthesis_tavily_basic.md). It adds exact-object
+  and primary-text preservation to the role-free v2 structure; the pilot recovered the ROM cover
+  gallery, the Myspace Tom profile, and the Gutenberg text without observed regressions.
 - **Role balancing was tested and rejected.** Role quotas moved the role mix but did not reliably
   improve subjective quality; they are not a target.
 - **Basic-only is the quality-per-cost candidate.** It is roughly **59% cheaper per capture** than
   advanced+basic. The remaining gap is secondary research/essay depth, not primary objects.
-- **The basic-only prompt has only a 10-capture pilot.** A full 50-capture audit is still needed
-  before treating it as the production prompt.
+- **A full 50-capture basic-only set exists** at `runs/prompt-basic-v3-final/` (one sample per
+  capture, 50/50 valid). The 10-capture pilot preceded it; a subjective audit of the full set is
+  still the next gate.
 - **Single-run comparisons are noise.** v2 at default temperature matched only 1/8 repeated samples;
   even temperature 0 matched 6/10. Use N=3 consensus and subjective review, not one draw.
 
@@ -48,6 +50,23 @@ eval/websearch_202611/experiments/runs/<prompt-version>/capture-<id>.json
 ```
 
 No writes to the capture folders.
+
+## Canonical basic-only set
+
+`runs/prompt-basic-v3-final/` is the 50-capture comparison set for the current best prompt.
+
+| field | value |
+| --- | --- |
+| prompt | [`prompts/discovery_synthesis_tavily_basic.md`](../../../prompts/discovery_synthesis_tavily_basic.md) |
+| pool | `experiments/inputs-basic/` |
+| model | `gemini-3.8-flash` |
+| temperature | 0 |
+| samples | 1 per capture |
+| coverage | 50/50 captures, 50/50 validated |
+| manifest | `runs/prompt-basic-v3-final/manifest.json` |
+
+Use this directory for Parallel comparisons. `runs/` is gitignored, so the path and manifest are
+local; this section is the tracked pointer.
 
 ## Review pages
 

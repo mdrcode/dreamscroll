@@ -46,8 +46,9 @@ more autonomy and more scope only after the ledger shows it deserves them.
 - **Basic-only synthesis is the quality-per-cost candidate.** It is roughly **59% cheaper per
   capture** than advanced+basic; the remaining gap is secondary research/essay depth, not primary
   objects.
-- **Use the basic-v3 prompt** with exact-object and primary-text preservation. Role balancing was
-  tested and rejected; it moved role counts without reliably improving subjective quality.
+- **Use the basic-v3 prompt** — [prompts/discovery_synthesis_tavily_basic.md](../prompts/discovery_synthesis_tavily_basic.md) —
+  with exact-object and primary-text preservation. Role balancing was tested and rejected; it moved
+  role counts without reliably improving subjective quality.
 - **v2 combined remains the evaluated reference; basic-v3 is not yet the production prompt.** The
   basic-v3 prompt has a 10-capture pilot; a full 50-capture audit is the next gate.
 - **Treat prompt comparisons as multi-sample.** v2 at default temperature matched only 1/8 repeated
