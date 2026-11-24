@@ -286,6 +286,11 @@ cards with NFSA, Senses of Cinema, The Conversation, and Ebert — a much strong
 Tavily kept the trailer and BFI list. Parallel was better for criticism; Tavily was better for
 primary footage.
 
+**Capture 714 — Retail/dining chains vs home values: Tavily basic.** Both missed Sunderji's original
+analysis, and neither warned. Tavily's first card was coverage of Sunderji's exact study; Parallel
+never mentioned it. Parallel had stronger academic research (MDPI, SSRN, ScienceDirect), but Tavily
+was closer to the capture's object.
+
 ---
 
 ## 5. Tool contracts
