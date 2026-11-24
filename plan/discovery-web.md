@@ -391,6 +391,10 @@ systems page, WHOI, the maritime museum, and a YouTube tour; Parallel added Nati
 USNI, and a ScienceDirect depth study. Parallel was stronger on research; Tavily was stronger on
 the submersible itself and visual access. Lean Tavily.
 
+**Capture 789 — “remark.pdf” Riemann Hypothesis claim: Parallel basic.** Parallel was more technical
+and verification-focused (Lean 4, IHES, Quanta, Waterloo); Tavily was more mainstream (Nature,
+Anthropic, press). Parallel better addressed whether the proof was real; Tavily had more context.
+
 ---
 
 ## 5. Tool contracts
