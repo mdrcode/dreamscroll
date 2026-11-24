@@ -339,6 +339,11 @@ failure, not a retrieval miss; Tavily still wins on author context.
 slots with Audubon and Vermont Public, strengthening the research frame; Tavily kept the tagging demo
 and Global News. Parallel was better on context, Tavily on the demonstration. No clear edge.
 
+**Capture 768 — Surrealist painting / insomnia: Parallel basic.** Both warned the exact painting was
+unidentified. Parallel used stronger institutional art sources (Royal Academy, Tate, Arts Society);
+Tavily had more specific insomnia/dream essays. Parallel was better authority; neither solved
+identification.
+
 ---
 
 ## 5. Tool contracts
