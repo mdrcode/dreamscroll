@@ -364,6 +364,10 @@ December 11, 1982 Blasters setlist. Parallel has 1970s/80s North Beach photos, t
 page, Tower Records history, and skyline context. With the false exact-photo claim removed, Parallel
 has the better context stack.
 
+**Capture 778 — EmbeddingGemma 2: Parallel basic.** Parallel used DeepMind and Google AI first-party
+sources; Tavily used the Google Developers Blog and a YouTube explainer. Parallel was more
+authoritative; Tavily was more accessible. Both kept arXiv and Hugging Face.
+
 ---
 
 ## 5. Tool contracts
