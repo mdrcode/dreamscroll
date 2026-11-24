@@ -330,6 +330,10 @@ literary/philosophical stack; Tavily was better on art. Parallel was slightly st
 advice and dropped Saveur/Wikipedia; Tavily kept the official guide and a video. Parallel was the
 better balanced no-dig stack, with creator, overview, and institutional context.
 
+**Capture 766 — Gary Bernhardt, Kernighan's Law / vibe coding: Tavily basic.** Both missed
+Bernhardt's specific post. Tavily warned and kept Destroy All Software; Parallel silently returned
+generic vibe-coding commentary and lost the author entirely. Clear Parallel model failure.
+
 ---
 
 ## 5. Tool contracts
