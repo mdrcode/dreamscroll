@@ -386,6 +386,10 @@ Wikipedia and a memoir. Parallel was stronger for the paper's legal debate.
 added Wired's oral history; Tavily added Architectural Digest's photographer profile. Neither stack
 has a clear edge.
 
+**Capture 788 — James Cameron, Challenger Deep: Parallel basic.** Parallel added National Geographic,
+USNI, and a ScienceDirect depth study; Tavily kept the official systems page, WHOI, Wikipedia, the
+museum, and a YouTube tour. Parallel was stronger on dive history/research; Tavily was more visual.
+
 ---
 
 ## 5. Tool contracts
