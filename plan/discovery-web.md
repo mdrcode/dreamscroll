@@ -401,6 +401,10 @@ Wenders' official gallery. They add different roles — review, curator intervie
 but over-concentrate one object. Tavily was more film-context heavy (Sony, Vantage, LA Times) and
 less photo-specific. Redundancy offsets Parallel's specificity.
 
+**Capture 792 — Kissinger, “The Meaning of History”: neutral.** Both used the thesis reader, Crimson,
+and Kissinger Rule. Parallel added Hoover and Foreign Affairs; Tavily added Providence and SAIS.
+Parallel was stronger on retrospective assessment; Tavily on the thesis institution. No clear edge.
+
 ---
 
 ## 5. Tool contracts
