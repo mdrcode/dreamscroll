@@ -368,6 +368,11 @@ has the better context stack.
 sources; Tavily used the Google Developers Blog and a YouTube explainer. Parallel was more
 authoritative; Tavily was more accessible. Both kept arXiv and Hugging Face.
 
+**Capture 779 — Princess Cafe linen postcard: Parallel basic.** Parallel got Postcardy, the local Post
+Bulletin story, Teich, and the Newberry archive; Tavily had the family obituary and Collectors
+Weekly. Parallel was better on the postcard/archive object; Tavily was better on local family
+history.
+
 ---
 
 ## 5. Tool contracts
