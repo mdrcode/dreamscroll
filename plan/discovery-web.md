@@ -407,6 +407,10 @@ Parallel was stronger on retrospective assessment; Tavily on the thesis institut
 Format note: Parallel's P1 linked the raw `.md` source; Tavily's T1 linked the rendered HTML, which
 is the better card. Neutral overall, but the format issue is queued.
 
+**Capture 794 — Abel Ferrara, *The Blackout*: Parallel basic.** Parallel was review-heavy (Screen
+Slate, Adrian Martin, Senses, AV Club); Tavily had Metrograph and Ferrara's own interview. Tavily was
+better on the director/primary voice; Parallel was better on criticism.
+
 ---
 
 ## 5. Tool contracts
