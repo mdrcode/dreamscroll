@@ -270,11 +270,16 @@ shadedrelief 3D map; Tavily's primary was a maps.com product page. Both kept the
 Patterson/cartographic-method context, but Tavily lacked the actual map. Clear Parallel win on the
 object.
 
-**Capture 538 — Nietzsche / New Objectivity graphic: Tavily basic, narrow.** Both warned that the
-exact painting was unidentified. Tavily was more varied: a focused chapter of the primary text,
-Artforum's exhibition review, LACMA, a New Objectivity definition, and a Nietzsche overview.
-Parallel had the full text plus three art-context sources, but wasted a slot on a second copy of
-*Beyond Good and Evil* (Gutenberg + Neocities). Tavily was the cleaner stack.
+**Capture 538 — Nietzsche / New Objectivity graphic: Parallel basic, slight lean.** Both warned that
+the exact painting was unidentified. Parallel had the full text plus LACMA, Wikipedia, and Art in
+Context, giving broader art coverage directly tied to the image. Tavily had strong Artforum and
+Daily Philosophy cards, but its Ketterer definition was weak. Parallel's duplicate *Beyond Good and
+Evil* copy keeps the edge slight.
+
+**Capture 541 — “Wifejak” illuminated-manuscript parody: Parallel basic.** Parallel found the exact
+Know Your Meme image and added medieval-meme context from Tulane and Lampoon. Tavily had the original
+X post and a YouTube explainer but no exact image. Parallel was the better artifact-first stack;
+Tavily's YouTube card was the weakest.
 
 ---
 
