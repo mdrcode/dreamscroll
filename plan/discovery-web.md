@@ -420,6 +420,10 @@ Rockwell Center, JSTOR Daily, NBC, and LOC to the Thanksgiving-football context;
 Artforum, Art Blart, and the Post archive. Parallel was more historical; Tavily was more art-critical
 and closer to the exact cover.
 
+**Capture 797 — Jefferson to Adams, 1812: Parallel basic.** Parallel found the Founders primary
+letter, Lapham, Monticello libraries, and Encyclopedia Virginia; Tavily had the NH Center letter,
+Constitution Center, and YouTube. Parallel was better on the primary source and reading life.
+
 ---
 
 ## 5. Tool contracts
