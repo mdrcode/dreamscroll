@@ -373,6 +373,11 @@ Bulletin story, Teich, and the Newberry archive; Tavily had the family obituary 
 Weekly. Parallel was better on the postcard/archive object; Tavily was better on local family
 history.
 
+**Capture 780 — MIT Media Lab wearable computing: neutral.** Parallel built a stronger history of
+WearComp/WearCam with Mann, Toronto, Tech Review, and CHM; Tavily kept the MIT project roster and
+Starner/Wikipedia. Tavily was better on the exact people; Parallel was better on context. No clear
+edge.
+
 ---
 
 ## 5. Tool contracts
