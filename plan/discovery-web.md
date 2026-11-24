@@ -326,6 +326,10 @@ still covered the visual culture. Tavily is more specific; Parallel is broader. 
 Artforum/Minerva art-theology frame for Publishers Weekly, Dalkey, and PhilPapers. That was a better
 literary/philosophical stack; Tavily was better on art. Parallel was slightly stronger for the novel.
 
+**Capture 764 — Charles Dowding YouTube channel: Parallel basic.** Parallel added RHS's independent
+advice and dropped Saveur/Wikipedia; Tavily kept the official guide and a video. Parallel was the
+better balanced no-dig stack, with creator, overview, and institutional context.
+
 ---
 
 ## 5. Tool contracts
