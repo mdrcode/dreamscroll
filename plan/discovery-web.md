@@ -200,6 +200,11 @@ Eames chairs. Tavily kept the Lilly Reich co-design credit and the Eames Foundat
 Tapiovaara results were generic and never identified the lamp. Parallel wins on object coverage;
 Tavily wins on attribution.
 
+**Capture 199 — David Lynch’s sixteen favorite films: Parallel basic.** Both found the Open Culture
+list. Parallel replaced Tavily's Wikipedia/Substack filler with BFI, Senses of Cinema, Something
+Curated, and Far Out, all tied to Lynch's influences. Tavily's BFI list was about *Twin Peaks*, not
+the sixteen-film montage. Clear Parallel win.
+
 ---
 
 ## 5. Tool contracts
