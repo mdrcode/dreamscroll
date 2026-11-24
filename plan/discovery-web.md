@@ -296,6 +296,12 @@ portrait gallery and the Art Fund bust; Tavily drifted toward Conrad's literary 
 of Darkness*. Parallel was better on the portraiture object. Both warned that the exact six-panel
 study was missing.
 
+**Capture 730 — QJE Bronze Age trade paper: Tavily basic, narrow.** Both included the paper.
+Tavily had the free author PDF; Parallel had the QJE version and correctly flagged it paywalled.
+Parallel paired it with Sciences Po, Archaeology, and Livius; Tavily added the Walters tablet, WaPo
+narrative, and Wikipedia. Tavily was better on access to the exact paper; Parallel was better on the
+archaeological context.
+
 ---
 
 ## 5. Tool contracts
