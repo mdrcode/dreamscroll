@@ -259,6 +259,11 @@ the sharper analytical set; Tavily was easier to enter. Verification note: Paral
 (`scholar.harvard.edu/.../investing_in_unknown_and_unknowable.pdf`) returns **403 Access Denied**;
 Tavily's T1 CFA PDF is the working copy (200, `application/pdf`, 1.7 MB).
 
+**Capture 498 — Kipling's study at Bateman's: Parallel basic.** Both led with the National Trust.
+Parallel added the Kipling Society and Homes & Antiques, giving the house real literary and
+architectural context. Tavily kept Wikipedia and a YouTube visit. Parallel was the stronger
+editorial stack; Tavily was more accessible.
+
 ---
 
 ## 5. Tool contracts
