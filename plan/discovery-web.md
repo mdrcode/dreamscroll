@@ -221,7 +221,8 @@ clearly better.
 lobby image or warned about it. Tavily was more legible: Modern Magazine, ArtDeco.org, a direct PIII
 article, Wikipedia, and a general 1930s Cuba video. Parallel was more specific to the interior: the
 SAH field report describes the lobby firsthand, Prensa Latina has photos, and the JAE PDF is
-scholarly. Parallel's Yachana card is opaque; Tavily's YouTube card is weak.
+scholarly. Parallel's Yachana card is opaque — the source is a legitimate peer-reviewed article, but
+the model surfaced the journal name instead of the article title. Tavily's YouTube card is weak.
 
 ---
 
