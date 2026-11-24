@@ -286,10 +286,15 @@ cards with NFSA, Senses of Cinema, The Conversation, and Ebert — a much strong
 Tavily kept the trailer and BFI list. Parallel was better for criticism; Tavily was better for
 primary footage.
 
-**Capture 714 — Retail/dining chains vs home values: Tavily basic.** Both missed Sunderji's original
-analysis, and neither warned. Tavily's first card was coverage of Sunderji's exact study; Parallel
-never mentioned it. Parallel had stronger academic research (MDPI, SSRN, ScienceDirect), but Tavily
-was closer to the capture's object.
+**Capture 714 — Retail/dining chains vs home values: Parallel basic.** Both missed Sunderji's
+original analysis, and neither warned. Tavily's first card was coverage of Sunderji's exact study,
+but it is a secondary summary; Parallel had the stronger research set (MDPI, SSRN, ScienceDirect)
+and better captured the economic-analysis frame.
+
+**Capture 728 — Joseph Conrad photographic study: Parallel basic.** Parallel got the Culture.pl
+portrait gallery and the Art Fund bust; Tavily drifted toward Conrad's literary biography and *Heart
+of Darkness*. Parallel was better on the portraiture object. Both warned that the exact six-panel
+study was missing.
 
 ---
 
