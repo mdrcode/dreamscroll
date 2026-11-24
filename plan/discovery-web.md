@@ -404,6 +404,8 @@ less photo-specific. Redundancy offsets Parallel's specificity.
 **Capture 792 — Kissinger, “The Meaning of History”: neutral.** Both used the thesis reader, Crimson,
 and Kissinger Rule. Parallel added Hoover and Foreign Affairs; Tavily added Providence and SAIS.
 Parallel was stronger on retrospective assessment; Tavily on the thesis institution. No clear edge.
+Format note: Parallel's P1 linked the raw `.md` source; Tavily's T1 linked the rendered HTML, which
+is the better card. Neutral overall, but the format issue is queued.
 
 ---
 

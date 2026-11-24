@@ -267,6 +267,11 @@ this file (git history keeps it) and recorded in `plan/archive/`.
   and `excerpts` only — no content type or language. Detect PDFs with HEAD/GET (`Content-Type:
   application/pdf`, `Content-Disposition`), resolve OJS `/article/download/<id>/<file>` to
   `/article/view/<id>` or the DOI, and drop generic-title PDFs such as the `YACHANA` card.
+- [ ] **Prefer rendered HTML over raw source files.** When the candidate set contains the same
+  document in multiple formats, prefer the rendered/readable version for the card; raw `.md`, `.txt`,
+  and `.tex` files are often unreadable in browsers. Evidence: 792 Parallel P1 linked
+  `.../docs/kissinger_thesis.md`; Tavily T1 linked the rendered `.../kissinger_thesis.html`. Treat
+  raw source as a fallback, not the primary card.
 - [ ] **Named creator/source absence.** If the capture names a specific creator and artifact, and the
   exact source is absent, require a warning; do not let generic topical articles satisfy the stack.
   If the creator's homepage is present but its title/snippet is generic, resolve it to the specific
