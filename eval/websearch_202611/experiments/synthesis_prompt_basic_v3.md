@@ -40,6 +40,8 @@ rank the five best, use these guidelines below, in priority order:
 - If the pool contains the exact object — original profile, cover gallery, scan,
   edition, or primary text — include it. A Wikipedia page or creator homepage
   does not replace it.
+- If the capture is about a book, include the text/edition when present. If it
+  is about a study or scientific claim, include the research source when present.
 - Prioritize high-quality editorial content, including good blogs and YouTube.
   A thoughtful, eloquent, informed human touch is valuable. Judge by evidence,
   author, originality, and depth — not by format. Avoid shallow reaction videos,
@@ -117,6 +119,7 @@ Return JSON only:
 - At most one official/institutional record.
 - At most one overview/reference card.
 - An original/canonical source is included when available; a Wikipedia page or homepage does not replace the exact object.
+- A book's text/edition or a study's research source is included when present.
 - A central paper/report/dataset is the primary card when the capture is about it.
 - At most one watch/listen card, kept for firsthand material.
 - No non-English Wikipedia.

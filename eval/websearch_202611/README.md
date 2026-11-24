@@ -20,6 +20,21 @@ See [`analysis.md`](analysis.md) for the URL/domain comparison and
 [`incremental-queries.md`](incremental-queries.md) for the value of Q2/Q3. The findings below are
 from earlier smaller passes; this 50-capture run is the current data set.
 
+## Decisions — 2026-11-23
+
+- **Tavily is good enough for “learn more” discovery.** It is a relevance engine, not the planner;
+  the planner still supplies multiple angles and the verifier still filters source quality.
+- **Use `basic` depth by default.** Advanced mainly changes ranking, snippets, and context; it rarely
+  adds a high-value candidate that basic lacks. In the card-provenance audit, only **8 of 245**
+  combined-pool cards were absent from the basic pool; **105 of 113** dropped cards were available
+  and simply not selected.
+- **Use all three illumination-sourced queries.** Q1 alone supports ~49% of the final cards;
+  Q1+Q2 ~80%; all three 100%. Q3 contributes ~20% unique cards, including reviews and primary
+  sources.
+- **Basic-only synthesis is viable.** The basic-only prompt is roughly **59% cheaper per capture**
+  than advanced+basic; the remaining gap is secondary research/essay depth, not primary objects.
+  See [`experiments/README.md`](experiments/README.md) for the prompt state.
+
 ## Layout
 
 ```text

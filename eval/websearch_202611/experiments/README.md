@@ -3,6 +3,22 @@
 **Scope:** prompt-only synthesis over the frozen 50-capture candidate pools. No Tavily, Parallel,
 or other retrieval calls.
 
+## Current state — 2026-11-23
+
+- **v2 is the evaluated reference** on the combined advanced+basic pool. All 50 captures have been
+  reviewed.
+- **basic-v3 is the best basic-only candidate.** It adds exact-object and primary-text preservation
+  to the role-free v2 structure; the pilot recovered the ROM cover gallery, the Myspace Tom profile,
+  and the Gutenberg text without observed regressions.
+- **Role balancing was tested and rejected.** Role quotas moved the role mix but did not reliably
+  improve subjective quality; they are not a target.
+- **Basic-only is the quality-per-cost candidate.** It is roughly **59% cheaper per capture** than
+  advanced+basic. The remaining gap is secondary research/essay depth, not primary objects.
+- **The basic-only prompt has only a 10-capture pilot.** A full 50-capture audit is still needed
+  before treating it as the production prompt.
+- **Single-run comparisons are noise.** v2 at default temperature matched only 1/8 repeated samples;
+  even temperature 0 matched 6/10. Use N=3 consensus and subjective review, not one draw.
+
 ## Evaluation set
 
 All 50 captures are **development**. All were reviewed, and the prompt rules were derived from that

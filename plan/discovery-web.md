@@ -1,6 +1,7 @@
 # Web access for the discovery agent
 
-**Status:** Research — active (2026-11-21). Input to [discovery-agent.md](discovery-agent.md).
+**Status:** Research — active (2026-11-23; Tavily basic-depth decision measured). Input to
+[discovery-agent.md](discovery-agent.md).
 
 **Question:** how should the agent search, read, and verify the web — which APIs, at what cost, with
 what security posture?
@@ -128,7 +129,7 @@ discovery eval must measure:
 
 | Job | Provider | Why |
 | --- | --- | --- |
-| Search, default | **Tavily Search, `basic`, 20 results** | same top results as advanced; cheaper; use a tail filter |
+| Search, default | **Tavily Search, `basic`, 20 results** | measured default; advanced mostly changes ranking/snippets/context, not unique high-value candidates; one-third the credits |
 | Search, second | **Parallel Search via MCP** | broad/hard threads and index diversity |
 | Search, escalate | **Tavily `advanced`** | only for ambiguous/hard queries or when snippet depth must support `why_this` |
 | Read | **Tavily Extract**; Parallel Extract fallback | same vendors; no extra reader dependency |
@@ -148,6 +149,22 @@ A single index gives a single view of the web. Tavily is the default for per-use
 Parallel via MCP is the second view for broad/hard threads. The tool layer normalizes results so the
 model does not care which provider answered. Two is enough for v1; breadth beyond that is a
 distraction until the eval proves a ceiling.
+
+### 4.4 Measured Tavily decision (2026-11-23)
+
+The 50-capture eval supports **basic as the default**:
+
+- Advanced rarely adds a high-value candidate basic lacks: **8 of 245** combined-pool synthesis
+  cards were absent from the basic pool; **105 of 113** dropped cards were available and simply not
+  selected.
+- Use **all three** illumination-sourced queries. Q1 alone supports ~49% of final cards; Q1+Q2 ~80%;
+  all three 100%. Q3 contributes ~20% unique cards.
+- Basic-only synthesis is roughly **59% cheaper per capture**. The remaining quality gap is
+  secondary research/essay depth, not primary objects.
+- Tavily remains a relevance engine; the planner still supplies alternate angles and the verifier
+  still filters source quality.
+
+Evidence: [eval/websearch_202611/README.md](../eval/websearch_202611/README.md).
 
 ---
 
