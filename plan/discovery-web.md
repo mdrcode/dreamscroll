@@ -378,6 +378,10 @@ WearComp/WearCam with Mann, Toronto, Tech Review, and CHM; Tavily kept the MIT p
 Starner/Wikipedia. Tavily was better on the exact people; Parallel was better on context. No clear
 edge.
 
+**Capture 781 — Posner, “A Theory of Negligence”: Parallel basic.** Parallel was more academic: LSU
+primer, UChicago Law Review, Wright, and UBalt risk-utility; Tavily was more accessible with
+Wikipedia and a memoir. Parallel was stronger for the paper's legal debate.
+
 ---
 
 ## 5. Tool contracts
