@@ -267,6 +267,13 @@ this file (git history keeps it) and recorded in `plan/archive/`.
   and `excerpts` only — no content type or language. Detect PDFs with HEAD/GET (`Content-Type:
   application/pdf`, `Content-Disposition`), resolve OJS `/article/download/<id>/<file>` to
   `/article/view/<id>` or the DOI, and drop generic-title PDFs such as the `YACHANA` card.
+- [ ] **Named creator/source absence.** If the capture names a specific creator and artifact, and the
+  exact source is absent, require a warning; do not let generic topical articles satisfy the stack.
+  If the creator's homepage is present but its title/snippet is generic, resolve it to the specific
+  post or treat it as context, not a card. Evidence: 766 Parallel had `destroyallsoftware.com` at
+  candidate rank 20 with a generic screencast snippet; it selected five generic vibe-coding
+  analyses and warned about nothing. Actionability unclear; likely needs both a prompt rule and
+  candidate metadata.
 - [ ] **Originality/access rule for papers and editions.** When the candidate set contains multiple
   copies of the same work, collapse them to one card: prefer the direct artifact over a summary, and
   the free full text over a paywalled publisher page; use the canonical/publisher page only when no

@@ -335,6 +335,10 @@ Bernhardt's specific post. Tavily warned and selected Destroy All Software; Para
 Destroy All Software at candidate rank 20 but did not select it or warn. That is a selection/warning
 failure, not a retrieval miss; Tavily still wins on author context.
 
+**Capture 767 — Solar-powered monarch transmitters: neutral.** Parallel replaced Tavily's news/video
+slots with Audubon and Vermont Public, strengthening the research frame; Tavily kept the tagging demo
+and Global News. Parallel was better on context, Tavily on the demonstration. No clear edge.
+
 ---
 
 ## 5. Tool contracts
