@@ -194,6 +194,12 @@ repos (Aman, maxpool, a GitHub markdown list) but missed ResNet and the Transfor
 the arXiv ResNet paper and Google's Transformer post. Parallel's annotated list is good context, but
 the capture is about the papers themselves, so Tavily wins.
 
+**Capture 169 — Mies / Barcelona-chair interior: Parallel basic.** Parallel identified the exact
+Tapiovaara **Maija 30** lamp at Santa & Cole and supplied manufacturer pages for the Barcelona and
+Eames chairs. Tavily kept the Lilly Reich co-design credit and the Eames Foundation archive, but its
+Tapiovaara results were generic and never identified the lamp. Parallel wins on object coverage;
+Tavily wins on attribution.
+
 ---
 
 ## 5. Tool contracts
