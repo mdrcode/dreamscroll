@@ -382,9 +382,9 @@ edge.
 primer, UChicago Law Review, Wright, and UBalt risk-utility; Tavily was more accessible with
 Wikipedia and a memoir. Parallel was stronger for the paper's legal debate.
 
-**Capture 784 — Myspace Tom profile picture: Parallel basic, slight.** Both got the exact Myspace
-profile. Parallel added Wired's oral history; Tavily added Architectural Digest's photographer
-profile. Parallel was slightly better context; neither was weak.
+**Capture 784 — Myspace Tom profile picture: neutral.** Both got the exact Myspace profile. Parallel
+added Wired's oral history; Tavily added Architectural Digest's photographer profile. Neither stack
+has a clear edge.
 
 ---
 
