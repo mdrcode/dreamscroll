@@ -245,6 +245,11 @@ placed Fortier. Tavily added the Mont-Saint-Michel cartulary and a manuscript-di
 connecting to the novel's 15th-century thread. Parallel added translation coverage and a CBC event
 page, but no Mont-Saint-Michel history. Tavily was the better book-plus-place stack.
 
+**Capture 475 — Plutarch timeline: Parallel basic, narrow.** Both warned that the exact timeline
+graphic was absent; four cards were shared. Tavily's differentiator was the Claremont literary
+essay; Parallel's was the Bryn Mawr review of *Plutarch's Lives: Parallelism and Purpose*. The BMCR
+review is more directly about chronological/thematic networks, but the margin is small.
+
 ---
 
 ## 5. Tool contracts

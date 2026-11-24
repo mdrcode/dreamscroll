@@ -261,7 +261,8 @@ this file (git history keeps it) and recorded in `plan/archive/`.
   non-English Wikipedia; Parallel exposes no language filter (`advanced_settings.location` is a
   country, not a language). Add a rule that prefers English when quality is comparable, allows a
   non-English primary/stronger source when its relevance is legible, and never uses non-English
-  Wikipedia. Gate on capture 350 and the 50-capture set.
+  Wikipedia. Evidence: 460's Parallel stack includes a French *À bâbord* review; 350's Yachana card
+  is a Spanish PDF. Gate on captures 350 and 460, then the 50-capture set.
 - [ ] **Resolve raw PDFs to landing pages/DOIs.** Parallel returns `url`, `title`, `publish_date`,
   and `excerpts` only — no content type or language. Detect PDFs with HEAD/GET (`Content-Type:
   application/pdf`, `Content-Disposition`), resolve OJS `/article/download/<id>/<file>` to
