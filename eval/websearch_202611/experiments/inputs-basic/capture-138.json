@@ -1,0 +1,496 @@
+{
+  "capture": {
+    "id": 138,
+    "created_at": "2026-01-06",
+    "summary": "A curated list of 30 essential machine learning and AI papers recommended by OpenAI cofounder Ilya Sutskever, highlighting core concepts in deep learning.",
+    "details": "This post highlights Ilya Sutskever's widely circulated list of foundational reading materials for mastering deep learning and artificial intelligence. Sutskever famously noted that thoroughly understanding these specific works covers approximately 90% of what matters in modern AI research.  The reading list spans critical architectural breakthroughs like 'Attention is All You Need' and 'Deep Residual Learning for Image Recognition', along with foundational theoretical concepts in Kolmogorov complexity, minimum description length, recurrent architectures, and neural scaling laws. It serves as a rigorous technical syllabus for practitioners looking to understand the principles underlying modern large models.",
+    "suggested_searches": [
+      "Ilya Sutskever 30 reading list",
+      "Attention is All You Need paper",
+      "Deep Residual Learning for Image Recognition paper",
+      "Scaling Laws for Neural Language Models Kaplan"
+    ]
+  },
+  "candidates": [
+    {
+      "url": "https://www.alphaxiv.org/abs/1512.03385",
+      "title": "Deep Residual Learning for Image Recognition | alphaXiv",
+      "domain": "alphaxiv.org",
+      "snippet": "increased depth. On the ImageNet dataset we evaluate residual nets with a depth of up to 152 layers---8x deeper than VGG nets but still having lower complexity. An ensemble of these residual nets achieves 3.57% error on the ImageNet test set. This result won the 1st place on the ILSVRC 2015 classification task. We also present analysis on CIFAR-10 with 100 and 1000 layers. The depth of representations is of central importance for many visual recognition tasks. Solely due to our extremely deep [...] Deeper neural networks are more difficult to train. We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We explicitly reformulate the layers as learning residual functions with reference to the layer inputs, instead of learning unreferenced functions. We provide comprehensive empirical evidence showing that these r",
+      "best_rank": 1,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1706.03762",
+      "title": "1706.03762v7.pdf",
+      "domain": "arxiv.org",
+      "snippet": "## Provided proper attribution is provided, Google hereby grants permission to reproduce the tables and figures in this paper solely for use in journalistic or scholarly works. \n\n# Attention Is All You Need \n\nAshish Vaswani \u2217\n\nGoogle Brain \n\navaswani@google.com \n\nNoam Shazeer \u2217\n\nGoogle Brain \n\nnoam@google.com \n\nNiki Parmar \u2217\n\nGoogle Research \n\nnikip@google.com \n\nJakob Uszkoreit \u2217\n\nGoogle Research \n\nusz@google.com \n\nLlion Jones \u2217\n\nGoogle Research \n\nllion@google.com \n\nAidan N. Gomez \u2217 \u2020 [...] In a self-attention layer all of the keys, values and queries come from the same place, in this case, the output of the previous layer in the encoder. Each position in the encoder can attend to all positions in the previous layer of the encoder. \u2022 Similarly, self-attention layers in the decoder allow each position in the decoder to attend to all positions in the decoder up to and including that positi",
+      "best_rank": 1,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://www.turingpost.com/p/ilya-sutskever-reading-list",
+      "title": "Ilya Sutskever Reading List: 30 Papers He Gave John Carmack",
+      "domain": "turingpost.com",
+      "snippet": "- Order Matters: Sequence to sequence for sets - Investigating the impact of data order on model performance.\n- Scaling Laws for Neural LMs - Empirical study on the scaling laws of language model performance.\n- A Tutorial Introduction to the Minimum Description Length Principle - Tutorial on the MDL principle in model selection and inference.\n- Keeping Neural Networks Simple by Minimizing the Description Length of the Weights - Method to improve neural network generalization by minimizing weight description length.\n- Machine Super Intelligence DissertationMachine Super Intelligence Dissertation - Study on optimal behavior of agents in computable environments. [...] ### Papers on RNNs, LSTMs, and Transformers\n\n1. Recurrent Neural Network Regularization - Enhancement to LSTM units for better overfitting prevention.\n2. Pointer Networks - Novel architecture for solving problems with discrete",
+      "best_rank": 1,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://aman.ai/primers/ai/top-30-papers",
+      "title": "Aman's AI Journal \u2022 Primers \u2022 Ilya Sutskever's Top 30",
+      "domain": "aman.ai",
+      "snippet": "Ilya Sutskever\u2019s Top 30 Reading List\n  + The First Law of Complexodynamics\n  + The Unreasonable Effectiveness of Recurrent Neural Networks\n  + Understanding LSTM Networks\n  + Recurrent Neural Network Regularization\n  + Keeping Neural Networks Simple by Minimizing the Description Length of the Weights\n  + Pointer Networks\n  + ImageNet Classification with Deep Convolutional Neural Networks\n  + Order Matters: Sequence to Sequence for Sets\n  + GPipe: Easy Scaling with Micro-Batch Pipeline Parallelism\n  + Deep Residual Learning for Image Recognition\n  + Multi-Scale Context Aggregation by Dilated Convolutions\n  + Neural Message Passing for Quantum Chemistry\n  + Attention Is All You Need\n  + Neural Machine Translation by Jointly Learning to Align and Translate [...] ## Ilya Sutskever\u2019s Top 30 Reading List\n\n Ilya Sutskever shared a list of 30 papers with John Carmack and said, \u201cIf you really lea",
+      "best_rank": 2,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://arxiv.org/abs/1512.03385",
+      "title": "[1512.03385] Deep Residual Learning for Image Recognition",
+      "domain": "arxiv.org",
+      "snippet": "increased depth. On the ImageNet dataset we evaluate residual nets with a depth of up to 152 layers---8x deeper than VGG nets but still having lower complexity. An ensemble of these residual nets achieves 3.57% error on the ImageNet test set. This result won the 1st place on the ILSVRC 2015 classification task. We also present analysis on CIFAR-10 with 100 and 1000 layers. [...] > Abstract:Deeper neural networks are more difficult to train. We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We explicitly reformulate the layers as learning residual functions with reference to the layer inputs, instead of learning unreferenced functions. We provide comprehensive empirical evidence showing that these residual networks are easier to optimize, and can gain accuracy from considerably increased [...] > The depth of",
+      "best_rank": 2,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://medium.com/@adnanmasood/attention-is-all-you-need-explained-like-youre-smart-and-busy-2a3d7436144f",
+      "title": "Attention Is All You Need, explained like you\u2019re smart and busy | by Adnan Masood, PhD. | Medium",
+      "domain": "medium.com",
+      "snippet": "--\n\n--\n\n\u201cAttention Is All You Need\u201d (Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, and Polosukhin) is the 2017 NeurIPS paper from Google Brain/Google Research that introduced the Transformer, a sequence-to-sequence architecture built entirely on attention, eliminating recurrence and convolutions. [...] Its significance is hard to overstate: by making long-range dependencies easier to learn and training far more parallelizable, it delivered state-of-the-art translation quality with dramatically lower training cost, and it became the foundational design behind modern large language models and much of today\u2019s NLP stack.\n\nPress enter or click to view image in full size\n\nIf you take nothing else away, take this: [...] Sitemap\n\nOpen in app\n\nSign in\n\nWrite\n\nSearch\n\nSign in\n\nMember-only story\n\nTransformer Architecture\n\nSelf Attention Model\n\nAttention Mechanism\n\nNlp Transformers\n\nDee",
+      "best_rank": 2,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://github.com/dzyim/ilya-sutskever-recommended-reading",
+      "title": "GitHub - dzyim/ilya-sutskever-recommended-reading: It is said that, Ilya Sutskever gave John Carmack this reading list of ~ 30 research papers on deep learning. \u00b7 GitHub",
+      "domain": "github.com",
+      "snippet": "The Annotated Transformer. Sasha Rush, et al. ( (\n The First Law of Complexodynamics. Scott Aaronson. (\n The Unreasonable Effectiveness of Recurrent Neural Networks. Andrej Karpathy. ( (\n Understanding LSTM Networks. Christopher Olah. (\n Recurrent Neural Network Regularization. Wojciech Zaremba, et al. ( ( (\n Keeping Neural Networks Simple by Minimizing the Description Length of the Weights. Geoffrey E. Hinton and Drew van Camp. ( (\n Pointer Networks. Oriol Vinyals, et al. ( (\n ImageNet Classification with Deep Convolutional Neural Networks. Alex Krizhevsky, et al. ( (\n Order Matters: Sequence to sequence for sets. Oriol Vinyals, et al. ( (\n GPipe: Easy Scaling with Micro-Batch Pipeline Parallelism. Yanping Huang, et al. ( ( [...] Deep Residual Learning for Image Recognition. Kaiming He, et al.\n Multi-Scale Context Aggregation by Dilated Convolutions. Fisher Yu and Vladlen Koltun.\n Neura",
+      "best_rank": 3,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://portkey.ai/blog/attention-is-all-you-need-summary",
+      "title": "Attention Is All You Need - Summary",
+      "domain": "portkey.ai",
+      "snippet": "Summary:   \n  \nThe paper proposes a new network architecture called Transformer that relies solely on attention mechanisms, dispensing with recurrence and convolutions entirely. The Transformer allows for significantly more parallelization and can reach a new state of the art in translation quality while requiring significantly less time to train. The paper also discusses the advantages of self-attention over other models and describes the architecture of the Transformer in detail. [...] Portkey Blog Portkey Blog\n\nSign in Subscribe\n\npaper summaries\n\n# Attention Is All You Need - Summary\n\nThe paper proposes a new network architecture called Transformer that relies solely on attention mechanisms, dispensing with recurrence and convolutions entirely. The Transformer allows for significantly more parallelization and can reach a new state of the art in translation quality while requirin [...]",
+      "best_rank": 3,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://www.slideshare.net/slideshow/paper-overview-deep-residual-learning-for-image-recognition/61428444",
+      "title": "Paper overview: \"Deep Residual Learning for Image Recognition\" | PDF",
+      "domain": "slideshare.net",
+      "snippet": "- 33\\. \u2022 Lots ofconvolutional 3x3 layers \u2022 VGG complexity is 19.6 billion FLOPs 34-layer-ResNet is 3.6 bln. FLOPs ! \u2022 Batch normalization \u2022 SGD with batch size 256 \u2022 (up to) 600,000 iterations \u2022 LR 0.1 (divided by 10 when error plateaus) \u2022 Momentum 0.9 \u2022 No dropout \u2022 Weight decay 0.0001 ! \u2022 1.28 million training images \u2022 50,000 validation \u2022 100,000 test [...] - 36\\. \u2022 34-layer ResNethas lower training error. This indicates that the degradation problem is well addressed and we manage to obtain accuracy gains from increased depth. ! \u2022 34-layer-ResNet reduces the top-1 error by 3.5% ! \u2022 18-layer ResNet converges faster and thus ResNet eases the optimization by providing faster convergence at the early stage.\n- 37\\. [...] - 32\\. \u2022 Lots ofconvolutional 3x3 layers \u2022 VGG complexity is 19.6 billion FLOPs 34-layer-ResNet is 3.6 bln. FLOPs ! \u2022 Batch normalization \u2022 SGD with batch size 256 \u2022 (up to",
+      "best_rank": 3,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",
+      "title": "Attention Is All You Need - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "snippet": "\"Attention Is All You Need\" is a 2017 research paper on machine learning authored by eight scientists and engineers working at Google. The paper introduced a new deep learning architecture known as the transformer \"Transformer (deep learning)\"), based on the attention mechanism \"Attention (machine learning)\") proposed in 2014 by Bahdanau et al. The transformer approach it describes has become the main architecture of a wide variety of artificial intelligence systems, including large language [...] The paper's title is a reference to the song \"All You Need Is Love\" by the Beatles. The name \"Transformer\" was picked because Jakob Uszkoreit, one of the paper's authors, liked the sound of that word. An early design document was titled \"Transformers: Iterative Self-Attention and Processing for Various Tasks\", and included an illustration of six characters from the Transformers franchise. The t",
+      "best_rank": 4,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/raohacker_ilya-sutskever-gave-john-carmack-this-reading-activity-7197367475989069824-JpYl",
+      "title": "Ilya Sutskever gave John Carmack this reading list of ... - LinkedIn",
+      "domain": "linkedin.com",
+      "snippet": "1y \n\n   Report this post\n\nIlya Sutskever gave John Carmack this reading list of approximately 30 research papers and said, \u2018If you really learn all of these, you\u2019ll know 90% of what matters today.\u2019 Here's Ilya's list:  Here are the key LLM papers I would add on (the GPT, Llama, and Gemini papers): GPT-1:  GPT-2:  GPT-3:  GPT-4:  Llama-2:  Tools:  Gemini-Pro-1.5:  And a final recommendation - Ng's agentic patterns series: \n\nImage 2Image 3Image 4 1,60628 Comments\n\nLikeComment\n\n Share \n   Copy\n   LinkedIn\n   Facebook\n   Twitter\n\nImage 5: Alan Gurung, graphic\n\nAlan Gurung\nI help financial advice firms take on more clients using AI\n\n 1y \n\n   Report this comment\n\nUsama Sajjad Ahmed\n\nLikeReply 1 Reaction \n\nImage 6: Saumye Srivastava, graphic [...] Ilya Sutskever gave John Carmack this reading list of approximately 30 research papers and said, \u2018If you really learn all of these, you\u2019ll know 90% o",
+      "best_rank": 4,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://people.csail.mit.edu/kaiming/cvpr16resnet/cvpr2016_deep_residual_learning_kaiminghe.pdf",
+      "title": "Deep Residual Learning for Image Recognition - People | MIT CSAIL",
+      "domain": "people.csail.mit.edu",
+      "snippet": "\u2022 If identity were optimal, easy to set weights as 0 \u2022 If optimal mapping is closer to identity, easier to find small fluctuations weight layer weight layer relu relu \ud835\udc65 \ud835\udc3b\ud835\udc65= \ud835\udc39\ud835\udc65+ \ud835\udc65 identity \ud835\udc65 \ud835\udc39(\ud835\udc65) Network \u201cDesign\u201d \u2022 Keep it simple \u2022 Our basic design (VGG-style) \u2022 all 3x3 conv (almost) \u2022 spatial size /2 => # filters x2 \u2022 Simple design; just deep!\nKaiming He, Xiangyu Zhang, Shaoqing Ren, & Jian Sun. \u201cDeep Residual Learning for Image Recognition\u201d. CVPR 2016. [...] ImageNet experiments 0 10 20 30 40 50 20 30 40 50 60 iter. (1e4) error (%) ResNet-18 ResNet-34 0 10 20 30 40 50 20 30 40 50 60 iter. (1e4) error (%) plain-18 plain-34 ImageNet plain nets ImageNet ResNets solid: test dashed: train 34-layer 18-layer 18-layer 34-layer \u2022 Deep ResNets can be trained without difficulties \u2022 Deeper ResNets have lower training error, and also lower test error Kaiming He, Xiangyu Zhang, Shaoqing Ren, & Jian S",
+      "best_rank": 4,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://www.analyticsvidhya.com/blog/2023/02/deep-residual-learning-for-image-recognition-resnet-explained",
+      "title": "Deep Residual Learning for Image Recognition (ResNet Explained)",
+      "domain": "analyticsvidhya.com",
+      "snippet": "The paper presents a deep convolutional neural network architecture that solves the vanishing gradients problem and enables the training of deep networks. The study showed that deep residual networks can train effectively, achieving improved accuracy on several benchmark datasets compared to previous state-of-the-art models.\n\n## Current Approach\n\n#### High-level Contributions of the Current Approach [...] Instead of H(x) = F(x) + x, a linear projection(LP) is applied to input to obtain H(x) = F(x) + W(x)\\x\n\n#### Architcture Diagram:\n\nThe paper used the baseline model of VGGNet as a plain network with mostly 3\u00d73 filters with two design rules:\n\n The layers have the same filters for the same feature map size of the output.\n If the size of the feature map is halved, the number of filters is doubled. This is done to preserve the time complexity per layer. [...] Training of 50, 101, and 152 la",
+      "best_rank": 5,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://luisto.fi/blog/im-planning-to-read-ilya-sutskevers-30",
+      "title": "I'm planning to read Ilya Sutskever's 30",
+      "domain": "luisto.fi",
+      "snippet": "The Annotated Transformer [Status: Unread]\n The First Law of Complexodynamics [Status: Read (before starting this project)]\n The Unreasonable Effectiveness of RNNs [Status: Read (before starting this project)]\n Understanding LSTM Networks [Status: Read (before starting this project)]\n Recurrent Neural Network Regularization [Status: Unread]\n Keeping Neural Networks Simple by Minimizing the Description Length of the Weights [Status: Unread]\n Pointer Networks [Status: Unread]\n ImageNet Classification with Deep CNNs [Status: Unread]\n Order Matters: Sequence to sequence for sets [Status: Unread]\n GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism [Status: Unread]\n Deep Residual Learning for Image Recognition [Status: Unread] [...] Multi-Scale Context Aggregation by Dilated Convolutions [Status: Unread]\n Neural Quantum Chemistry [Status: Unread]\n Attention Is All Yo",
+      "best_rank": 5,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://nanonets.com/chat-pdf/attention-is-all-you-need",
+      "title": "(PDF) Attention is All you Need (2017) | Chat PDF",
+      "domain": "nanonets.com",
+      "snippet": "The paper \"\\\\Attention Is All You Need\\\\\" introduces the \\Transformer\\, a revolutionary neural network architecture for natural language processing tasks. Key innovations include: 1) \\\\Self-Attention Mechanism\\\\, which allows the model to weigh the importance of different words in a sequence, capturing context more effectively than previous methods; 2) \\\\Multi-Head Attention\\\\, enabling the model to focus on different aspects of the input simultaneously, enhancing its ability to understand [...] to understand complex relationships; 3) \\\\Positional Encoding\\\\, which preserves word order information without using recurrence or convolution; 4) \\\\Encoder-Decoder Structure\\\\, which processes input and generates output using stacked self-attention and feed-forward layers; The Transformer outperforms previous models in \\machine translation tasks\\, achieving state-of-the-art results with signifi",
+      "best_rank": 5,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://encyclopedia.pub/entry/27415",
+      "title": "Deep Residual Learning for Image Recognition | Encyclopedia MDPI",
+      "domain": "encyclopedia.pub",
+      "snippet": "In their paper, they detail multiple architectures including a novel global alignment- based network architecture combined with region proposal generation using two additional channels. They propose a global alignment approach between those two generators along with more structure to determine whether a given pixel was in motion or not. They determined that these global constraints made it easier for neural network methods to provide accurate proposals on image recognition tasks, allowing for [...] They conclude their paper by proposing directions for future research which include looking into combining deep residual learning with neural architecture search, spatial domain convolutions, constrained adversarial loss function and Gaussian-based generative models. In their study they also mention the need to find a solution to minimize the negative effect of data noise in deep residual lear",
+      "best_rank": 6,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://huggingface.co/papers/1706.03762",
+      "title": "Paper page - Attention Is All You Need",
+      "domain": "huggingface.co",
+      "snippet": "The dominant sequence transduction models are based on complex recurrent or\nconvolutional neural networks in an encoder-decoder configuration. The best\nperforming models also connect the encoder and decoder through an attention\nmechanism. We propose a new simple network architecture, the Transformer, based\nsolely on attention mechanisms, dispensing with recurrence and convolutions\nentirely. Experiments on two machine translation tasks show these models to be [...] encoder output, and linear layers in a residual setup). The residual setup has layer normalization. Attention is formulated as an information retrieval problem: Project (the same) input to key, query, and value embeddings; dot-product of query and key give the values to be retrieved (take softmax of dot product, normalize, and then multiply with value for retrieval). For multi-head: split and do this in parallel, along with con",
+      "best_rank": 6,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://tensorlabbet.com/2024/09/24/ai-reading-list",
+      "title": "Summary of Ilya Sutskever's AI Reading List \u00b7 Tensorlabbet",
+      "domain": "tensorlabbet.com",
+      "snippet": "\u00a9 2026. All rights reserved.\n\n### Tensorlabbet A blog of deep learnings\n\n# Summary of Ilya Sutskever's AI Reading List\n\n24 Sep 2024, Taro Langner\n\nIn this post: Ilya Sutskever's AI Reading list in ~120 words per item   \n (15 min read)\n\nEarlier this year, a reading list with about 30 papers was shared on Twitter.  \n It reportedly forms part of a longer version originally compiled by Ilya Sutskever, co-founder and chief scientist of OpenAI at the time, for John Carmack in 2020 with the remark:\n\n> \u2018If you really learn all of these, you\u2019ll know 90% of what matters\u2019.\n\nWhile the list is fragmentary and much has happened in the field since, this endorsement and the claim that it was part of onboarding at OpenAI quickly made it go somewhat viral. [...] At about 300,000 words total, the combined content nonetheless corresponds to around one thousand book pages of dense, technical text and require",
+      "best_rank": 6,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://aiconnections.substack.com/p/ilya-sutskevers-reading-list",
+      "title": "Ilya Sutskever\u2019s Reading List - by David Mataciunas",
+      "domain": "aiconnections.substack.com",
+      "snippet": "# AI connections newsletter\n\n# Ilya Sutskever\u2019s Reading List\n\n### Ilya Sutskever, co-founder of OpenAI and one of the minds behind GPT, curated a list of 30 essential AI papers\u2014calling them the core 90% of what truly matters in the field today.\n\nDavid Mataciunas\n\nGet 90% off for 1 year\n\n# Reading List\n\n### The First Law of Complexodynamics [...] # Reading List\n\n### The First Law of Complexodynamics\n\nScott Aaronson explores why things in the universe often get more complex over time, peak in complexity, and then become simpler again. He proposes a new idea called complextropy, which tries to measure how hard it is to describe a system using a short computer program. This builds on a concept called Kolmogorov complexity, and suggests that complexity is highest in the middle of a system\u2019s life. Because complextropy is hard to measure exactly, he uses file compression as a rough way to test ",
+      "best_rank": 7,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://armancohan.com/paper-notes/2015/05/12/srivastava-resnet.html",
+      "title": "Deep Residual Learning for Image Recognition",
+      "domain": "armancohan.com",
+      "snippet": "Arman Cohan\n\n# Deep Residual Learning for Image Recognition\n\n## Paper - arXiv\n\nKaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun (Microsoft Research)\n\n### Hypothesis / Main methods:\n\nWhen deeper networks are able to start converging, the degradation problem occurs: the accuracy gets saturated and degrades rapidly. It is easier to optimize / fine tune the residual effect of each layer on the previous layer. Thus in their architecture, each layer learns the residual to the input. [...] The output is element-wise addition of input `x` to `F(x)`. `F(x)` is the residual.",
+      "best_rank": 7,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://ysu1989.github.io/courses/au20/cse5539/Transformer.pdf",
+      "title": "Attention Is All You Need",
+      "domain": "ysu1989.github.io",
+      "snippet": "Attention Is All You Need Vaswani et al. NeurIPS 2017 Presented by Luke Song Abstract \u25cfPresents a new neural architecture named the Transformer \u25cfBased solely on the attention mechanism widely used in SEQ2SEQ models \u25cfMore parallelizable compared to existing state-of-the-art (SOTA) models \u25cfAchieves SOTA in 2 machine translation datasets Outline 1. Important Background 2. Model Architecture 3. Experimental Results 4. Model Variation Study 5. Conclusion & Limitation 6. Discussion Time :) Important [...] (Masked) Multi-Head Attention, Addition & Normalization, Feed Forward Network Source: Attention Is All You Need Model Architecture Attention Function \u25cf Mapping a query and set of key-value pairs to an output, where the query, keys, values, and output are all vectors \u25cf Q: Queries K: Keys V: Values d_k: dimension of k (64 in the paper) \u25cf Uses a dot-product attention due to its empirical speed/s",
+      "best_rank": 7,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://30papers.com",
+      "title": "30 papers \u00b7 The reading list Ilya Sutskever gave John Carmack",
+      "domain": "30papers.com",
+      "snippet": "```\nat ( at gl ( at uo ( at Ef ( at Kn ( at Rm ( at Rr ( at wf ( at S ( at oe (\n```",
+      "best_rank": 8,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://www.alphaxiv.org/abs/1706.03762",
+      "title": "Attention Is All You Need | alphaXiv",
+      "domain": "alphaxiv.org",
+      "snippet": "The Transformer changes where a model gathers context: through direct links between sentence positions instead of a chain of state updates. This makes context-building parallel during training, while generation stays one token at a time. A single model beats a prior ensemble on English-to-German with lower estimated compute. However, no matched recurrent or convolutional control isolates self-attention as the sole cause of that improvement.\n\n## Audio\n\n## Similar papers\n\n### Show moreShow less [...] multiplication between matrixes of shape (in\\_dim x out\\_dim) x (out\\_dim x in\\_dim), getting a final dimension of (in\\_dim x in\\_dim)\n\n### # The Dot Product Is Scaffolding\n\n\u6211\u7528\u81ea\u5df1\u7684\u8bdd\u603b\u7ed3\u4e86\u4e00\u4e0b\uff1atransformer\uff0c\u4eceNLP\u9886\u57df\u5f00\u542f\u7684\u751f\u6210\u5f0fAI\u7684\u9769\u547d\u3002\u5b83\u7684\u6838\u5fc3\u5c31\u662f\u6ce8\u610f\u529b\uff0c\u6700\u77e5\u540d\u7684\u5c31\u662f\u8bba\u6587\u4e2d\u7684\u6ce8\u610f\u529b\u516c\u5f0f\u3002\u8fd0\u7528\u6ce8\u610f\u529b\u673a\u5236\uff0c\u5efa\u7acb\u81ea\u7136\u8bed\u8a00\u7684\u53e5\u5b50/\u6bb5\u843d\u7684\u5168\u5c40\u89c6\u91ce\u3002\u83b7\u53d6\u67d0token\u548c\u4efb\u610f\u4e00\u4e2atoken\u7684\u5173\u8054\u7684\u65f6\u95f4\u590d\u6742\u5ea6\u6c38\u8fdc\u662fO\uff081\uff09\u3002\u8be5\u8bba\u6587\u4e00\u5f00\u59cb\u662f\u4f5c\u4e3aseq2seq\uff0c\u5904\u7406\u81ea\u7136\u8bed\u8a00\u7684\u3002\u5b83\u7684\u67b6\u6784\u662f\u7f16\u7801\u5668-\u89e3\u7801\u5668\u67b6\u6784\uff0c\u7136\u540e\uff0c\u91c7\u7528\u591a\u5934\u6ce8\u610f\u529b\u673a\u5236\uff0c\u5176\u5b9e\u5c31\u662f\u4e00\u4e2a\u6ce8\u610f\u529b\u673a\u5236\u505an\u6b21\uff0c\u7406\u89e3\u7684\u66f4\u6df1\u66f4\u591a\u89d2\u5ea6\u3002\u540c\u65f6\u5b83\u652f\u6301\u5e76\u884c\u3002\u76f8\u6bd4\u4e8eRNN\u7684",
+      "best_rank": 8,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf",
+      "title": "Deep Residual Learning for Image Recognition",
+      "domain": "cv-foundation.org",
+      "snippet": "have similar training error. We argue that this is because of over\ufb01tting. The 1202-layer network may be unnecessarily large (19.4M) for this small dataset. Strong regularization such as maxout  or dropout  is applied to obtain the best results ([9, 25, 24, 34]) on this dataset. In this paper, we use no maxout/dropout and just simply impose regulariza-tion via deep and thin architectures by design, without dis-tracting from the focus on the dif\ufb01culties of optimization. [...] 3.2. Identity Mapping by Shortcuts We adopt residual learning to every few stacked layers.\nA building block is shown in Fig. 2. Formally, in this paper we consider a building block de\ufb01ned as: y = F(x, {Wi}) + x.\n(1) Here x and y are the input and output vectors of the lay-ers considered.\nThe function F(x, {Wi}) represents the residual mapping to be learned. For the example in Fig. 2 that has two layers, F = W2\u03c3(W1x) i",
+      "best_rank": 8,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.03762",
+      "title": "[1706.03762] Attention Is All You Need",
+      "domain": "arxiv.org",
+      "snippet": "> Abstract:The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while [...] models from the literature. We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data. [...] # Computer Science &gt; Computation and Language\n\n\\[Submitted on 12 Jun 2017 (v1), last revised 2 Aug 2023 (this version, v7)]\n\n# Title:Attention Is All You Need\n\nView PDF HTML (experimental)",
+      "best_rank": 9,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://www.scribd.com/document/1051115343/Deep-Residual-Learning-for-Image-Recognition-2015",
+      "title": "Deep Residual Learning For Image Recognition (2015) | PDF - Scribd",
+      "domain": "scribd.com",
+      "snippet": "The paper introduces the ResNet architecture, which utilizes residual connections to address the vanishing gradient problem in deep neural networks.",
+      "best_rank": 9,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=GU2K0kiHE1Q",
+      "title": "AI Reading List (by Ilya Sutskever) - Part 1",
+      "domain": "youtube.com",
+      "snippet": "### Transcript\n[0:00] if you really learn all of this you'll know 90% of what matters today is what Julia Suk former open a chief scientist\n[0:09] said when John karmac asked for a reading list in AI the list consists of approximately 30 papers blogs books and\n[0:17] courses and although it is a little bit outdated at the time of recording this video because this conversation happened back in\n[0:24] 2020 I believe that it still is an incredible reading list that everyone interest in this field should at least\n[0:32] know that it exists thus in this series of videos I will try my best to extract the gist of each item in this reading [...] [0:40] list and then explain it to you also I would like to keep things simple and short while also letting you dive deeper into the topics before releasing each\n[0:48] part therefore I will present only five six items in the reading list per video so le",
+      "best_rank": 9,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://github.com/brandokoch/attention-is-all-you-need-paper",
+      "title": "GitHub - brandokoch/attention-is-all-you-need-paper: Original transformer paper: Implementation of Vaswani, Ashish, et al. \"Attention is all you need.\" Advances in neural information processing systems. 2017. \u00b7 GitHub",
+      "domain": "github.com",
+      "snippet": "The original transformer architecture presented in this paper consists of an encoder and decoder part purposely included to match the seq2seq problem type of machine translation. There are also encoder-only (e.g. BERT) and decoder-only (e.g. GPT) transformer architectures, those won't be covered here. One of the main features of transformers , in general, is parallelized sequence processing which RNN's lack. Main ingredient here is the attention mechanism which enables creating modified word [...] modified word representations (attention representations) that take into account the word's meaning in relation to other words in a sequence (e.g. the word \"bank\" can represent a financial institution or land along the edge of a river as in \"river bank\"). Depending on how we think about a word we may choose to represent it differently. This transcends the limits of traditional word embeddings. ",
+      "best_rank": 10,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://github.com/kaiminghe/deep-residual-networks",
+      "title": "GitHub - KaimingHe/deep-residual-networks: Deep Residual Learning for Image Recognition \u00b7 GitHub",
+      "domain": "github.com",
+      "snippet": "`@article{He2015,\nauthor = {Kaiming He and Xiangyu Zhang and Shaoqing Ren and Jian Sun},\ntitle = {Deep Residual Learning for Image Recognition},\njournal = {arXiv preprint arXiv:1512.03385},\nyear = {2015}\n}`\n\n### Disclaimer and known issues\n\n### Models\n\nVisualizations of network structures (tools from ethereon):\n\nModel files:\n\n### Results\n\nCurves on ImageNet (solid lines: 1-crop val error; dashed lines: training error):\nTraining curves\n\nTraining curves [...] Training curves\n\n1-crop validation error on ImageNet (center 224x224 crop from resized image with shorter side=256):\n\n| model | top-1 | top-5 |\n --- \n| VGG-16 | 28.5% | 9.9% |\n| ResNet-50 | 24.7% | 7.8% |\n| ResNet-101 | 23.6% | 7.1% |\n| ResNet-152 | 23.0% | 6.7% |\n\n10-crop validation error on ImageNet (averaging softmax scores of 10 224x224 crops from resized image with shorter side=256), the same as those in the paper: [...] ### Tabl",
+      "best_rank": 10,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://www.reddit.com/r/MachineLearning/comments/1grti0x/d_the_lost_reading_items_of_ilya_sutskevers_ai",
+      "title": "[D] The Lost Reading Items of Ilya Sutskever's AI Reading List - Reddit",
+      "domain": "reddit.com",
+      "snippet": "I built a free learning platform around Ilya Sutskever's \"Top 30\" reading list. 3. 2. Possessions and Monsters: A theory (SPOILERS FOR S03E04).",
+      "best_rank": 10,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://www.academia.edu/113744173/Attention_Is_All_You_Need",
+      "title": "Attention Is All You Need",
+      "domain": "academia.edu",
+      "snippet": "This paper illustrates our approach to the shared task on similar language translation in the fifth conference on machine translation (WMT-20). Our motivation comes from the latest state of the art neural machine translation in which Transformers and Recurrent Attention models are effectively used. A typical sequence-sequence architecture consists of an encoder and a decoder Recurrent Neural Network (RNN). The encoder recursively processes a source sequence and reduces it into a fixed-length [...] layer encodes all the necessary source information required by the decoder for the target generation. Inspired by recent advances in deep representation learning, this paper proposes a Multi-Layer Multi-Head Attention (MLMHA) module to exploit the different source representations from the multi-layer encoder subnetwork. Specifically, the decoder is allowed a more direct access to multiple encod",
+      "best_rank": 11,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://www.manning.com/books/sutskevers-list",
+      "title": "Sutskever's List - Richard Heimann | Manning",
+      "domain": "manning.com",
+      "snippet": "> Provides a clear, concise and well-contextualized overview of the most important breakthroughs in AI research since the 1990s. It\u2019s a highly enjoyable read, with the author weaving the personalities of Sutskever and his peers into the broader narrative.\n\n> The author refuses to treat Sutskever\u2019s List as what it superficially appears to be\u2014just a reading list, a paper after a paper that you have to treat in isolation. Instead, the author reconstructs it as a carefully argued intellectual journey.\n\n> The book is instrumental in forming a mental picture of the main ideas that shaped today\u2019s achievements in AI and their interplay.\n\n> The author has an exquisitely deep, detailed, and nuanced knowledge of the subject area. [...] \u2014Yanping Huang, Google\n\nSutskever\u2019s Listis a guided intellectual journey through the ideas that made modern AI suddenly possible. Each chapter is anchored in specifi",
+      "best_rank": 11,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://medium.com/@utkumerttopcuoglu/demystifying-resnet-deep-residual-learning-for-image-recognition-36a0e9170747",
+      "title": "Demystifying ResNet: Deep Residual Learning for Image Recognition",
+      "domain": "medium.com",
+      "snippet": "ResNet utilizes standard stochastic gradient descent (SGD) for training, enhanced with techniques like weight decay and momentum to improve convergence. Additionally, batch normalization is employed after each convolutional layer to stabilize and accelerate the training process.\n\n## Experimental Results\n\nResNet achieved groundbreaking results on several benchmarks: [...] ResNet introduces the concept of residual learning to combat the degradation problem. Instead of expecting each stacked layer to directly learn the desired mapping from input to output, ResNet layers learn the residual \u2014 the difference between the input and the desired output. In simpler terms, the network focuses on learning what needs to be added to the input to achieve the desired transformation, which is often easier to optimize.\n\n## The Residual Block [...] Identity Shortcut: When the input and output dimensions are",
+      "best_rank": 11,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://papers.nips.cc/paper/7181-attention-is-all-you-need",
+      "title": "Attention is All you Need",
+      "domain": "papers.nips.cc",
+      "snippet": "The dominant sequence transduction models are based on complex recurrent orconvolutional neural networks in an encoder and decoder configuration. The best performing such models also connect the encoder and decoder through an attentionm echanisms. We propose a novel, simple network architecture based solely onan attention mechanism, dispensing with recurrence and convolutions entirely.Experiments on two machine translation tasks show these models to be superiorin quality while being more [...] while being more parallelizable and requiring significantly less timeto train. Our single model with 165 million parameters, achieves 27.5 BLEU onEnglish-to-German translation, improving over the existing best ensemble result by over 1 BLEU. On English-to-French translation, we outperform the previoussingle state-of-the-art with model by 0.7 BLEU, achieving a BLEU score of 41.1.",
+      "best_rank": 12,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1o226o2/what_do_you_think_of_sutskevers_list_the_rumored",
+      "title": "What do you think of \u201cSutskever's List\u201d? The rumored reading list that ...",
+      "domain": "reddit.com",
+      "snippet": "What do you think of \u201cSutskever's List\u201d? The rumored reading list that covers \u201c90% of what matters\u201d in AI. Discussion.",
+      "best_rank": 12,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=C6tLw-rPQ2o",
+      "title": "Deep Residual Learning for Image Recognition",
+      "domain": "youtube.com",
+      "snippet": "[7:09] our deest model that have over 150 layer has lower time complexity than the popular VG model so our hypothesis is\n[7:17] that if a deer model is more expressive than it's shallow counterart then we can use fewer number of filters to achieve\n[7:25] good results and if so we can significantly reduce the the time complexity and so resets are not just\n[7:33] good image classifiers and they also a very useful feature extractors and that can be used by many other visual recognition [...] [4:14] that there might be some optimization difficulties in uh training this network and the current solvers such as SGD or\n[4:22] back propagation cannot simply find a solution when the network is going deeper so this motivate us to propose a\n[4:28] framework of deep residual learning now let's consider a deep plane Network so uh we cons uh we denote we use HX to\n[4:38] denote uh desired mapping uh to",
+      "best_rank": 12,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://csecoco.tistory.com/34",
+      "title": "Deep Residual Learning for Image Recognition",
+      "domain": "csecoco.tistory.com",
+      "snippet": "\ub17c\ubb38: \n\nTitle: Deep Residual Learning for Image Recognition\n\nAuthors: Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun\n\nSubmitted: December 10, 2015\n\nDOI: 10.48550/arXiv.1512.03385\n\n\ub17c\ubb38 \ub9ac\ubdf0 \ubc1c\ud45c\uc6a9 PPT \uc790\ub8cc\n\n#### 'AI &gt; Paper Review' \uce74\ud14c\uace0\ub9ac\uc758 \ub2e4\ub978 \uae00 [...] | Generative Hints (0) | 2025.12.16 |\n---|\n| CutMix: Regularization Strategy to Train Strong Classifiers with Localizable Features \uc815\ub9ac (0) | 2025.12.12 |\n| What is YOLOV5: A Deep look into the internal features of the object detector (0) | 2025.09.23 |\n| Distilling the Knowledge in a Neural Network \ub9ac\ubdf0 (0) | 2025.09.14 |\n| Exploring Better Food Detection via Transfer Learning \ub9ac\ubdf0 (0) | 2025.09.07 |",
+      "best_rank": 13,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/alexxubyte_the-most-important-paper-attention-is-all-activity-7404924500187865088-7LDp",
+      "title": "The Most Important Paper: \"Attention Is All You Need\" Explained Step-by-Step | Alex Xu",
+      "domain": "linkedin.com",
+      "snippet": "= softmax((QK\u1d40) / \u221ad\u2096) V Here, Q represents queries, K represents keys, and V represents values, all derived from the input through learned linear projections. The scaling factor \u221ad\u2096 stabilizes training and improves gradient behavior. Decoder: The decoder generates an output sequence Y = {y\u2081, y\u2082, \u2026, y\u2098}. It uses masked self-attention to prevent access to future tokens, ensuring proper sequence generation. Cross-attention layers allow the decoder to focus on relevant encoder outputs when [...] Mechanism: The core component that allows tokens to communicate with other tokens, capturing contextual information and relationships between words.  - MLP (Multilayer Perceptron) Layer: A feed-forward network that operates on each token independently. While attention routes information between tokens, MLP refines each token's representation. 3. Output Probabilities: The final layers transform embed",
+      "best_rank": 13,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://www.simonandschuster.com/books/Sutskevers-List/Richard-Heimann/9781633434790",
+      "title": "Sutskever's List | Book by Richard Heimann | Official Publisher Page | Simon & Schuster",
+      "domain": "simonandschuster.com",
+      "snippet": "\u2022 Decoding landmark AI papers from AlexNet to transformers\n\n\u2022 Understanding scaling laws, reasoning models, and AI safety\n\n\u2022 Engineering patterns that scale from research to real-world systems\n\nAbout the reader\n\nFor anyone interested in modern AI and deep learning. No specialist knowledge required.\n\nAbout the author\n\nRichard Heimannhas honed his deep AI and machine learning expertise across technical and strategic roles in industry, academia, and government. He excels at translating complex ideas into clear, engaging insights for audiences from practitioners to policymakers.\n\nTable of Contents\n\n1 What did Ilya see?\n\n2 The AlexNet moment\n\n3 ResNet revolution\n\n4 Deep learning accelerates\n\n5 Attention is all you need\n\n6 The birth of hyperscale\n\n7 The pivot to reasoning [...] \u2014Yanping Huang, Google\n\nSutskever\u2019s Listis a guided intellectual journey through the ideas that made modern AI sudden",
+      "best_rank": 13,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ilya_Sutskever",
+      "title": "Ilya Sutskever - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "snippet": "27. \u2191 Sutskever, Ilya (2007). Nonlinear multilayered sequence models. utoronto.ca (MSc thesis). University of Toronto. hdl \"Hdl (identifier)\"):1807/119676. OCLC \"OCLC (identifier)\") 234120052. Archived from the original on 24 March 2023. Retrieved 24 March 2023.\n28. \u2191 \"RAM Workshop\". thespermwhale.com. Archived from the original on 5 December 2022. Retrieved 14 August 2022.\n29. \u2191 \"Episode 85: A Conversation with Ilya Sutskever\". Voices in AI. Gigaom. Archived from the original on 22 March 2023. Retrieved 14 August 2022.\n30. \u2191 \"Exclusive: Ilya Sutskever, OpenAI's chief scientist, on his hopes and fears for the future of AI\". MIT Technology Review. 26 October 2023. Archived from the original on 1 November 2023. Retrieved 1 November 2023. [...] Ilya Sutskever (Hebrew: \u05d0\u05d9\u05dc\u05d9\u05d4 \u05e1\u05d5\u05e6\u05e7\u05d1\u05e8; born 1986) is a Soviet-born Israeli-Canadian computer scientist who specializes in machine learning. He has ma",
+      "best_rank": 14,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://www.kaggle.com/general/493003",
+      "title": "Why Attention Is All You Need? | Kaggle",
+      "domain": "kaggle.com",
+      "snippet": "> # The Revolution: The Transformers!\n> \n> \n> In 2017, researchers published a groundbreaking paper titled \u201cAttention Is All You Need.\u201d This paper introduced a new architecture known as the Transformer, which has since reshaped the way we handle tasks like translation, summarization, and many other Natural Language Processing (NLP) challenges.\n\nBut what made Transformers such a game-changer? [...] ## Bringing the Pieces Together: The Complete Encoder Block\n\nThe encoder block repeats these steps multiple times (denoted by the Nx in the diagram) depending on the specific use case, but 6 layers for both encoder and decoder was the default setting in the original paper. Each layer refines the understanding of the input, making the Transformer progressively better at capturing relationships between words.\n\n## B) Decoder Block\n\nImage 36 [...] ### Sources:\n\n   Vaswani, A., Shazeer, N., Parmar, ",
+      "best_rank": 14,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://www.mdpi.com/2076-3417/12/18/8972",
+      "title": "Deep Residual Learning for Image Recognition: A Survey - MDPI",
+      "domain": "mdpi.com",
+      "snippet": "The paper Image Recognition with Deep Residual Learning: A Survey by Animesh Garg et al., published on 12 April 2017 discusses these topics.",
+      "best_rank": 14,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://papers.neurips.cc/paper/7181-attention-is-all-you-need.pdf",
+      "title": "Attention is All you Need",
+      "domain": "papers.neurips.cc",
+      "snippet": "7 Conclusion In this work, we presented the Transformer, the \ufb01rst sequence transduction model based entirely on attention, replacing the recurrent layers most commonly used in encoder-decoder architectures with multi-headed self-attention. [...] query with all keys, divide each by \u221adk, and apply a softmax function to obtain the weights on the values. [...] \u2022 Similarly, self-attention layers in the decoder allow each position in the decoder to attend to all positions in the decoder up to and including that position. We need to prevent leftward information \ufb02ow in the decoder to preserve the auto-regressive property. We implement this inside of scaled dot-product attention by masking out (setting to \u2212\u221e) all values in the input of the softmax which correspond to illegal connections. See Figure 2.",
+      "best_rank": 15,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://scholar.google.com/citations?user=x04W_mMAAAAJ&hl=en",
+      "title": "\u202aIlya Sutskever\u202c - \u202aGoogle Scholar\u202c",
+      "domain": "scholar.google.com",
+      "snippet": "|  |  |  |\n --- \n| Title Sort Sort by citationsSort by yearSort by title | Cited by  Cited by | Year |\n| Imagenet classification with deep convolutional neural networks A Krizhevsky, I Sutskever, GE Hinton  Advances in neural information processing systems 25, 2012 | 202970\\) | 2012 |\n| Language models are few-shot learners T Brown, B Mann, N Ryder, M Subbiah, JD Kaplan, P Dhariwal, ...  Advances in neural information processing systems 33, 1877-1901, 2020 | 85601 | 2020 |\n| Learning transferable visual models from natural language supervision A Radford, JW Kim, C Hallacy, A Ramesh, G Goh, S Agarwal, G Sastry, ...  International conference on machine learning, 8748-8763, 2021 | 76943 | 2021 | [...] | GPT-4 technical report J Achiam  arXiv preprint arXiv:2303.08774, 2023 | 28837 | 2023 |\n| Mastering the game of Go with deep neural networks and tree search D Silver, A Huang, CJ Maddison, A",
+      "best_rank": 15,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://www.semanticscholar.org/paper/Deep-Residual-Learning-for-Image-Recognition-He-Zhang/2c03df8b48bf3fa39054345bafabfeff15bfd11d",
+      "title": "Deep Residual Learning for Image Recognition - Semantic Scholar",
+      "domain": "semanticscholar.org",
+      "snippet": "This work presents a residual learning framework to ease the training of networks that are substantially deeper than those used previously, and provides",
+      "best_rank": 15,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding",
+      "title": "Transformer: A Novel Neural Network Architecture for Language Understanding",
+      "domain": "research.google",
+      "snippet": "+ \u00d7\n\nNeural networks, in particular recurrent neural networks (RNNs), are now at the core of the leading approaches to language understanding tasks such as language modeling, machine translation and question answering. In \u201cAttention Is All You Need\u201d, we introduce the Transformer, a novel neural network architecture based on a self-attention mechanism that we believe to be particularly well suited for language understanding. [...] More specifically, to compute the next representation for a given word - \u201cbank\u201d for example - the Transformer compares it to every other word in the sentence. The result of these comparisons is an attention score for every other word in the sentence. These attention scores determine how much each of the other words should contribute to the next representation of \u201cbank\u201d. In the example, the disambiguating \u201criver\u201d could receive a high attention score when computin",
+      "best_rank": 16,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://royalsociety.org/people/ilya-sutskever-35834",
+      "title": "Dr Ilya Sutskever FRS | Royal Society Fellow",
+      "domain": "royalsociety.org",
+      "snippet": "The Royal Society\n\n/  Fellows Directory\n\n# Dr Ilya Sutskever FRS\n\nIlya Sutskever is Co-founder and Chief Scientist of OpenAI, which aims to build artificial general intelligence that benefits all of humanity. He leads research at OpenAI and is one of the architects behind the GPT models.\n\n  \n\nPrior to OpenAI, Ilya was co-inventor of AlexNet and Sequence to Sequence Learning. He earned his Ph.D in Computer Science from the University of Toronto.\n\n#### Subject groups\n\n Computer Sciences\n\n  Artificial intelligence, machine learning, vision\n\nDr Ilya Sutskever FRS \n\nElected 2022\n\n \n\nX account\n\nPersonal website",
+      "best_rank": 16,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://summary-of-some-paper-in-cuda.readthedocs.io/en/latest/architecture/DeepResidualLearningforImageRecognition",
+      "title": "Deep Residual Learning for Image Recognition - Paper Summaries",
+      "domain": "summary-of-some-paper-in-cuda.readthedocs.io",
+      "snippet": "This paper introduced the concept of residual learning, transforming how deep neural networks are built and optimized by letting layers explicitly learn",
+      "best_rank": 16,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://ai.plainenglish.io/i-finally-understood-attention-is-all-you-need-after-so-long-heres-how-i-did-it-263b46273f9f",
+      "title": "Understanding \u201cAttention is All You Need\u201d Using the 3-Pass Method",
+      "domain": "ai.plainenglish.io",
+      "snippet": "\u201cAttention is all you need\u201d paper by Vaswani et al. (2017). the Transformer, which was built solely with the attention mechanism, without any",
+      "best_rank": 17,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://nn.labml.ai/resnet/readme.html",
+      "title": "Deep Residual Learning for Image Recognition (ResNet)",
+      "domain": "nn.labml.ai",
+      "snippet": "ResNets train layers as residual functions to overcome the degradation problem. The degradation problem is the accuracy of deep neural networks degrading when the number of layers becomes very high. The accuracy increases as the number of layers increase, then saturates, and then starts to degrade. [...] home resnet\n\nGithub  Twitter\n\nView code on Github\n\n#\n\n# Deep Residual Learning for Image Recognition (ResNet)\n\nThis is a PyTorch implementation of the paper Deep Residual Learning for Image Recognition.",
+      "best_rank": 17,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://time.com/collection/time100-ai/2026/ilya-sutskever",
+      "title": "Ilya Sutskever: The 100 Most Influential People in AI 2026",
+      "domain": "time.com",
+      "snippet": "# Ilya Sutskever\n\nPersonalized Content\n\n## Billy Perrigo\n\nFollow this author to personalize your feed and get instant alerts.\n\nWHY FOLLOW?\n\nUpdate your preferences in Account Settings\n\nCorrespondent\n\nThe most secretive man in AI is also one of the most illustrious. Ilya Sutskever arguably kicked off the process that would lead to the AI boom when, back in 2012, he helped train one of the first impressive image-recognition algorithms, proving the utility of then-niche neural networks. Later, at OpenAI, where he was a co-founder and chief scientist, he oversaw the research that led to ChatGPT and began work that ultimately resulted in o1, the first \u201creasoning\u201d model, a type that now dominates the field. [...] Now, Sutskever is targeting yet another breakthrough. Since leaving OpenAI in the wake of CEO Sam Altman\u2019s brief ouster\u2014in which he played a key role\u2014Sutskever has been heads-down at ",
+      "best_rank": 17,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://colab.research.google.com/github/jaygala24/pytorch-implementations/blob/master/Attention%20Is%20All%20You%20Need.ipynb",
+      "title": "Google Colab",
+      "domain": "colab.research.google.com",
+      "snippet": "spark Gemini \n\n> _An attention function can be described as mapping a query and a set of key-value pairs to an output, where the query, keys, values, and output are all vectors. The output is computed as a weighted sum of the values, where the weight assigned to each value is computed by a compatibility function of the query with the corresponding key. (Excerpt from Attention is All You Need paper)_ [...] > _Multi-head attention allows the model to jointly attend to information from different representation subspaces at different positions. (Excerpt from Attention is All You Need paper)_ [...] > _We chose this function because we hypothesized it would allow the model to easily learn to attend by relative positions, since for any fixed offset $k$$k$, $PE\\_{pos+k}$$PE\\_{pos+k}$ can be represented as a linear function of $PE\\_{pos}$$PE\\_{pos}$. (Excerpt from Attention is All You Need paper)",
+      "best_rank": 18,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://medium.com/@mayurkoshti12/exploring-the-genius-of-ilya-sutskever-a-pioneer-in-ai-research-2251310f6dcb",
+      "title": "Exploring the Genius of Ilya Sutskever: A Pioneer in AI Research",
+      "domain": "medium.com",
+      "snippet": "Under his leadership, OpenAI has developed some of the most advanced AI models \ud83d\udce6, including the GPT series, which are capable of generating human-like text, and DALL-E, which creates images from textual descriptions.\n\n## Vision for the Future \ud83e\uddff\n\n   Sutskever advocates for responsible AI development, emphasizing the importance of safety and ethical considerations in AI research.\n\nImage 6: He believes that as AI systems become more powerful, the focus should remain on aligning them with human values and ensuring their safe deployment.\n\n   He believes that as AI systems become more powerful, the focus should remain on aligning them with human values and ensuring their safe deployment.\n\n## Some More \ud83c\udf08 [...] Sitemap\n\nOpen in app\n\nSign up\n\nSign in\n\n and sequence-to-sequence models has also been pivotal in natural language processing, leading to significant improvements in tasks like translatio",
+      "best_rank": 18,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://www.reddit.com/r/MachineLearning/comments/hr73i6/d_nostalgia_paper_review_deep_residual_learning",
+      "title": "Deep Residual Learning for Image Recognition (Full Video Analysis)",
+      "domain": "reddit.com",
+      "snippet": "Paper Review - Deep Residual Learning for Image Recognition \u2026 this paper's invention of residual connections, all of a sudden networks could be",
+      "best_rank": 18,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://www.cs.toronto.edu/~ilya",
+      "title": "Ilya Sutskever's home page",
+      "domain": "cs.toronto.edu",
+      "snippet": "Ilya Sutskever    \n  \nCo-founder and Chief Scientist of OpenAI.   \n  \nI spent three wonderful years as a Research Scientist at the Google Brain Team.   \n  \nBefore that, I was a co-founder of DNNresearch.   \n  \nAnd before that, I was a postdoc in Stanford with Andrew Ng's group.   \n  \n And in the beginning, I was a student in the Machine Learning group of Toronto, working with Geoffrey Hinton.   \n  \n   \n  \n  \n  \n publications   \n  \n awards   \n  \n Google scholar profile   \n  \n RNN text generation demo",
+      "best_rank": 19,
+      "query": "Ilya Sutskever 30 reading list"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=bCz4OMemCcA",
+      "title": "Attention is all you need (Transformer) - Model explanation (including math), Inference and Training",
+      "domain": "youtube.com",
+      "snippet": "[42:20] multi-head attention and how it differs from a normal multi-head attention what we want our goal is that we want to\n[42:29] make the model causal it means that the output at a certain position can only depend on the words on the previous\n[42:36] position so the model must not be able to see future words how can we achieve that\n[42:43] as you saw the the output of the soft Max in the attention calculation formula is this Matrix sequence by sequence if [...] [21:12] which can be represented as a matrix that we will call Q K and V so our q k\n[21:19] and V is a same Matrix are the same Matrix representing the input so the input of six words with the dimension of\n[21:29] 512 so each word is represented by a vector of size 512. we basically apply this formula we saw here from the paper\n[21:38] to calculate the attention the self attention in this case why self-attention because it's th",
+      "best_rank": 19,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://zilliz.com/learn/deep-residual-learning-for-image-recognition",
+      "title": "What is Deep Residual Learning? - Zilliz Learn",
+      "domain": "zilliz.com",
+      "snippet": "This residual method demonstrates consistent performance not only on the ImageNet dataset but also across different datasets and machine learning use cases. In the visualization below, residual networks outperform their standard counterparts throughout the training process by recording lower training and validation errors on the CIFAR dataset. [...] The consistent performance and flexibility of residual networks across different datasets have led to their adaptation not only in computer vision tasks but also in natural language tasks, where the residual concept is found within famous architectures such as Transformers.\n\n## Residual Networks Implementation\n\nIn this section, we\u2019ll see how residual networks can be used for an image classification use case. We\u2019ll load a pre-trained residual network and then use it to predict an image's class. [...] ## Residual Network Performance Comparison\n",
+      "best_rank": 19,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://community.wandb.ai/t/resnets-deep-residual-learning-for-image-recognition/461",
+      "title": "ResNets - Deep Residual Learning for Image Recognition",
+      "domain": "community.wandb.ai",
+      "snippet": "A general question is how does the same network like Resnet do image classification and also object detection and segmentation? ... I presume you'",
+      "best_rank": 20,
+      "query": "Deep Residual Learning for Image Recognition paper"
+    },
+    {
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1oerf8t/coauthor_of_attention_is_all_you_need_paper_is",
+      "title": "Co-author of \"Attention Is All You Need\" paper is 'absolutely sick' of ...",
+      "domain": "reddit.com",
+      "snippet": "\u201cAttention Is All You Need\u201d is a 2017 research paper by researchers at Google that first introduced the \u201cTransformer\u201d, the neural network",
+      "best_rank": 20,
+      "query": "Attention is All You Need paper"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=aR20FWCCjAs",
+      "title": "Ilya Sutskever \u2013 We're moving from the age of scaling to the age of research",
+      "domain": "youtube.com",
+      "snippet": "the world who is considered to have the best taste in doing research in AI.\nYou were the co-author on the biggest things that have happened in the history of deep \nlearning, from AlexNet to GPT-3 to so on. What is it, how do you characterize \nhow you come up with these ideas? I can comment on this for myself.\nI think different people do it differently. One thing that guides me personally is an \naesthetic of how AI should be, by thinking about how people are, but thinking correctly.\nIt's very easy to think about how people are incorrectly, but what does it mean to think \nabout people correctly? I'll give you some examples. The idea of the artificial neuron \nis directly inspired by the brain, and it's a great idea. Why? Because you say the brain has [...] is becoming smarter and smarter very fast. How do you think about making that go well?\nWhy is SSI positioned to do that well? What is SS",
+      "best_rank": 20,
+      "query": "Ilya Sutskever 30 reading list"
+    }
+  ]
+}

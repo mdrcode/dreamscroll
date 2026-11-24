@@ -1,0 +1,480 @@
+{
+  "capture": {
+    "id": 770,
+    "created_at": "2026-11-14",
+    "summary": "An excerpt discussing Kurt G\u00f6del's rejection of empiricism in favor of a priori rationalism, featuring an anecdote from Gregory Chaitin where G\u00f6del dismisses astrophysics at a dinner party.",
+    "details": "This excerpt, from Lev Dusseljee's paper \"G\u00f6del's Incompleteness Theorems and Normative Science Methodology: A Systems Theory Approach,\" examines the philosophical divide between Kurt G\u00f6del and the logical positivists of the Vienna Circle. Although G\u00f6del regularly attended Vienna Circle meetings in the late 1920s, he remained fundamentally opposed to their radical empiricism and verificationist epistemology, which asserted that genuine knowledge must derive from sensory observation or tautology.  Instead, G\u00f6del was an unapologetic mathematical realist and Platonist who believed mathematical objects and truths exist independently of human construction and physical reality. The highlighted anecdote, relayed by algorithmic information theorist Gregory Chaitin, dramatizes this divergence: when an astrophysicist attempted to discuss recent discoveries in empirical science, G\u00f6del dismissed the conversation, declaring that he believed only in a priori truths rather than empirical observation.  This intellectual stance was foundational to G\u00f6del's broader philosophical outlook, influencing his famous Incompleteness Theorems, his ontological proof for the existence of God, and his lifelong conversations with Albert Einstein at the Institute for Advanced Study in Princeton.",
+    "suggested_searches": [
+      "Kurt Godel mathematical Platonism and empiricism",
+      "Gregory Chaitin Kurt Godel anecdotes",
+      "Godel relationship with Vienna Circle",
+      "Godels Incompleteness Theorems and Normative Science Methodology Lev Dusseljee"
+    ]
+  },
+  "candidates": [
+    {
+      "url": "https://brill.com/display/book/9789004680203/BP000016.xml",
+      "title": "Chapter 12 Kurt G\u00f6del in the Carnap Diaries and Carnap-Neurath Correspondence: a New Look at His Personality and Scholarship in: Ways of the Scientific World-Conception. Rudolf Carnap and Otto Neurath",
+      "domain": "brill.com",
+      "snippet": "1. 1.The correspondence between Carnap and Neurath confirms that G\u00f6del was counted by both as an ordinary core member of the Vienna Circle \u2013 despite philosophical differences \u2013 which made him the first choice as an author of the monograph on the foundations of mathematics for the International Encyclopedia of Unified Science.\n2. 2.In addition, it turned out that G\u00f6del was not that strange outsider and solitary thinker, despite several breakdowns caused by his mental illness.\n3. 3.On the contrary, G\u00f6del appears as a prolific writer, discussant, participant, and also registrar, e.g. in the Mathematical Colloquium, Vienna Circle, the Gomperz/Zilsel-Circles, the B\u00fchler-School (esp. together with Else Frenkel), despite all his eccentric individual features. [...] In the period of the preparation of the Vienna Circle manifesto9 in 1929, for which Carnap played a major role together with Hans H",
+      "best_rank": 1,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://maxmag.org/tributes/kurt-godel-biography",
+      "title": "Kurt G\u00f6del Biography: Logic, Genius & Fragility",
+      "domain": "maxmag.org",
+      "snippet": "# The Mind Beyond Logic: Kurt G\u00f6del Biography. Kurt G\u00f6del was one of the most original thinkers of the 20th century\u2014his work shattered the foundations of mathematics, reshaped logic, and continues to echo across disciplines from philosophy to computer science. In this **Kurt G\u00f6del biography**, we uncover not only the story of a man who introduced the Incompleteness Theorems, but also the deeply introspective, enigmatic life he led in the shadows of his towering genius. ## Kurt G\u00f6del Biography \u2013 Early Life and Education. At first, G\u00f6del intended to pursue physics, but after encountering the lectures of philosopher Moritz Schlick and mathematicians Hans Hahn and Rudolf Carnap, he shifted his focus to mathematical logic and philosophy. Unlike the Circle\u2019s strict empiricism, however, G\u00f6del believed in mathematical Platonism\u2014the view that mathematical truths exist independently of human thoug",
+      "best_rank": 1,
+      "query": "Kurt Godel mathematical Platonism and empiricism"
+    },
+    {
+      "url": "https://mindmatters.ai/2021/03/how-kurt-godel-destroyed-a-popular-form-of-atheism",
+      "title": "How Kurt G\u00f6del Destroyed a Popular Form of Atheism | Mind Matters",
+      "domain": "mindmatters.ai",
+      "snippet": "The previous stories on this podcast with Gregory Chaitin:\n\nGregory Chaitin\u2019s \u201calmost\u201d meeting with Kurt G\u00f6del. This hard-to-find anecdote gives some sense of the encouraging but eccentric math genius. Chaitin recalls, based on this and other episodes, \u201cThere was a surreal quality to G\u00f6del and to communicating with G\u00f6del.\u201d\n\nand\n\nGregory Chaitin on the great mathematicians, East and West: Himself a \u201cgame-changer\u201d in mathematics, Chaitin muses on what made the great thinkers stand out. Chaitin discusses the almost supernatural awareness some mathematicians have had of the foundations of our shared reality in the mathematics of the universe.\n\nYou may also wish to read: Things exist that are unknowable: A tutorial on Chaitin\u2019s number (Robert J. Marks)\n\nand [...] White, grey and pink mandelbrot fractal.\n\n# How Kurt G\u00f6del Destroyed a Popular Form of Atheism\n\nIn this week\u2019s podcast, \u201cThe Chaiti",
+      "best_rank": 1,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://cs.nyu.edu/davise/personal/PJDBib/Godel.html",
+      "title": "Kurt Godel",
+      "domain": "cs.nyu.edu",
+      "snippet": "Kurt G\u00f6del was born in 1906, in what is now Brno, Czech Republic, and what was then part of the Austro-Hungarian Empire. He was baptized in the German Lutheran church. His father worked his way up to a partnership in a famous textile plant; his mother's father had a similar background in textile. In 1924 G\u00f6del entered the University of Vienna, hoping for a degree in physics. Impressed by a brilliant course of lectures in number theory by Philipp Furtw\u00e4ngler, he switched to mathematics. His main teacher, Hans Hahn, introduced him to the regular meetings of the \"Vienna Circle,\" in which a new philosophy of science was being hammered out. G\u00f6del did not go along with the varieties of positivism espoused by the participants in the Wienerkreis. [...] Was there anything particular in Austrian (or Austro-Hungarian) education or society, one may ask, in the half century beginning, say, in 1888 th",
+      "best_rank": 2,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://kids.britannica.com/scholars/article/Kurt-G%C3%B6del/37162",
+      "title": "Kurt G\u00f6del - Scholars | Britannica Kids | Encyclopedia",
+      "domain": "kids.britannica.com",
+      "snippet": "Title: Kurt G\u00f6del - Scholars | Britannica Kids | Encyclopedia\nKurt G\u00f6del, G\u00f6del also spelled Goedel,\u00a0 (born April 28, 1906, Br\u00fcnn, Austria-Hungary [now Brno, Czech Rep.]\u2014died Jan. 14, 1978, Princeton, N.J., U.S.) was an Austrian-born mathematician, logician, and philosopher who obtained what may be the most important mathematical result of the 20th century: his famous incompleteness theorem, which states that within any axiomatic mathematical system there are propositions that cannot be proved or disproved on the basis of the axioms within that system; thus, such a system cannot be simultaneously complete and consistent. Six years later, though, he went to study in Austria, at the University of Vienna, where he earned his doctorate in mathematics in 1929. G\u00f6del\u2019s dissertation adviser, Hans Hahn, was one of the leaders of the Vienna Circle, and he introduced his star student to the group.",
+      "best_rank": 2,
+      "query": "Kurt Godel mathematical Platonism and empiricism"
+    },
+    {
+      "url": "https://robertmarks.org/InTheNews/2021Media/210319-Chaitinx.html",
+      "title": "Gregory Chaitin\u2019s take on: Was math invented or discovered? \u2013 Uncommon Descent",
+      "domain": "robertmarks.org",
+      "snippet": "and\n\nHow did Ray Solomonoff kickstart algorithmic information theory? He started off the long pursuit of the shortest effective string of information that describes an object. Gregory Chaitin reminisces on his interactions with Ray Solomonoff and Marvin Minsky, fellow founders of Algorithmic Information Theory.\n\nHere are the stories, with links, to an earlier recent podcast discussion with Gregory Chaitin:\n\nGregory Chaitin\u2019s\u201calmost\u201d meeting with Kurt G\u00f6del. This hard-to-find anecdote gives some sense of the encouraging but eccentric math genius. Chaitin recalls, based on this and other episodes, \u201cThere was a surreal quality to G\u00f6del and to communicating with G\u00f6del.\u201d [...] Gregory Chaitin on the great mathematicians, East and West: Himself a \u201cgame-changer\u201d in mathematics, Chaitin muses on what made the great thinkers stand out. Chaitin discusses the almost supernatural awareness some math",
+      "best_rank": 2,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/godel-kurt-1906-1978",
+      "title": "G\u00f6del, Kurt (1906\u20131978) | Encyclopedia.com",
+      "domain": "encyclopedia.com",
+      "snippet": "From a broader perspective G\u00f6del isolates two basic philosophical worldviews: one with a \"leftward\" direction, toward skepticism, materialism, and positivism, the other inclined toward \"the right,\" toward spiritualism, idealism, and theology (or metaphysics; G\u00f6del 1961). He puts empiricism on the left and a priorism on the right and points out that although mathematics, qua a priori science, belongs \"by its nature\" on the right; it too has followed the spirit of the times in moving toward the left\u2014as witnessed by the rise of Hilbert's formalism. With Gottlob Frege, G\u00f6del resists this trend, pointing to his incompleteness theorems as evidence that \"the Hilbertian combination of materialism and aspects of classical mathematics \u2026 proves to be impossible\" (1961, p. 381).\n\n## Frege and G\u00d6del [...] A close student of the history of philosophy, G\u00f6del follows Plato, Gottfried Wilhelm Leibniz, an",
+      "best_rank": 3,
+      "query": "Kurt Godel mathematical Platonism and empiricism"
+    },
+    {
+      "url": "https://mindmatters.ai/2021/03/gregory-chaitins-almost-meeting-with-kurt-godel",
+      "title": "Gregory Chaitin\u2019s \u201cAlmost\u201d Meeting With Kurt G\u00f6del | Mind Matters",
+      "domain": "mindmatters.ai",
+      "snippet": "Robert J. Marks: So you cold called him then.\n\nGregory Chaitin: Yeah. Out of the blue. Instead of basing my work on the paradox of the liar, Epimenides\u2019 paradox, my approach is based on the Berry paradox. And Godel answered, \u201cWell, it doesn\u2019t matter which paradox you use.\u201d He had said that in his 1931 paper. I was familiar with his paper. So I said, \u201cOf course, but this suggests to me,\u201d I don\u2019t remember what I said, something like a whole new approach. I don\u2019t know. What did I say? \u201cI would very much like to talk to you about and get your reaction.\u201d [...] Robert J. Marks: You mentioned that you read the article about G\u00f6del\u2019s Incompleteness Theorem in Scientific American I also know that you had a near brush with G\u00f6del and I\u2019ve heard the story from you. But I\u2019ve never seen it published. I wonder if you could share that.\n\nGregory Chaitin (pictured): I think the story is somewhere, maybe in",
+      "best_rank": 3,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://philosophy.stackexchange.com/questions/31543/did-g%C3%B6del-oppose-or-agree-with-the-logical-positivists",
+      "title": "Did G\u00f6del oppose or agree with the Logical Positivists?",
+      "domain": "philosophy.stackexchange.com",
+      "snippet": "G\u00f6del was a member of the Vienna Circle, whose philosophical position as a group was Logical Positivism, or Logical Empiricism. The SEP article on him",
+      "best_rank": 3,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kurt_G%C3%B6del",
+      "title": "Kurt G\u00f6del - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "snippet": "G\u00f6del studied and admired the work of Gottfried Leibniz, but came to believe that a hostile conspiracy had caused some of Leibniz's work to be suppressed. To a lesser extent he studied Kant and Edmund Husserl. G\u00f6del defended mathematical Platonism throughout his career, and was one of the first people to emphasize the importance of large cardinals in set theory. In the early 1970s, G\u00f6del circulated among his friends an elaboration of Leibniz's version of Anselm of Canterbury's ontological argument for God's existence. This is now known as G\u00f6del's ontological proof.\n\n## Awards and honours\n\n[edit] [...] At age 18, G\u00f6del joined his brother at the University of Vienna. He had already mastered university-level mathematics. Although initially intending to study theoretical physics, he also attended courses on mathematics and philosophy. During this time, he adopted ideas of mathematical realis",
+      "best_rank": 4,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://idthefuture.com/1433",
+      "title": "Gregory Chaitin Talks G\u00f6del, Incompleteness \u2026 and Children | ID the Future",
+      "domain": "idthefuture.com",
+      "snippet": "In today\u2019s ID the Future, we\u2019re pleased to feature a cross-post from our sister site, Mind Matters. Here host Robert J. Marks begins a conversation with trailblazing mathematician and computer scientist Gregory Chaitin. The two discuss Chaitin\u2019s beginnings in computer science, his growing up in the 1960s a stone\u2019s throw from Central Park, his thoughts on historic scientists in his field such as Leonard Euler and Kurt G\u00f6del, and the story of Chaitin\u2019s cold calling the famed German-Austrian logician, mathematician, and philosopher, and how a snowstorm and G\u00f6del\u2019s quirky personality thwarted a meeting. Also touched on: G\u00f6del\u2019s ontological proof for the existence of God and how children can be said to have solved Chaitin\u2019s incompleteness problem. [...] Kurt-Godel-by-AK-Rockefeller\n\nID the Future Intelligent Design, Evolution, and Science Podcast\n\n About\n Episodes\n Guests\n Donate\n\n About\n Epi",
+      "best_rank": 4,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://ora.ox.ac.uk/objects/uuid:5672531c-9b96-4f64-91d3-1a5da4f8f5e0/files/rpg15bf52s",
+      "title": "G\u00f6delian platonism and mathematical intuition",
+      "domain": "ora.ox.ac.uk",
+      "snippet": "exclusively by methods analogous to those employed in the sciences. This is not the place to engage fully with this kind of radical empiricism about mathematics, but it is perhaps worth raising a point against it. A primary use of propositional intuition for G\u00f6del is the justification of undecidable statements formalizing syntactic information about sound theories. For example, the canonical consistency statement of PA follows straightforwardly from the soundness of the theory, and hence is an acceptable mathematical axiom. As G\u00f6del would put it, the stronger system PA + Con<sub>PA</sub> is \u201cexactly as evident\u201d (193?, p. 164) as PA. But Con<sub>PA</sub> is not provable in PA and is certainly not trivial, so our apprehension of the truth of this axiom is a prime example of [...] We have seen that G\u00f6del's platonism extends to both mathematical objects and mathematical concepts. Correspondi",
+      "best_rank": 4,
+      "query": "Kurt Godel mathematical Platonism and empiricism"
+    },
+    {
+      "url": "https://www.journals.uchicago.edu/doi/pdf/10.1086/357381",
+      "title": "Vienna Circle of logical positivists and of his own Mathematical ...",
+      "domain": "journals.uchicago.edu",
+      "snippet": "his long intellectual and personal relationship with Kurt Godel. Menger's discussion of this last relationship is particularly valuable, not only for the",
+      "best_rank": 5,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://plus.maths.org/omega-and-why-maths-has-no-toes",
+      "title": "Omega and why maths has no TOEs | plus.maths.org",
+      "domain": "plus.maths.org",
+      "snippet": "Chaitin says that he learned Godel's proof as a child, but he has never discussed the actual proof based on w-consistency, or even mentioned Rosser's proof. Furthermore, even when he talks about the far simpler Turing proof of the Unsolvability of the Halting Problem, he gets it wrong. He says that a program that would tell if another program halts could be run on itself. But that program has an input, while the input of that program is a single program with no input. What Turing actually defined was a program that halts if its input does not halt on itself, and loops if its input does halt on itself. The input is a single program because that program's input is itself.\n\n### Anonymous\n\n15 January 2016\n\nIn reply to Chaitin's Assertions are not Well-Founded by \nAnonymous [...] Gregory Chaitin has been fascinated by this theorem ever since he was a child, and now, in time for the centenary ",
+      "best_rank": 5,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://universalium.en-academic.com/240150/G%C3%B6del,_Kurt",
+      "title": "G\u00f6del, Kurt",
+      "domain": "universalium.en-academic.com",
+      "snippet": "In his later years, G\u00f6del began writing about philosophical issues. G\u00f6del had always been interested in this. Indeed, it is a little-known fact that G\u00f6del set out to prove the incompleteness theorem in the first place because he thought he could use it to establish the philosophical view known as Platonism\u2014or, more specifically, the subview known as mathematical Platonism (mathematics, philosophy of). Mathematical Platonism is the view that mathematical sentences, such as \u201c2 + 2 = 4,\u201d provide true descriptions of a collection of objects\u2014namely, numbers\u2014that are nonphysical and nonmental and exist outside of space and time in a special mathematical realm\u2014or, as it has also been called, \u201cPlatonic Heaven.\u201d G\u00f6del's idea was that if he could prove the incompleteness theorem, then he could [...] In 1964 G\u00f6del published a philosophical paper, \u201cWhat is Cantor's Continuum Problem?,\u201d in which he p",
+      "best_rank": 5,
+      "query": "Kurt Godel mathematical Platonism and empiricism"
+    },
+    {
+      "url": "https://www.manhattanrarebooks.com/pages/books/1146/kurt-godel/what-is-cantors-continuum-problem?soldItem=true",
+      "title": "What is Cantor's Continuum Problem | KURT G\u00d6DEL | 1st Edition",
+      "domain": "manhattanrarebooks.com",
+      "snippet": "Title: What is Cantor's Continuum Problem | KURT G\u00d6DEL | 1st Edition\nFind on FacebookFind on instagram. Manhattan Rare Book Company logo. # Manhattan Rare Book Company. Item #1146 What is Cantor's Continuum Problem? What is Cantor's Continuum Problem? ## What is Cantor's Continuum Problem? *\u201cG\u00f6del favored a version of Platonism that affirmed the abstract reality of mathematics, a view that he... explained in a major popular article about his philosophy of mathematics in the American Mathematical Monthly (1947)\u201d -American National Biography*. RARE FIRST PRINTING IN ORIGINAL WRAPPERS of G\u00f6del\u2019s influential argument for mathematical Platonism. In his \u201cphilosophical paper, \u2018What Is Cantor\u2019s Continuum Problem?,\u2019 [G\u00f6del] proposed a solution to an ancient objection to Platonism. It is often argued that Platonism cannot be true, because it makes mathematical knowledge impossible: whereas humans ",
+      "best_rank": 6,
+      "query": "Kurt Godel mathematical Platonism and empiricism"
+    },
+    {
+      "url": "https://partiallyexaminedlife.com/2015/03/17/science-technology-and-society-iii-the-vienna-circle",
+      "title": "Science, Technology and Society III: The Vienna Circle | The Partially Examined Life",
+      "domain": "partiallyexaminedlife.com",
+      "snippet": "was a group of mathematicians, philosophers, and scientists who sought to reconcile philosophy and science by radically redefining the domain of philosophy. This group (only some of whom actually met in Vienna) included Moritz Schlick, Hans and Olga Hahn, Otto Neurath, Rudolf Carnap, Kurt G\u00f6del, Carl Hempel, Friedrich Hayek, A.J. Ayer, W.V.O. Quine, and Robert Neumann. It emerged largely as a response to Einstein\u2019s account of gravity, which was philosophically problematic because it flatly contradicted ideas that had long held the status of immutable and universal truths: namely, Newton\u2019s account of gravity and Euclidean geometry. With respect to the first, it demonstrated that gravity can and does effect objects that have no mass(i.e. light rays). With the second, it demonstrated that [...] Most of the Vienna Circle philosophers fled Vienna as the Hitler regime became increasingly aggre",
+      "best_rank": 6,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://www.worldsciencefestival.com/videos/the-limits-of-understanding",
+      "title": "The Limits of Understanding | World Science Festival",
+      "domain": "worldsciencefestival.com",
+      "snippet": "This statement is false. Think about it, and it makes your head hurt. If it\u2019s true, it\u2019s false. If it\u2019s false, it\u2019s true. In 1931, Austrian logician Kurt G\u00f6del shocked the worlds of mathematics and philosophy by establishing that such statements are far more than a quirky turn of language: he showed that there are mathematical truths which simply can\u2019t be proven. In the decades since, thinkers have taken the brilliant G\u00f6del\u2019s result in a variety of directions\u2013linking it to limits of human comprehension and the quest to recreate human thinking on a computer. This program explores G\u00f6del\u2019s discovery and examines the wider implications of his revolutionary finding. Participants include mathematician Gregory Chaitin, author Rebecca Goldstein, astrophysicist Mario Livio and artificial [...] This statement is false. Think about it, and it makes your head hurt. If it\u2019s true, it\u2019s false. If it\u2019s ",
+      "best_rank": 6,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://www.azquotes.com/author/46444-Gregory_Chaitin",
+      "title": "TOP 9 QUOTES BY GREGORY CHAITIN | A-Z Quotes",
+      "domain": "azquotes.com",
+      "snippet": "I think logicians hate my work, they detest it! And I'm like pornography, I'm sort of an unmentionable subject in the world of logic, because my results are so disgusting!\n\nSo in the end it wasn't G\u00f6del, it wasn't Turing, and it wasn't my results that are making mathematics go into an experimental mathematics direction, in a quasi-empirical direction. The reason why mathematicians are changing their working habits is the computer. I think that this is an excellent joke!\n\nBertrand Russell started off as a mathematician and then degenerated into a philosopher and finally into a humanist; he went downhill rapidly!\n\nBut if we play it safe, the problem is that we may be losing out, and I believe we are. [...] # Gregory Chaitin Quotes\n\n\nIn a way, math isn't the art of answering mathematical questions, it is the art of asking the right questions, the questions that give you insight, the ones th",
+      "best_rank": 7,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/goedel",
+      "title": "Kurt G\u00f6del (Stanford Encyclopedia of Philosophy)",
+      "domain": "plato.stanford.edu",
+      "snippet": "Kurt Friedrich G\u00f6del (b. 1906, d. 1978) was one of the principal founders of the modern, metamathematical era in mathematical logic. He is widely known for his Incompleteness Theorems, which are among the handful of landmark theorems in twentieth century mathematics, but his work touched every field of mathematical logic, if it was not in most cases their original stimulus. In his philosophical work G\u00f6del formulated and defended mathematical Platonism, the view that mathematics is a descriptive science, or alternatively the view that the concept of mathematical truth is objective. On the basis of that viewpoint he laid the foundation for the program of conceptual analysis within set theory (see below). He adhered to Hilbert\u2019s \u201coriginal rationalistic conception\u201d in mathematics (as he [...] > Of course I do not claim that the foregoing considerations amount to a real proof of this view abo",
+      "best_rank": 7,
+      "query": "Kurt Godel mathematical Platonism and empiricism"
+    },
+    {
+      "url": "https://www.reddit.com/r/askphilosophy/comments/4cz2u4/what_are_the_positive_contributions_of_the_vienna",
+      "title": "What are the positive contributions of the Vienna Circle? - Reddit",
+      "domain": "reddit.com",
+      "snippet": "Kurt G\u00f6del studied in the Vienna Circle for a time and he's made many great contributions to mathematics. His most famous results (most notably",
+      "best_rank": 7,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://www.ebooks.com/en-gr/book/209751809/goedel-s-way/gregory-chaitin",
+      "title": "Goedel's Way by Gregory Chaitin (ebook)",
+      "domain": "ebooks.com",
+      "snippet": "This accessible book gives a new detailed and elementary proof of the G\u00f6del incompleteness theorems and then presents the Chaitin results and their relation",
+      "best_rank": 8,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://www.semanticscholar.org/paper/Platonism-and-Mathematical-Intuition-in-Kurt-Parsons/ffc0ecbfafad764aa93ea7ff0ff48395cbcc56ee",
+      "title": "[PDF] Platonism and Mathematical Intuition in Kurt G\u00f6del's Thought | Semantic Scholar",
+      "domain": "semanticscholar.org",
+      "snippet": "Title: [PDF] Platonism and Mathematical Intuition in Kurt G\u00f6del's Thought | Semantic Scholar\nOpens in a new window Opens an external website Opens an external website in a new window. # Platonism and Mathematical Intuition in Kurt G\u00f6del's Thought. title={Platonism and Mathematical Intuition in Kurt G{\\\"o}del's Thought},. A feature of Godel's view is the manner in which he connects it with a strong conception of mathematical intuition, strong in the sense that it appears to be a basic epistemological factor in knowledge of highly abstract mathematics, in particular higher set theory.Expand. ### G\u00f6del's Conceptual Realism. Kurt G\u00f6del is almost as famous\u2014one might say \u201cnotorious\u201d\u2014for his extreme platonist views as he is famous for his mathematical theorems. Moreover his platonism is not a myth; it is well-documented in\u2026 Expand. ### G\u00f6del, Realism and Mathematical \u2018Intuition\u2019. Godel is perha",
+      "best_rank": 8,
+      "query": "Kurt Godel mathematical Platonism and empiricism"
+    },
+    {
+      "url": "https://www.themarginalian.org/2016/09/20/janna-levin-a-madman-dreams-of-turing-machines",
+      "title": "Truth Beyond Logic and Time Beyond Clocks: Janna Levin on the Vienna Circle and How Mathematician Kurt G\u00f6del Shaped the Modern Mind \u2013 The Marginalian",
+      "domain": "themarginalian.org",
+      "snippet": "But the truth is not something everyone wants to see \u2014 it can be inconvenient, even obstructionist. In the spring of 1936, as the ideas of the Vienna Circle were becoming increasingly threatening to the Nazi party rising to power, Moritz Schlick, chair of the Vienna Circle, was shot by a former student of his on the steps of the University of Vienna, where he taught. Meanwhile, G\u00f6del\u2019s swirling genius was spiraling further and further into madness. Having already necessitated psychiatric care two years earlier, he was destroyed anew upon hearing of Moritz\u2019s murder and endured an even sharper nervous breakdown that landed him in a psychiatric institution. Levin writes: [...] > Here he is, a man in defense of his soul, in defense of truth, ready to alter the view of reality his friends have formulated on this marble table. He joins the Circle to tell the members that they are wrong, and he",
+      "best_rank": 8,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://www.cs.virginia.edu/~robins/The_Limits_of_Reason_Chaitin_2006.pdf",
+      "title": "The Limits of Reason - Department of Computer Science",
+      "domain": "cs.virginia.edu",
+      "snippet": "74 SCIENTIFIC AMERICAN MARCH 2006 Ideas on complexity and randomness originally suggested by Gottfried W. Leibniz in 1686, combined with modern information theory, imply that there can never be a \u201ctheory of everything\u201d for all of mathematics By Gregory Chaitin COPYRIGHT 2006 SCIENTIFIC AMERICAN, INC.\nwww.sciam.com SCIENTIFIC AMERICAN 75 CREDIT I n 1956 Scienti\ufb01c American published an article by Ernest Nagel and James R. Newman entitled \u201cG\u00f6del\u2019s Proof.\u201d Two years later the writers published a book with the same title\u2014a wonderful work that is still in print. I was a child, not even a teenager, and I was obsessed by this little book. I remember the thrill of discovering it in the New York Public Library. I used to carry it around with me and try to explain it to other children. [...] Mathematics by Experiment: Plausible Reasoning in the 21st Century. J. Borwein and D. Bailey. A. K. Peters, ",
+      "best_rank": 9,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://geschichte.univie.ac.at/en/persons/kurt-goedel",
+      "title": "Kurt G\u00f6del, Prof. Dr. Dr. phil. h.c. | 650 plus",
+      "domain": "geschichte.univie.ac.at",
+      "snippet": "After the \u201cAnschluss\u201d, as of April 22nd, 1938, his teaching license was \u201csuspended until further notice\u201d, which prevented him from receiving any further teaching assignments at \u201cReich-German\u201d universities. This disciplinary measure can be attributed first and foremost to the accusation of \u201calways having moved in liberal-Jewish circles\u201d. Furthermore, Hans Hahn - a Jew - had conducted Goedel\u2019s habilitation. His close relationship with the Wiener Kreis was not mentioned in the political reports. Goedel felt forced to emigrate, and following an invitation from Princeton, he moved to the United States in 1938/39. When he still was in the USA in the summer semester of 1939, but according to the dean\u2019s office had not requested a leave of absence, Dean Viktor Christian applied for a permanent [...] 2013\n\n## Related content  Entrance of the Mathematical Seminary, Boltzmanngasse. \u2013 Here the meetin",
+      "best_rank": 9,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://quoteunquote2016.wordpress.com/2017/04/28/kurt-godel",
+      "title": "Kurt G\u00f6del \u2013 Quote Unquote",
+      "domain": "quoteunquote2016.wordpress.com",
+      "snippet": "Title: Kurt G\u00f6del \u2013 Quote Unquote\nin Kurt G\u00f6del  700 Words. Kurt Friedrich G\u00f6del was born April 28, 1906, in what was then the Austro-Hungarian Empire. According to Wikipedia, \u201cyoung Kurt was known as Herr Warum (\u201cMr. Why\u201d) because of his insatiable curiosity.\u201d I can relate to that, as my younger brother was much the same way. G\u00f6del was a mathematical genius and a friend of Einstein in their later years. I confess as more a word person than a numbers person, I don\u2019t totally understand what he did, but here\u2019s what the Encyclop\u00e6dia Britannica has to say about his contribution to knowledge. He was a \u201cmathematician, logician, and philosopher who obtained what may be the most important mathematical result of the 20th century: his famous incompleteness theorem.\u201d Later it adds that he developed this theorem to show that mathematics conformed to Platonism, that is, what we see in the physical wo",
+      "best_rank": 9,
+      "query": "Kurt Godel mathematical Platonism and empiricism"
+    },
+    {
+      "url": "https://closertotruth.com/contributor/gregory-chaitin",
+      "title": "Gregory Chaitin - Closer To Truth",
+      "domain": "closertotruth.com",
+      "snippet": "Login\n Join\n\n# Gregory Chaitin\n\n## Professor, Universidad de Buenos Aires; Mathematician (Emeritus), IBM\n\n Episodes\n Topic Series\n Books\n\nGregory John Chaitin is an Argentine-American mathematician and computer scientist. Beginning in the late 1960s, Chaitin made contributions to algorithmic information theory and metamathematics, in particular a new incompleteness theorem in reaction to G\u00f6del\u2019s incompleteness theorem. [...] He attended the Bronx High School of Science and City College of New York, where he (still in his teens) developed the theories that led to his independent discovery of Kolmogorov complexity. Chaitin has defined Chaitin\u2019s constant \u03a9, a real number whose digits are equidistributed and which is sometimes informally described as an expression of the probability that a random program will halt. \u03a9 has the mathematical property that it is definable but not computable. [...",
+      "best_rank": 10,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/vienna-circle",
+      "title": "Vienna Circle (Stanford Encyclopedia of Philosophy)",
+      "domain": "plato.stanford.edu",
+      "snippet": "The Vienna Circle was a group of scientifically trained philosophers and philosophically interested scientists who met under the (nominal) leadership of Moritz Schlick for often weekly discussions of problems in the philosophy of science during academic terms in the years from 1924 to 1936. As is not uncommon with such groups, its identity is blurred along several edges. Not all of those who ever attended the discussions can be called members, and not all who attended did so over the entire period. Typically, attention is focused on long-term regulars who gained prominence through their philosophical publications, but even these do not in all cases fall into the period of the Vienna Circle proper. It is natural, nevertheless, to consider under the heading \u201cVienna Circle\u201d also the later [...] The aforementioned social and political engagement of members of the Vienna Circle and of Vienna ",
+      "best_rank": 10,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vienna_Circle",
+      "title": "Vienna Circle - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "snippet": "Immediately after Schlick's arrival in Vienna, he organized discussions with the mathematicians around Hahn. In 1924 Schlick's students Friedrich Waismann and Herbert Feigl suggested to their teacher a sort of regular \"evening circle\". From the winter term 1924 on, regular meetings were held at the Institute of Mathematics in Vienna's Boltzmanngasse 5 on personal invitation by Schlick. These discussions can be seen as the beginning of the Vienna Circle.\\\n\n### Non-public phase \u2013 Schlick Circle (1924\u20131928)\n\n\\[edit] [...] # Vienna Circle\n\n| Logical positivism |\n\n| Part of a series on |\n\nThe Vienna Circle (German: Wiener Kreis) of logical empiricism was a group of philosophers and scientists drawn from the natural and social sciences, logic and mathematics who met regularly from 1924 to 1936 at the University of Vienna, chaired by Moritz Schlick. The Vienna Circle had an influence on 20th-ce",
+      "best_rank": 11,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://philpapers.org/rec/PARPAM",
+      "title": "Charles Parsons, Platonism and mathematical intuition in Kurt g\u00f6del's thought - PhilPapers",
+      "domain": "philpapers.org",
+      "snippet": "- Logic and Philosophy of Logic. # Platonism and mathematical intuition in Kurt g\u00f6del's thought-Kurt_Goedel__Essays_for_his_Centennial-CUP(2010).pdf). The best known and most widely discussed aspect of Kurt G\u00f6del's philosophy of mathematics is undoubtedly his robust realism or platonism about mathematical objects and mathematical knowledge. Bertrand Russell's report in his autobiography of one or more encounters with G\u00f6del is well known:G\u00f6del turned out to be an unadulterated Platonist, and apparently believed that an eternal \u201cnot\u201d was laid up in heaven, where virtuous logicians might hope to meet it hereafter.On this G\u00f6del commented:Concerning my \u201cunadulterated\u201d Platonism, it is no more unadulterated than Russell's own in 1921 when in the Introduction to Mathematical Philosophy \u2026 he said, \u201cLogic is concerned with the real world just as truly as zoology, though with its more abstract and",
+      "best_rank": 11,
+      "query": "Kurt Godel mathematical Platonism and empiricism"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=KEuylDsONxo",
+      "title": "Gregory Chaitin - Is Mathematics Eternal?",
+      "domain": "youtube.com",
+      "snippet": "Support the show with Closer To Truth merchandise: \n\nGregory John Chaitin is an Argentine-American mathematician and computer scientist. Beginning in the late 1960s, Chaitin made contributions to algorithmic information theory and metamathematics, in particular a new incompleteness theorem in reaction to G\u00f6del\u2019s incompleteness theorem.\n\nFree access to Closer to Truth's library of 5,000 videos: \n\nCloser To Truth, hosted by Robert Lawrence Kuhn and directed by Peter Getzels, presents the world\u2019s greatest thinkers exploring humanity\u2019s deepest questions. Discover fundamental issues of existence. Engage new and diverse ways of thinking. Appreciate intense debates. Share your own opinions. Seek your own answers. [...] to the Four Winds but it didn't bother him because you know we're finite beings and to understand God obviously God for us is paradoxical we cannot understand something that tran",
+      "best_rank": 11,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://arxiv.org/html/2406.05442v1",
+      "title": "Kurt G\u00f6del and the Logic of Concepts",
+      "domain": "arxiv.org",
+      "snippet": "While G\u00f6del\u2019s rationalistic attitude is clear and indubitable, his Platonism makes for a much more complex position. He develops this standpoint very carefully, relying on the truth of mathematical propositions, syntactic or semantic, which would not be possible if the terms appearing in them and determining their truth value lacked reference. G\u00f6del\u2019s philosophy is best characterized by his conceptual realism. As we said, G\u00f6del was always a Platonist, but his Platonism at first had the form of mathematical realism which, as the final result of his philosophical contemplation, developed into conceptual realism. Together with it, G\u00f6del formed an opinion on the nature of mathematical knowledge as ultimately based on understanding objective mathematical concepts. His understanding of the [...] G\u00f6del explicitly says that he formed an opinion on the existence of mathematical objects and the ob",
+      "best_rank": 12,
+      "query": "Kurt Godel mathematical Platonism and empiricism"
+    },
+    {
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/kurt-godel",
+      "title": "Kurt G\u00f6del - The Linda Hall",
+      "domain": "lindahall.org",
+      "snippet": "G\u00f6del had become a Czech citizen in 1918, with the dissolution of the Austro-Hungarian empire after WWI, which he resisted, considering himself Austrian, and by the time of his Incompleteness Theorems, he had traded in his Czech citizenship for Austrian. He finished his habilitation in 1931 and became a privatdozent in Vienna. He survived the initial rise to power of Hitler in 1933, since he was neither Jewish nor German, although he did spend a year at the Institute for Advanced Study (IAS) at Princeton in 1933-34. But when Hitler annexed Austria in 1938, made all Austrians German citizens, and abolished the position of privatdozent, G\u00f6del saw the handwriting on the wall.  In 1939, he and his new wife Adele boarded the Orient Express, rode the rails all the way to the shores of the [...] Blue Hill Inn, Blue Hill, Maine, home to Kurt and Adele G\u00f6del in the summer of 1942, recent photogra",
+      "best_rank": 12,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://medium.com/godelian-letters/selected-quotes-of-gregory-chaitin-d8ce6902c2e5",
+      "title": "Selected Quotes of Gregory Chaitin | by Sami Al-Suwailem - Medium",
+      "domain": "medium.com",
+      "snippet": "So I think that Turing went beyond G\u00f6del, but you have to recognize that G\u00f6del took the first step, and the \ufb01rst step is historically the most",
+      "best_rank": 12,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://medium.com/@Merrysci/einstein-and-g%C3%B6dels-thoughtful-walks-in-princeton-ba252376c2a0",
+      "title": "Medium",
+      "domain": "medium.com",
+      "snippet": "Despite these personality differences, G\u00f6del and Einstein shared a deep mutual respect for each other\u2019s intellect and ideas. Their friendship thrived on their shared intellectual interests and the stimulating conversations they had during their long walks together in Princeton. Einstein once remarked that he went to his office \u201cjust to have the privilege of walking home with Kurt G\u00f6del.\u201d\n\n> \u201cBoth Godel and Einstein insisted that the world is independent of our minds, yet rationally organised and open to human understanding. United by a shared sense of intellectual isolation, they found solace in their companionship.\u201d \u2014 Jim Holt (American journalist) [...] Kurt G\u00f6del was known to be highly introverted, reclusive, and somewhat eccentric. He was intensely focused on his work and often found solace in abstract mathematical ideas. He had a reputation for being shy and reserved, preferring to ",
+      "best_rank": 13,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://scienceandculture.com/2021/03/listen-mathematician-gregory-chaitin-on-godel-incompleteness-and-children",
+      "title": "Listen: Mathematician Gregory Chaitin on G\u00f6del, Incompleteness \u2026 and Children | Science and Culture Today",
+      "domain": "scienceandculture.com",
+      "snippet": "Science\n\nCulture\n\nAuthors\n\n.\n\nEarlier this month, the society\u2019s Executive Director, Tom Woodward, interviewed Oxford mathematician John Lennox. That was as wonderful as you would expect.\n\nThat the same fossils can be attributed to at least six different phyla of marine invertebrates as well as terrestrial fungi really should give reason to pause.\n\nFollow\n:   xml version=\"1.0\" encoding=\"utf-8\"?\n:   YouTube icon\n:   xml version=\"1.0\" encoding=\"utf-8\"?\n:   xml version=\"1.0\" encoding=\"utf-8\"?\n\nAbout [...] About\n\nScience & Culture Today features original reporting and analysis on the sciences with a particular interest in discovering design in nature and in the impotence of purely material theories like evolution. We also cover the impact of science on culture and promote scientific freedom and discernment.\n\nSubscribe\n\nSign up and you will receive the latest articles, research findings, and t",
+      "best_rank": 13,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://zenodo.org/records/14211438",
+      "title": "THE PHILOSOPHY OF KURT GODEL - ALEXIS KARPOUZOS | Zenodo",
+      "domain": "zenodo.org",
+      "snippet": "Mathematical Platonism: G\u00f6del himself was a proponent of mathematical Platonism, the view that mathematical entities exist independently of human thought. The theorem supports this perspective by suggesting that mathematical truths exist in an objective realm, accessible to human intuition but not fully capturable by formal systems.\n\nHuman Cognition and Intuition: The theorem implies that human cognition and mathematical intuition play an essential role in understanding mathematical truths. Since formal systems are inherently limited, our intuitive grasp of mathematics allows us to recognize truths that cannot be formally proven. [...] 1. Philosophy of Mathematics: The theorem challenges the notion that mathematics can be completely formalized and that every mathematical truth can be derived from a finite set of axioms. It suggests that mathematical knowledge involves elements that trans",
+      "best_rank": 13,
+      "query": "Kurt Godel mathematical Platonism and empiricism"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gregory_Chaitin",
+      "title": "Gregory Chaitin - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "snippet": "Thinking about G\u00f6del & Turing (World Scientific 2007) (online Archived 29 April 2023 at the Wayback Machine)\n Proving Darwin: Making Biology Mathematical (Pantheon Books 2012) (online)\n The Perfect Language (Jerusalem theology talk 2015) (online online)\n A Life in Mathematics (autobiographical essay 2021) (online)\n Infinity, Incompleteness, Irreducibility (course notes 2024) (online) [...] Gregory John Chaitin (/\u02c8t\u0283a\u026at\u026an/ CHY-tin; born 25 June 1947) is an Argentine-American mathematician and computer scientist. His work was foundational to the development of algorithmic information theory, and has been influential on metamathematics. He independently discovered what is today known as algorithmic (Kolmogorov or Solomonoff\u2013Kolmogorov\u2013Chaitin) complexity simultaneously with Andrei Kolmogorov and Ray Solomonoff.\n\n## Mathematics and computer science\n\n[edit]\n\nGregory Chaitin is Jewish. He atte",
+      "best_rank": 14,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://infinityplusonemath.wordpress.com/2017/07/22/kurt-godels-story",
+      "title": "Kurt G\u00f6del\u2019s Story \u2013 Infinity Plus One",
+      "domain": "infinityplusonemath.wordpress.com",
+      "snippet": "Einstein was right to fear.\n\nDuring G\u00f6del\u2019s hearing, the judge asked what kind of government they had in Austria. G\u00f6del replied that it was a republic, but that the constitution was such that it was changed into a dictatorship. The judge expressed his regret, then said that this could not happen in this country.\n\nG\u00f6del replied, \u201cOh, yes, I can prove it.\u201d\n\nFortunately, the judge was an acquaintance of Einstein\u2019s, and said, \u201cOh God, let\u2019s not go into this.\u201d2 [...] By 23, G\u00f6del finished his PhD in mathematical logic. Two years later, he published his seminal work on his incompleteness theorems. These papers have the answers to the questions I introduced, but I want to finish talking about G\u00f6del. We\u2019ll discuss the details next time.\n\nTwo years after that, in 1933, G\u00f6del became a lecturer at the University of Vienna. He also traveled to the US, where he met Einstein, who became his good frien",
+      "best_rank": 14,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://shs.cairn.info/journal-revue-internationale-de-philosophie-2005-4-page-535?lang=en",
+      "title": "What Platonism? Reflections on the Thought of Kurt G\u00f6del",
+      "domain": "shs.cairn.info",
+      "snippet": "Title: What Platonism? Reflections on the Thought of Kurt G\u00f6del\nImage 1: Cairn.info, Humanities and Social SciencesImage 2: Cairn.info, Humanities and Social Sciences. You will be redirected to a page to reset your password. Sign up You will be redirected to the sign-up form to create a new account. # What Platonism? A typical manifestation of antirealism in the foundations of mathematics is the claim that in mathematical contexts quantifiers do not really express existence and universality with respect to some subject matter, as they do in everyday applications. What difference does it make for one's actual work in logic? 2I am of course keenly aware that there are approaches to semantics that are not referential and in which the meaning of quantifiers is supposed to be explained in terms other than existence and universality. In any case it is eminently clear that Godel wanted to inter",
+      "best_rank": 14,
+      "query": "Kurt Godel mathematical Platonism and empiricism"
+    },
+    {
+      "url": "https://linkedin.com/in/kurt-godel-578a7b164",
+      "title": "Kurt Godel",
+      "domain": "linkedin.com",
+      "snippet": "# Kurt Godel\n\nHeadline: Hacker presso GNU Project\nCurrent role: Hacker\nSeniority: Specialist, Engineering and Technical\nLocation: Milan, Lombardy, Italy\nLinkedIn: www.linkedin.com/in/kurt-godel-578a7b164 \u00b7 1 followers\n\n## Experience\n- Hacker at GNU Project\n\n## Skills\nhacker",
+      "best_rank": 15,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://medium.com/@brettlandonlong/title-the-revolution-of-platonism-in-mathematical-philosophy-g%C3%B6dels-incompleteness-theorem-f6bfdcc00a2b",
+      "title": "The Revolution of Platonism in Mathematical Philosophy: G\u00f6del's ...",
+      "domain": "medium.com",
+      "snippet": "His work synthesized early modern rationalism and empiricism, set the terms for much of nineteenth- and twentieth-century philosophy, and",
+      "best_rank": 15,
+      "query": "Kurt Godel mathematical Platonism and empiricism"
+    },
+    {
+      "url": "https://wiki.math.wisc.edu/images/Godel.pdf",
+      "title": "Some History of Logic - UW-Math Wiki",
+      "domain": "wiki.math.wisc.edu",
+      "snippet": "Godel was not regarded as \u201dopposition hidden in Positivism\u201d, or as the only possible mathematical Platonism or mathematical realist in Vienna",
+      "best_rank": 15,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://link.springer.com/book/10.1007/978-3-030-87296-0",
+      "title": "Kurt G\u00f6del: The Princeton Lectures on Intuitionism | Springer Nature Link",
+      "domain": "link.springer.com",
+      "snippet": "## Overview\n\n- Offers indispensable reading for mathematicians and computer scientists\n- Gives insights into thework that is needed to solve scientific questions\n- Forms a basis for further investigations into G\u00f6del's vast collection of unpublished notes\n\nPart of the book series: Sources and Studies in the History of Mathematics and Physical Sciences (SHMP)\n\n## Access this book\n\nTax calculation will be finalised at checkout\n\n## Other ways to access\n\n## About this book\n\nTour Eiffel,and David Hilbert's celebrated list of twenty-four mathematical problems presented at a conference opening the new century. Kurt G\u00f6del, a logical icon of that time, showed Hilbert's ideal of complete axiomatization of mathematics to be unattainable. The result, of 1931, is called G\u00f6del's [...] incompleteness theorem. G\u00f6del then went on to attack Hilbert's first and second Paris problems, namely Cantor's\n\ncontin",
+      "best_rank": 16,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://linkedin.com/in/kurt-godel-b29a621b",
+      "title": "Kurt Godel",
+      "domain": "linkedin.com",
+      "snippet": "# Kurt Godel\n\nHeadline: Director at GHG3\nCurrent role: Director\nSeniority: Director, General Management\nLocation: Fairbanks, Alaska, United States\nExperience: 15 years\nLinkedIn: www.linkedin.com/in/kurt-godel-b29a621b \u00b7 0 followers\n\n## Experience\n- Director at GHG3 (May 2011 to present)\n\n## Education\n- Berufsschule Braunau/Inn, Master of Science (MSc), Applied Economics\n- UAF, Bachelor of Arts (B.A.), Environmental/Environmental Health Engineering\n\n## Skills\ndirector",
+      "best_rank": 16,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://linkedin.com/in/kurt-godel-7b1704156",
+      "title": "Kurt Godel",
+      "domain": "linkedin.com",
+      "snippet": "# Kurt Godel\n\nHeadline: Analyst at Godel\nCurrent role: Analyst\nSeniority: Specialist, Other\nLocation: Saudi Arabia\nLinkedIn: www.linkedin.com/in/kurt-godel-7b1704156 \u00b7 0 followers\n\n## Experience\n- Analyst at Godel\n\n## Skills\nanalyst",
+      "best_rank": 17,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://press.princeton.edu/our-authors/godel-kurt",
+      "title": "G\u00f6del, Kurt | Princeton University Press",
+      "domain": "press.princeton.edu",
+      "snippet": "Banner closes automatically in s...\n\nKurt G\u00f6del, mathematician and logician, was one of the most influential thinkers of the twentieth century. G\u00f6del fled Nazi Germany, fearing for his Jewish wife and fed up with Nazi interference in the affairs of the mathematics...\n\nRead More View Book\n\nStay connected for new books and special offers.\n\nSubscribe to receive a welcome discount for your next order.\n\nCheck out our Digital Deals for $2.99/\u00a32.99 ebooks & audiobooks. [...] We use cookies to improve your experience, serve personalized ads and content, and understand our traffic. Privacy Policy\n\nWe use third-party cookies that help us analyze how you use this website, store your preferences, and provide the content and advertisements that are relevant to you. However, you can opt out of these cookies by checking \"Do Not Sell or Share My Personal Information\" and clicking the \"Save My Preference",
+      "best_rank": 17,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://quoteunquote2016.wordpress.com/category/quotations/people/kurt-godel",
+      "title": "Kurt G\u00f6del \u2013 Quote Unquote",
+      "domain": "quoteunquote2016.wordpress.com",
+      "snippet": "G\u00f6del was a mathematical genius and a friend of Einstein in their later years. I confess as more a word person than a numbers person, I don\u2019t totally understand what he did, but here\u2019s what the Encyclop\u00e6dia Britannica has to say about his contribution to knowledge. He was a \u201cmathematician, logician, and philosopher who obtained what may be the most important mathematical result of the 20th century: his famous incompleteness theorem.\u201d Later it adds that he developed this theorem to show that mathematics conformed to Platonism, that is, what we see in the physical world is derived from objective ideas, such as all lions are based on the objective idea of LION. (For a fictional look at these fascinating concepts in a nonmathematical way I recommend Place of the Lion, by Charles Williams, who [...] And again from Britannica: \u201cG\u00f6del\u2019s idea was that if he could prove the incompleteness theorem",
+      "best_rank": 17,
+      "query": "Kurt Godel mathematical Platonism and empiricism"
+    },
+    {
+      "url": "https://medium.com/intuition/kurt-g%C3%B6dels-incompleteness-theorems-and-philosophy-d3576922a37a",
+      "title": "Kurt G\u00f6del\u2019s Incompleteness Theorems and Philosophy",
+      "domain": "medium.com",
+      "snippet": "The above statement in conjunction with the first one on the list\u201cThe world is rational\u201dclearly reveals the philosophy that G\u00f6del had adopted regarding mathematics and the world in general. When G\u00f6del says \u201cworlds\u201d and \u201crational beings\u201d he is, probably, not referring to actual physical entities. Instead, as a Platonist, he is hinting on the fact that there are certain abstract beings that exist solely in the sphere of logic and reason and not in a physical world like ours. These \u201cbeings\u201d could be numbers, functions, vectors and all other mathematical objects.\n\nImage 8\n\nG\u00f6del believed that mathematical objects, like numbers, exist in another metaphysical realm\n\n### 5. \u201cThe world in which we live is not the only one in which we shall live or have lived.\u201d [...] > Platonism about mathematics (or Mathematical Platonism) is the metaphysical view that there are abstract mathematical objects who",
+      "best_rank": 18,
+      "query": "Kurt Godel mathematical Platonism and empiricism"
+    },
+    {
+      "url": "https://www.reddit.com/r/math/comments/qn9qk7/what_fascinated_einstein_about_g%C3%B6del_was_einstein",
+      "title": "What fascinated Einstein about G\u00f6del? Was Einstein into logic? What ...",
+      "domain": "reddit.com",
+      "snippet": "In 1977, Dr. Kurt G\u00f6del, one of the most influential scientists of the 20th century, was found starving and near death in his home. Suffering",
+      "best_rank": 18,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://www.whyarewehere.tv/people/gregory-chaitin",
+      "title": "Gregory Chaitin on Mathematics, Creativity and Life | Why are we here?",
+      "domain": "whyarewehere.tv",
+      "snippet": "So I\u2019m not sure that there\u2019s a transcendent reality that is sublimely beautiful if we could know it, but I think it\u2019s better to think that and look for it, than to give up and say, \u2018Oh, it\u2019s just a big, incomprehensible mess, and who cares?\u2019\n\nDavid: Let\u2019s go shopping instead.\n\nGC: Yeah, let\u2019s be consumers, right, sure. You know, what is\u2026 What are we here for? Just to go to shopping malls and buy stuff we don\u2019t need with money we don\u2019t have?\n\nDavid: Thank you.\n\nArd: That was great. Thank you. It was fantastic.\n\nGC: It\u2019s a pleasure.\n\n# Gregory Chaitin\n\nGregory Chaitin describes himself as a 'computer scientist who does mathematics'. A former researcher at IBM's Thomas J. Watson Research Center, he is currently professor of mathematics at the Federal University of Rio de Janeiro. [...] GC: Yeah, I\u2019m on the, \u2018You\u2019ll never\u2019. It\u2019s something that can\u2019t be compressed. The technical definition is",
+      "best_rank": 18,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://www.ias.edu/kurt-g%C3%B6del-life-work-and-legacy",
+      "title": "Kurt G\u00f6del: Life, Work, and Legacy",
+      "domain": "ias.edu",
+      "snippet": "Kurt G\u00f6del (1906\u201378), the foremost mathematical logician of the twentieth century among its top 100 most influential thinkers. Professor in the School of",
+      "best_rank": 19,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://independent.academia.edu/GregoryChaitin",
+      "title": "Gregory Chaitin - Research Profile - Academia.edu",
+      "domain": "independent.academia.edu",
+      "snippet": "Gregory Chaitin is a researcher. Gregory Chaitin explores incompleteness and uncomputability, and reflects on his work in AIT.",
+      "best_rank": 19,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://ndpr.nd.edu/reviews/after-gdel-platonism-and-rationalism-in-mathematics-and-logic",
+      "title": "After G\u00f6del: Platonism and Rationalism in Mathematics and Logic | Reviews | Notre Dame Philosophical Reviews | University of Notre Dame",
+      "domain": "ndpr.nd.edu",
+      "snippet": "In addition to its exegetical and historical aspects,Tieszen's book formulates and defends a view he calls \"constituted Platonism.\" This is a view that seeks to reconcile, using G\u00f6del's language from (e.g.) his 1961 lecture, the so-called \"rightward\" and \"leftward\" tendencies typical of 20th century ontology and metaphysics. As Tieszen puts it, this classification means, roughly speaking, the following: \"If one thinks of philosophical doctrines as arranged along a line from left to right . . . then empiricism belongs on the left side and a priorism belongs on the right.\" (p. 69)\n\nIn this review we first consider constituted Platonism, before turning to the book's purely exegetical and historical aspects. [...] Still, the exegetical question remains. What one can say is this: Judging from his 1961 lecture, G\u00f6del seemed to have been very taken with Husserl's idea of philosophie als strenge",
+      "best_rank": 19,
+      "query": "Kurt Godel mathematical Platonism and empiricism"
+    },
+    {
+      "url": "https://findingaids.princeton.edu/catalog/C0282",
+      "title": "Kurt G\u00f6del Papers, 1905-1980 (mostly 1930-1970) - Finding Aids",
+      "domain": "findingaids.princeton.edu",
+      "snippet": "Kurt G\u00f6del, foremost mathematical logician of the twentieth century, including scientific correspondence, notebooks, drafts, unpublished manuscripts, academic,",
+      "best_rank": 20,
+      "query": "Godel relationship with Vienna Circle"
+    },
+    {
+      "url": "https://ias.um6p.ma/residents/prof-gregory-chaitin",
+      "title": "Prof. Gregory Chaitin - IAS UM6P",
+      "domain": "ias.um6p.ma",
+      "snippet": "Gregory Chaitin is a renowned mathematician and computer scientist known for his groundbreaking contributions to the field of algorithmic information theory.",
+      "best_rank": 20,
+      "query": "Gregory Chaitin Kurt Godel anecdotes"
+    },
+    {
+      "url": "https://www.jstor.org/stable/43154055",
+      "title": "Platonism from an Empiricist Point of View - jstor",
+      "domain": "jstor.org",
+      "snippet": "Platonism is usually associated with non-empiricist views of the source and nature of knowledge, G\u00f6del was an empiricist.17 Maddy argued that if sets exist,",
+      "best_rank": 20,
+      "query": "Kurt Godel mathematical Platonism and empiricism"
+    }
+  ]
+}

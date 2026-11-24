@@ -1,0 +1,487 @@
+{
+  "capture": {
+    "id": 789,
+    "created_at": "2026-11-20",
+    "summary": "A document titled \"remark.pdf\" hosted at alpo.ge claims an author has solved the Riemann Hypothesis in collaboration with the AI assistant Claude.",
+    "details": "The document displays an essay or preprint preface wherein an author claims to have collaborated with the AI assistant Claude to discover and formalize a proof of the Riemann Hypothesis, the Generalized Riemann Hypothesis, and potentially the Extended Riemann Hypothesis. The text recounts the author's lifelong study of the problem and poetically describes Claude's role in synthesizing disparate ideas and outpacing human reasoning near the culmination of the work.  Claims regarding solutions to Millennium Prize Problems\u2014particularly those involving generative AI systems\u2014attract considerable scrutiny within the mathematical and computer science communities. While automated reasoning and interactive theorem provers (such as Lean) increasingly assist mathematical research, claims of novel breakthroughs on central conjectures require rigorous formal verification, transparent proof manuscripts, and peer review before being taken as genuine solutions.",
+    "suggested_searches": [
+      "alpo.ge remark.pdf",
+      "Riemann hypothesis Claude AI proof claim",
+      "AI theorem proving mathematics Riemann hypothesis"
+    ]
+  },
+  "candidates": [
+    {
+      "url": "https://ettayeb.fr/en/ai/claude-riemann-hypothesis-proof-2026",
+      "title": "Claude solves 67.2% of the Riemann Hypothesis \u2014 AI crosses the assisted-proof threshold \u2014 ETTAYEB",
+      "domain": "ettayeb.fr",
+      "snippet": "## Why the Riemann Hypothesis is a perfect testbed for AI\n\nThe Riemann Hypothesis asserts that all non-trivial zeros of the Riemann zeta function have real part equal to 1/2. Since 1859, no one has been able to prove \u2014 or disprove \u2014 it. The problem has resisted generations of mathematicians, including figures like David Hilbert, G.H. Hardy, and Paul Cohen.\n\nWhat makes this problem particularly well-suited to mathematical AI:\n\n1. It is decomposable. The hypothesis can be fragmented into range verifications, explicit bounds, and special cases of L-functions.\n2. A massive corpus exists. Decades of partial attempts, auxiliary lemmas, and related results are available in the literature.\n3. Verification is binary. A proof is either valid in Lean, or it is not. No gray zone. [...] This is not another benchmark. The Riemann Hypothesis is one of the seven Millennium Prize Problems of the Clay Mat",
+      "best_rank": 1,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/jkschin_remarkpdf-activity-7529601036425084928-Y0hL",
+      "title": "remark.pdf | Samuel Chin",
+      "domain": "linkedin.com",
+      "snippet": "Apparently, Alpoge has cracked the Riemann Hypothesis:  This is the holy grail of mathematics. He did mention in his note about the timing after ANT\u2019s IPO. I\u2019m not here to talk about that. Science, at least on the theory side, where things can be done purely on paper and computers, is essentially solved. The Industrial Revolution changed blue-collar work forever. The AI Revolution will change white-collar work forever. What\u2019s the future of work? I\u2019m not sure. We live in a weird time, and that\u2019s why I\u2019m not even sure what startup to build. If you have ideas, please connect with me, comment below, or DM me. I\u2019d love to hear them!\n\nremark.pdf alpo.ge\n\nSamuel Chin2d [...] remark.pdf alpo.ge\n\nSamuel Chin2d\n\n\u201cI saw accurate handling of solutions of the Monge-Amp\u00e8re equation and immediately understood Navier-Stokes was going to fall.\u201d Can we ever bake intuition into machines? When humans see so",
+      "best_rank": 1,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "https://peepalsglobal.com/tech/article/riemann-hypothesis-proof-claim-levent-alpoge-claude-lean-anthropic-2026-11-21",
+      "title": "Riemann hypothesis proof claim with Claude: unverified",
+      "domain": "peepalsglobal.com",
+      "snippet": "- Who: Levent Alp\u00f6ge, a mathematician employed by Anthropic.\n- When: a four-page note posted on his website on Friday, 20 November 2026.\n- Claim: a proof of the Riemann hypothesis and of the Generalized Riemann Hypothesis, developed with Claude, according to Alp\u00f6ge.\n- Format: the proof is written in Lean, a \"proof assistant\" in which a computer confirms each step of an argument in order.\n- Status: unverified; outside experts had not reviewed it, and the Clay Mathematics Institute still lists the problem as open.\n- Early check: mathematician Elliot Glazer said the formal statement in the files does match the Generalized Riemann Hypothesis, which addresses one common worry about computer-checked proofs.\n- Anthropic had not commented publicly by Friday morning, US time. [...] ### Has the Riemann hypothesis been proved?\n\nNot yet confirmed. Anthropic mathematician Levent Alp\u00f6ge claimed a proo",
+      "best_rank": 1,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://ai-tldr.dev/releases/anthropic-alpoge-riemann-hypothesis-claude-proof",
+      "title": "Riemann Hypothesis proof claim \u2014 Anthropic's\u2026 | AI/TLDR",
+      "domain": "ai-tldr.dev",
+      "snippet": "## Quick facts\n\n| Claimed result | Riemann Hypothesis + Generalized RH |\n---|\n| Who | Levent Alp\u00f6ge (Anthropic), working with Claude |\n| Formal proof | Lean, 14-part archive on alpo.ge |\n| Written paper | Not yet; Alp\u00f6ge says he will write it properly |\n| Status | Not independently verified (Nov 20, 2026) |\n\n## What is it?\n\nLevent Alp\u00f6ge, a mathematician at Anthropic, posted a short statement on November 20, 2026 saying: \"I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis.\" The Riemann Hypothesis is the classic open problem about how prime numbers are spread out. Alp\u00f6ge says the same method also settles the Generalized Riemann Hypothesis, and he expects the Extended Riemann Hypothesis to follow with more time.\n\n## How does it work? [...] ## How does it work?\n\nAccording to Alp\u00f6ge's statement, the argument descends from Stepanov's method, which proves the R",
+      "best_rank": 2,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://philarchive.org/archive/NIEIOT-2",
+      "title": "The Invalidity of Alp\u00f6ge's Proof of the Riemann Hypothesis",
+      "domain": "philarchive.org",
+      "snippet": "Alp\u00f6ge, Remark, 20 November 2026. https://alpo.ge/remark.pdf. [2] Mirror of the Lean release with verification notes, https://github.com/Deicyde",
+      "best_rank": 2,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "https://scientiamag.com/article/ai-s-quasi-riemann-hypothesis-proof-what-it-means-for-prime-numbers",
+      "title": "AI's Quasi-Riemann Hypothesis Proof: What It Means for Prime Numbers \u2014 ScientiaMag",
+      "domain": "scientiamag.com",
+      "snippet": "OpenAI's AI produced two proofs, announced in late September and early October 2026. The first, a 199-page behemoth, claimed to confine all nontrivial zeros to the strip between 1/8 and 7/8, and was formally verified using the Lean proof assistant. The second, a shorter 49-page paper, proved a weaker result: zeros must lie between 1/12 and 11/12. Though the first result is stronger, mathematicians have focused on the shorter proof. As Maksym Radziwi\u0142\u0142, a number theorist at McGill University, put it, 'The reason why people look mostly at the 11/12 result is that it's shorter.' Both papers, he added, are 'horribly written' and would face immediate rejection at any journal, but the ideas are what matter. [...] For centuries, the Riemann hypothesis has stood as one of mathematics' most tantalizing puzzles, a gateway to understanding the hidden order beneath the chaotic distribution of prime ",
+      "best_rank": 2,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://www.instagram.com/p/Df-6gyAnVcW",
+      "title": "JUST IN: Riemann Hypothesis has been solved. alpo.ge/remark.pdf",
+      "domain": "instagram.com",
+      "snippet": "The Riemann Hypothesis states that every non-trivial zero of the zeta function lies on the line Re(s) = 1/2. Bernhard Riemann proposed it in",
+      "best_rank": 3,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/emerald-book_ai-mathematics-riemannhypothesis-activity-7529940999440101376-k9_m",
+      "title": "#ai #mathematics #riemannhypothesis #anthropic #verificationdebt | Emerald Book, Inc. | 55 comments",
+      "domain": "linkedin.com",
+      "snippet": "250,000 pages. 17 million lines of Lean code. And still: no proof. Anthropic says its Claude AI cracked the Riemann hypothesis \u2014 but the \"proof\" is 17 million lines of machine-verified code and 250,000+ pages of AI-generated argument that Anthropic's own mathematician called \"a massive unreadable travesty of 'slop.'\" The code compiles, but that's not the same as solved \u2014 OpenAI's Navier-Stokes code also compiled cleanly until mathematicians found it had verified a subtly different theorem. Until independent mathematicians audit whether the code proves the real thing \u2014 which will take years \u2014the Riemann hypothesis remains officially unsolved. Read the full article:  #AI #Mathematics #RiemannHypothesis #Anthropic #VerificationDebt [...] Ironic they used a tool named after Claude Shannon\n\nEmerald Book, Inc. please find linked: \"Outline of Alpo\u0308ge\u2019s proof of the generalised Riemann hypothesi",
+      "best_rank": 3,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://superintelligencenews.com/ai-fields/large-language-models/riemann-hypothesis-proof-claim-ai-boost",
+      "title": "Riemann Hypothesis Proof Claim Gets AI Boost",
+      "domain": "superintelligencenews.com",
+      "snippet": "There is a second reason the claim is drawing attention: it may reveal how AI changes the workflow of mathematical discovery even before it changes the final result. If a model can help an expert navigate a difficult landscape of lemmas, bounds and formal steps, the value may be less about replacing mathematicians than about extending what they can systematically check.\n\n### Why it matters for AI\n\nAccording to the reporting, the result would be a major proof-of-concept for AI-assisted mathematics in 2026, a year in which labs have increasingly used models to search for strategies and formalize proofs. It would also sharpen the question of what counts as \u201cAI progress\u201d in math: generating plausible arguments, or producing code that compiles and proves the intended theorem. [...] Anthropic mathematician Levent Alp\u00f6ge says he has posted a Lean-formalized claim of a proof of the Riemann Hypot",
+      "best_rank": 3,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://github.com/Deskuma/riemann-hypothesis-ai",
+      "title": "GitHub - Deskuma/riemann-hypothesis-ai: This project is an experiment in using AI to assist in mathematical exploration, specifically focused on the **Riemann Hypothesis**. The goal is not just to prove a theorem, but to explore **how AI and human intuition can work together** to tackle complex mathematical problems. \u00b7 GitHub",
+      "domain": "github.com",
+      "snippet": "This repository stands as a testament to AI-assisted mathematics, showing how new approaches can confront even unsolved problems like the Riemann Hypothesis.\n\nThe paper is available via the following links:\n\n- Proposition: Riemann Hypothesis Overview\n- Main Paper - Proof Paper\n  \n  - Drafts:\n\nRiemann wrote:\n\n> \"All non-trivial zeros of the Riemann zeta function lie on the critical line.\"\n\n(No english version available yet)\n\nThis project welcomes contributions from the mathematics and AI communities. If you're interested in exploring the Riemann Hypothesis or related topics, please join us! We are also looking for experts to help carry the torch! (Note: This is an amateur-led initiative.)\n\nThis project is licensed under the MIT License - see the LICENSE file for details. [...] This project explores the mysteries of mathematics and number theory with a focus on the Riemann Hypothesis, comb",
+      "best_rank": 4,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://www.threads.com/@yenhuan.li/post/Df99jzckgvt/by-levent-alpoge",
+      "title": "By Levent Alp\u00f6ge. https://alpo.ge/remark.pdf",
+      "domain": "threads.com",
+      "snippet": "Home New thread Search Messages Activity Profile Insights Log in More Thread 1.2K views yenhuan.li 6h By Levent Alp\u00f6ge. alpo.ge/remar\u2026 50 7 11 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
+      "best_rank": 4,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "https://vhoriginal.com/en/2026/11/riemann-hypothesis-claude-ai-proof-claim-verified-2026.html",
+      "title": "Riemann Hypothesis Solved by Claude AI? Proof Claim & Facts",
+      "domain": "vhoriginal.com",
+      "snippet": "Has Claude solved the Riemann Hypothesis? Not in the sense of an independently accepted mathematical discovery. On 20 November 2026, Anthropic mathematician Levent Alp\u00f6ge said he believed that work with the AI system Claude had produced a proof of the 167-year-old Riemann Hypothesis, and he also described a broader claim involving its generalized version. The announcement is significant, but a posted claim and formal code are not the same thing as an established theorem. As of this update on 21 November, outside mathematical verification and general acceptance remain pending.\n\n## What exactly happened on 20 November 2026? [...] ### Will the Riemann Hypothesis proof change cryptography?\n\nA genuine proof would be profoundly important to number theory. It does not automatically imply that modern cryptographic systems have been broken, and there is no verified basis for that sensational clai",
+      "best_rank": 4,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/governorai_riemann-hypothesis-proof-strategy-lean-4-activity-7508538872092311552-DiXG",
+      "title": "Riemann Hypothesis Proof Strategy Lean 4 End to End | Jim Crawford",
+      "domain": "linkedin.com",
+      "snippet": "This is my final work on Riemann Hypothesis complete proof strategy that is end to end. Written with AI trained on my documents in plain english with Math. This will be the final analytics, mathematics in Lean 4 added to an existing Lean 4 codebase that compiles, 16,000 lines 132 files.That will complete a system for verification and to accelerate theorem proving. I am looking for funding and partners! Another way to get the formula is to go to my LinkedIn page, click on the banner, and screen capture. #openai, #harmonic,#Microsoft Research,#RiemannHypothesis and #Lean4, #RiemannHypothesis #NumberTheory #Mathematics #Lean4 #FormalMathematics #FormalVerification #AI #TheoremProving, #FormalMathematics #ProofAssistants ###AutomatedTheoremProving",
+      "best_rank": 5,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://sebastianbarros.substack.com/p/if-ai-help-to-prove-riemann-what",
+      "title": "If AI Help to prove Riemann, What Has Telecom Not Yet Discovered?",
+      "domain": "sebastianbarros.substack.com",
+      "snippet": "## Riemann Has Fallen. Mathematicians Are Still Figuring Out What Happened.\n\nThis week, mathematician Levent Alp\u00f6ge announced that he and Anthropic\u2019s Claude had found a proof of the Riemann Hypothesis. One day later, the Lean and Mathlib communities certified that the formal proof establishes the correct mathematical statement. The proof contains approximately 17 million lines of computer code. Mathematicians are now trying to understand the actual argument, which is apparently a rather complicated exercise when your colleague happens to be an AI. [...] The amazing part is that a problem that resisted human mathematicians for 167 years has now passed independent formal verification with substantial help from AI. A conventional mathematical explanation has not yet been completed or subjected to normal peer review, so the scientific community still has work to do. But the verification is h",
+      "best_rank": 5,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://x.com/RLanceMartin/status/2123823656640111043",
+      "title": "Lance Martin on X: \"@__alpoge__ \ud83d\udd25\" / X",
+      "domain": "x.com",
+      "snippet": "Lance Martin on X: alpo.ge/remark.pdf 1 545. What a surreal moment! 38 Log in or sign up for X See what's happening and join the conversation",
+      "best_rank": 5,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "https://www.academia.edu/115972429/THE_UNIVERSE_FOR_PRIME_NUMBERS_IS_RANDOM_BUT_SYMMETRIC_A_PANORAMA_IN_PROVING_THE_RIEMANN_HYPOTHESIS",
+      "title": "(PDF) Twin Paradigm Based on Pseudogamma -A panorama in proving the Riemann Hypothesis | Academia | Theory of Numbers",
+      "domain": "academia.edu",
+      "snippet": "## Key takeaways AI\n\nAI\n\n1. The Riemann Hypothesis (RH) conjectures all nontrivial zeros of the Riemann zeta function lie on the line \u03c3 = 1/2.\n2. The proof of RH is based on five symmetries and connections to various prime counting functions.\n3. Key tools include the pseudogamma functions, which mimic the Riemann Xi function's behavior.\n4. The prime number theorem estimates \u03c0(x) and relates to the Riemann Hypothesis's validity.\n5. Over 400 pages of detailed work document the significant interplay of algebra, analysis, and topology in proving RH.\n\n## References (41) [...] ## FAQs\n\nAI\n\n### What explains the role of pseudogamma functions in proving the Riemann Hypothesis?\n\nThe paper introduces pseudogamma functions, revealing their property of maintaining symmetry akin to the Riemann Xi-function, which aids in smoothing out complexities during the proof process.\n\n### How does the prime coun",
+      "best_rank": 6,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://bsky.app/profile/timkellogg.me/post/3n2qxb4mwwc2g",
+      "title": "@timkellogg.me on Bluesky",
+      "domain": "bsky.app",
+      "snippet": "&lt;div id=\"bsky\\_post\\_summary\"&gt; &lt;h3&gt;Post&lt;/h3&gt; &lt;p id=\"bsky\\_display\\_name\"&gt;mr. TIM&lt;/p&gt; &lt;p id=\"bsky\\_handle\"&gt;timkellogg.me&lt;/p&gt; &lt;p id=\"bsky\\_did\"&gt;did:plc:ckaz32jwl6t2cno6fmuw2nhn&lt;/p&gt; &lt;p id=\"bsky\\_post\\_text\"&gt;Levant Alp\u00f6ge claims Claude proved the Riemann Hypthesis i had mathstra look at this and it seems to check out. Some outside reviewers have also given positive feedback alpo.ge/remark.pdf  &lt;p id=\"bsky\\_post\\_indexedat\"&gt;2026-11-20T15:57:47.350Z&lt;/p&gt; &lt;/div&gt; &lt;div data-nosnippet&gt; &lt;p lang=\"en\"&gt;Enable JavaScript to use Bluesky.&lt;/p&gt; &lt;p lang=\"en\"&gt;Learn more about Bluesky at &lt;a href=\" and &lt;a href=\" &lt;/div&gt;",
+      "best_rank": 6,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/11/20/science/anthropic-ai-math-riemann-hypothesis.html",
+      "title": "Anthropic Mathematician Claims to Have Solved Math\u2019s Most Famous Problem - The New York Times",
+      "domain": "nytimes.com",
+      "snippet": "Supported by\n\n# Anthropic Mathematician Claims to Have Solved Math\u2019s Most Famous Problem\n\nIf confirmed, the proof of the Riemann hypothesis would cement the field\u2019s sense that no unsolved problem is safe from artificial intelligence.\n\nThe Riemann hypothesis, often considered the most important unsolved problem in mathematics, may be the latest conquered by artificial intelligence.\n\nLevent Alp\u00f6ge, a mathematician at Anthropic, posted on Friday a four-page note on his personal website saying that he had completed a proof of the hypothesis by collaborating with Claude, Anthropic\u2019s A.I. system. He did not include a traditional mathematical paper to describe the proof, but instead linked to computer code that he claimed verified the result. [...] \u201cClaude and I have had a great time together with such breadth in recent months,\u201d Dr. Alp\u00f6ge wrote, \u201cbut this time Claude far outpaced me near the f",
+      "best_rank": 6,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://www.anthropic.com/research/riemann-zeta",
+      "title": "Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that satisfy the Riemann hypothesis \\ Anthropic",
+      "domain": "anthropic.com",
+      "snippet": "An unreleased research version of Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that satisfy the Riemann hypothesis. Drawing on extensive prior research by mathematicians over the past decades, it has increased this bound from 41.6% to 67.2%.\n\nTwo mathematicians at Anthropic studied and validated Claude\u2019s paper, and produced an informal note for experts stating Claude\u2019s proof concisely. Claude also produced a formally verifiable proof of its result. We are grateful to Brian Conrey and Dan Goldston, two experts in this area, who generously examined the paper on short notice. [...] Having found this new result while attempting the task, Claude tested its work by having various subagents review the proofs, search for counterexamples, download 54 papers from the arXiv to check that its finding hadn\u2019t already been made, and independen",
+      "best_rank": 7,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/g%C3%BCnter-m-ziegler-877143251_remarkpdf-activity-7529624437227401217-55em",
+      "title": "remark.pdf | G\u00fcnter M. Ziegler",
+      "domain": "linkedin.com",
+      "snippet": "Levent Alp\u00f6ge (Anthropic) claims to have solved the Generalized Riemann Hypothesis, in dialogue with the AI system Claude. If this is confirmed, it is an amazing step in Mathematics ...  \n\nNever miss a beat on the app\n\nDon\u2019t have the app? Get it in the Microsoft Store.\n\nOpen the app",
+      "best_rank": 7,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "https://www.tiktok.com/discover/mathandcobb-riemann-hypothesis",
+      "title": "Mathandcobb Riemann Hypothesis | TikTok",
+      "domain": "tiktok.com",
+      "snippet": "\ud83d\udea8\ud83d\udea8 HUGE BREAKING NEWS \ud83d\udea8\ud83d\udea8 IN MATH. LEVENT ALPOGE CLAIMS HE HAS PROVED THE RIEMANN HYPOTHESIS AND GRH, using Claude. #math #mathtok #mathematics #numbertheory #riemannhypothesis\n\n\u00c1lvaro Lozano-Robledo\n\n149.2K\n\nWhat is... the Quasi Riemann Hypothesis? OpenAI has recently proposed a proof so let's see what it is and what are its consequences! #math #mathtok #numbertheory #riemannhypothesis #learnontiktokcontest What is the Quasi Riemann Hypothesis? OpenAI's New Proof Explained. OpenAI has proposed a proof for the quasi-Riemann hypothesis. Learn what it is, how it differs from the Riemann hypothesis, and its major consequences for the prime number theorem.\n\nThe Riemann Hypothesis! #math #mathtok #numbertheory #riemannhypothesis #riemann #primenumbers #conjecture [...] Claude proved that 67.2% of the zeros of the Riemann zeta function are on the critical line... but even if we proved that 100%",
+      "best_rank": 7,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/zeta-paper.pdf",
+      "title": "The Alpoge-Claude proof of the Riemann hypothesis explained for the Riemann zeta function",
+      "domain": "math.uwaterloo.ca",
+      "snippet": "Alp\u00f6ge published the Lean source as one archive, lean.tar.gz, split into fourteen download parts at alpo.ge (listed in footnote 1 of his announcement). Unpacked, it contains 175,187 Lean files. The SHA-256 digest of the joined archive is 9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc. The numbered references below are files of that archive; all except  are cited in this paper. Each is given by its path from the root of the archive.  lean/src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ landauWindow.lean  lean/src/Formalism/ProductFormula/StatementOCCM.lean  lean/src/Formalism/SizeWindowBrackets/FirstPrimeNeSecondPrime.lean  lean/src/Formalism/StatementCM.lean (definitions for the earlier form of the argument; see the remark on  in section 2) [...] I.5, I.6; Part II, \u00a74.1\u20134.3, \u00a75.2\u20135.3, \u00a76.7)\ne1b_check_cells.py the eight cell constants, by a secon",
+      "best_rank": 8,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "https://www.scribd.com/document/705283177/Approach-to-a-Proof-of-the-Riemann-Hypothesis-by-t",
+      "title": "Riemann Hypothesis Proof via Mean-Value Theorem | PDF | Mathematics | Mathematical Concepts",
+      "domain": "scribd.com",
+      "snippet": "1\\) The document discusses an approach to proving the Riemann hypothesis using the second mean value theorem of calculus. 2) It relates the Riemann zeta function \u03b6(s) to an entire function \u039e(z) that can be represented as an integral involving a rapidly decreasing function \u03a9(u). 3) Applying the second mean value theorem and Cauchy-Riemann equations shows that the zeros of \u039e(z) lie on the imaginary axis, which would prove the Riemann hypothesis.\n\nRiemann Hypothesis Proof via Mean-Value Theorem",
+      "best_rank": 8,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://www.theglobeandmail.com/business/article-anthropic-riemann-hypothesis-proof-claude-ai",
+      "title": "Anthropic worker claims to have solved a famed math problem with help of AI tool Claude - The Globe and Mail",
+      "domain": "theglobeandmail.com",
+      "snippet": "A day after the company\u2019s initial public offering \u2014 the most valuable in history \u2014 Alp\u00f6ge revealed he\u2019d solved the problem that has proved elusive for more than 150 years. Anthropic did not respond to an email from The Associated Press requesting comment on Alp\u00f6ge\u2019s claim.\n\nAnthropic\u2019s post-debut stumble delivers reality check for AI trade\n\nAlp\u00f6ge released his and Claude\u2019s proof of the Riemann Hypothesis within 17 million lines of Lean code, a programing language that allows people to program proofs of mathematical theorems. Traditionally the findings buried in that code would be published in a formal paper, said Alex Kontorovich, distinguished professor and department chair of mathematics at Rutgers University. [...] Listen to this article\n\nLearn more about audio\n\nA mathematician who works for artificial intelligence giant Anthropic ANT-Q claims he has solved a Holy Grail of math proble",
+      "best_rank": 8,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/alexlstanton_remark-activity-7529795195601723392-G4OI",
+      "title": "Remark | Alex Stanton",
+      "domain": "linkedin.com",
+      "snippet": "\"It is natural to feel that this is an end, in my case a loss of a principal guiding light, but what I saw during the course of progress so amazed me that I believe it is one dawn across science of something far greater.\" -- Levent Alp\u00f6ge \"This puts us in the rather extraordinary situation this age has made possible, in which I am presenting the world with a complete argument before having mastered a massive neighbourhood around its mathematics.\" Built on the backs of so many breakthroughs in the last year it's mind warping. I wonder what Ethan Mollick thinks... ? Levent's full remarks. Also in PDF below.",
+      "best_rank": 9,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-03812-7",
+      "title": "Mathematician says he and AI solved Riemann hypothesis \u2014 the field\u2019s biggest outstanding challenge | Nature",
+      "domain": "nature.com",
+      "snippet": "the statement that many mathematicians consider the most important open problem in the field. The announcement came from Levent Alp\u00f6ge, a mathematician at the San Francisco, California company. \u201cI believe I have, working with Claude, discovered a proof of the Riemann Hypothesis,\u201d Alp\u00f6ge wrote, referring to Anthropic\u2019s large language model (LLM). \u201cIf this fully checks out, it is clearly a historic milestone in mathematics,\u201d says number theorist James Maynard, a Fields Medal winner at the University of Oxford, UK, says. It would also be a spectacular bicentenary present for Bernhard Riemann, the German mathematician who was born 200 years ago this September and who formulated the problem, which addresses the distribution of prime numbers, in the mid-1800. Prime problem The problem has to do [...] NEWS 20 November 2026 Mathematician says he and AI solved Riemann hypothesis \u2014 the field\u2019s big",
+      "best_rank": 9,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://www.quora.com/Has-there-been-progress-in-proving-the-Riemann-hypothesis-recently",
+      "title": "Has there been progress in proving the Riemann hypothesis recently? - Quora",
+      "domain": "quora.com",
+      "snippet": "Title: Has there been progress in proving the Riemann hypothesis recently? - Quora\nIf for some .5<r<1 one gets a zero free region including all points with real part > r one can extend Riemann's classical argument to improve part of the error term of the prime number theorem to order n^r; this would be a groundbreaking result in analytic number theory. Weil built L-functions that tracked the growth of the number of points over extensions of finite fields for algebraic varieties and proved the Riemann Hypothesis for curves. In 1940, Andre Weil proved the analog of the Riemann hypothesis for these zeta functions. Proving the Riemann hypothesis for the Riemann zeta function will likely involve forming a deeper understanding of. In 1940, Andre Weil proved the analog of the Riemann hypothesis for these zeta functions. Proving the Riemann hypothesis for the Riemann zeta function will likely in",
+      "best_rank": 9,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://math.stackexchange.com/tags/riemann-hypothesis/info",
+      "title": "'riemann-hypothesis' tag wiki - Mathematics Stack Exchange",
+      "domain": "math.stackexchange.com",
+      "snippet": "The Riemann hypothesis has extensive implications in number theory. It is known that the truth of the claim would give precise bounds on the error involved in the prime number theorem, as well as giving strong bounds on the growth of many arithmetic functions (such as the Mertens function). More consequences are listed here.\n\nThere has been partial progress towards proving the Riemann hypothesis. Hardy and Littlewood showed that there are infinitely many zeros on the critical line, and that has been improved to show that more than two-fifths of the zeros lie on this line. There is also numerical evidence that the conjecture is true. [...] Questions on the Riemann hypothesis, a conjecture on the behavior of the complex zeros of the Riemann \u03b6 function. You might want to add the tag \\[riemann-zeta] to your question as well.\n\nFor complex numbers s for which \u211cs&gt;1, the series\n\n\u221e\u2211n=11ns\n\ncon",
+      "best_rank": 10,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://www.reddit.com/r/singularity/comments/1y1p0ls/alp%C3%B6ges_personal_remarks_about_working_on_the",
+      "title": "Alp\u00f6ge's personal remarks about working on the Riemann hypothesis with Claude : r/singularity",
+      "domain": "reddit.com",
+      "snippet": "Skip to main contentAlp\u00f6ge's personal remarks about working on the Riemann hypothesis with Claude : r/singularity\n\nOpen menu Open navigation\n\nMath will never be the same, but perhaps the excitement of mathematical work will persist.\n\n Share \n\nImage 2: u/google avatargoogle\u2022Ad\n\nEncontre mais r\u00e1pido as respostas que voc\u00ea precisa. Transforme dados em insights instant\u00e2neos com Gemini.\n\nLearn More\n\ncloud.google.com\n\nImage 3: Thumbnail image: Encontre mais r\u00e1pido as respostas que voc\u00ea precisa. Transforme dados em insights instant\u00e2neos com Gemini.\n\nImage 4: u/Roblox avataru/Roblox\u2022Ad\n\nSom ligado. Luzes apagadas. Descubra os jogos de sobreviv\u00eancia no Roblox.\n\nPlay Now\n\nroblox.com [...] Play Now\n\nroblox.com\n\nImage 5: Clickable image which will reveal the video player: Som ligado. Luzes apagadas. Descubra os jogos de sobreviv\u00eancia no Roblox.\n\n Collapse video player \n\n Sort by: \n\nBest\n\nOpen comment",
+      "best_rank": 10,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math",
+      "title": "Anthropic mathematician claims to prove Riemann hypothesis, most famous problem in all of math | Scientific American",
+      "domain": "scientificamerican.com",
+      "snippet": "Now the long struggle appears over. Alp\u00f6ge posted his Claude proof coded in the programming language Lean, which verifies the mathematical correctness of each argument. Issues can arise in Lean, but it shouldn\u2019t take long for experts to verify whether the hypothesis is properly coded, and if the proof is correct.\n\nIf that happens, it will cap off a year in which AI\u2019s mathematical capabilities ascended from unreliable college student to a superhuman force, leaving no part of the discipline undisrupted. [...] Levent Alp\u00f6ge, a mathematician and employee at artificial intelligence company Anthropic, claimed on Friday to have proven the most famous problem in all of mathematics using an LLM.\n\n\u201cI believe I have, working with Claude, discovered a proof of the Riemann Hypothesis,\u201d Alp\u00f6ge wrote in a statement posted on his website.\n\nThe Riemann hypothesis was first proposed in 1859 by the mathema",
+      "best_rank": 10,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://math.stackexchange.com/questions/1065540/references-for-riemann-hypotheis-giving-the-best-bound-for-prime-number-theorem?answertab=scoredesc",
+      "title": "References for Riemann Hypotheis giving the best bound for Prime Number Theorem - Mathematics Stack Exchange",
+      "domain": "math.stackexchange.com",
+      "snippet": "Title: References for Riemann Hypotheis giving the best bound for Prime Number Theorem - Mathematics Stack Exchange\nStack Exchange network consists of 183 Q&A communities including Stack Overflow, the largest, most trusted online community for developers to learn, share their knowledge, and build their careers. ### more stack exchange communities. # References for Riemann Hypotheis giving the best bound for Prime Number Theorem. Which books cover the proof that Riemann Hypothesis is equivalent to the best error bound for the Prime Number Theorem? My understanding is that Riemann Hypothesis is equivalent to the best bound of prime number theorem. Von Koch (1901) proved that the Riemann hypothesis is equivalent to the \"best possible\" bound for the error of the prime number theorem, but Koch's paper is in German, I could not read it. The proof relies on understanding the analytic properties",
+      "best_rank": 11,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://www.resetera.com/threads/mathematician-levent-alp%C3%B6ge-claims-to-have-solved-generalized-riemann-hypothesis-using-claude.1693358",
+      "title": "Mathematician Levent Alp\u00f6ge claims to have solved Generalized Riemann Hypothesis using Claude AI | ResetEra",
+      "domain": "resetera.com",
+      "snippet": "> I know you're trying to criticize LLMs here but this is pretty dismissive towards the entire discipline of Mathematics\n\n> Using AI tools for math and science seems like one of the better applications and its been done longer than the current AI hype train.\n\n> The remark calls the proof \"huge and unreadable\", and says he will \"do his best to understand the argument\", so my assumption is no.\n\n> I haven't read the whole remark, but having read your post and the relevant part of the remark... how can they possibly say this has been proven if they don't understand the proof? Surely the proof could be saying absolutely anything?\n\n> Asking from a place of ignorance, how are we able to validate the LLM's output is hallucination free without painstaking human review? [...] > If all the inputs are formalized correctly in the language, the result can be validated as well, even if it is incomprehe",
+      "best_rank": 11,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=xjX3jESpZqs",
+      "title": "Claude JUST solved the Riemann Hypothesis...",
+      "domain": "youtube.com",
+      "snippet": "you know this to be true, then you should be able to write some code that kind of formalizes it. So not having it doesn't make something false. Having it doesn't necessarily make something true, but it's a big step towards proving that it's legitimate. So on one hand, we have 12 years of work on on this proof and no formal lean proof. On the other side, we have Lament and Claude doing a sprint that on the 42nd day, by the way, 42 is the answer to life, the universe, and everything equals 42. You can plug this into a calculator, it will tell you. So, on the 42nd day, on this little sprint with Claude, they finalize this proof. Except he can't announce it. Announcing it might land him in jail, getting fired from his job, or worse. We'll get to that in just a second. But notice here he's [...] # Claude JUST solved the Riemann Hypothesis...\n\nAnthropic researcher Levent Alp\u00f6ge just claimed th",
+      "best_rank": 11,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://alpo.ge/remark.pdf",
+      "title": "remark.pdf",
+      "domain": "alpo.ge",
+      "snippet": "The Riemann Hypothesis is the classic problem in number theory. It asks for optimal control on the count of prime numbers of a given size. Its shadows have guided mathematicians for 150 years, and its many rhymes and reflections, even reaching physics, taught us the unity of our fields. I believe I have, working with Claude, discovered a proof 1 of the Riemann Hypothesis. In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with more time, the Extended Riemann Hypothesis too. Claude and I have also formalized the arguments without assumptions. It is natural to feel that this is an end, in my case a loss of a principal guiding light, but what I saw during the course of progress so amazed me that I believe it is one dawn [...] qN = M k + R sign-only proof of Weil and Deligne.                \n\n> 2I of course amused myself, an",
+      "best_rank": 12,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://math.stackexchange.com/questions/1065540/references-for-riemann-hypotheis-giving-the-best-bound-for-prime-number-theorem?lastactivity=",
+      "title": "References for Riemann Hypotheis giving the best bound for Prime Number Theorem - Mathematics Stack Exchange",
+      "domain": "math.stackexchange.com",
+      "snippet": "Title: References for Riemann Hypotheis giving the best bound for Prime Number Theorem - Mathematics Stack Exchange\nStack Exchange network consists of 183 Q&A communities including Stack Overflow, the largest, most trusted online community for developers to learn, share their knowledge, and build their careers. ### more stack exchange communities. # References for Riemann Hypotheis giving the best bound for Prime Number Theorem. Which books cover the proof that Riemann Hypothesis is equivalent to the best error bound for the Prime Number Theorem? My understanding is that Riemann Hypothesis is equivalent to the best bound of prime number theorem. Von Koch (1901) proved that the Riemann hypothesis is equivalent to the \"best possible\" bound for the error of the prime number theorem, but Koch's paper is in German, I could not read it. The proof relies on understanding the analytic properties",
+      "best_rank": 12,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://the-new.press/2026/11/20/a-mathematician-says-he-has-proved-the-riemann-hypothesis-experts-say-it-is-far-too-soon-to-know",
+      "title": "Riemann Hypothesis Solved? Levent Alp\u00f6ge Claims Proof, but Experts Urge Caution",
+      "domain": "the-new.press",
+      "snippet": "The role of the A.I. is one of the most debated parts of the claim. According to his account, Mr. Alp\u00f6ge chose the overall approach and directed the project, while Claude produced much of the detailed work, in places going beyond his own command of the mathematics, Superpower Daily reported. He has acknowledged that he has not mastered every part of the argument himself.\n\n|  |  |\n---|\n| Who | Levent Alp\u00f6ge, mathematician at Anthropic |\n| What | A claimed proof of the Generalized Riemann Hypothesis |\n| When released | Friday, Nov. 20, 2026 |\n| Format | Four-page summary plus about 175,000 Lean proof files (about 239 MB) |\n| Work period | Oct. 6 to Nov. 16, 2026, per his timeline |\n| Verified? | No. Independent review has just begun | [...] The Clay Mathematics Institute named it one of its seven Millennium Prize Problems in 2000, each carrying a $1 million award.\n\nFor half a century, prog",
+      "best_rank": 12,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "https://www.reddit.com/r/Physics/comments/1y154le/anthropic_claims_proof_of_the_riemann_hypothesis",
+      "title": "Anthropic claims proof of the Riemann hypothesis : r/Physics",
+      "domain": "reddit.com",
+      "snippet": "Claude and I are writing up a joint proof of the Riemann Hypothesis, ... Anthropic asked an unreleased version of Claude to solve the Riemann",
+      "best_rank": 13,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://www.scientificamerican.com/article/the-riemann-hypothesis-the-biggest-problem-in-mathematics-is-a-step-closer",
+      "title": "The Riemann Hypothesis, the Biggest Problem in Mathematics, Is a Step Closer to Being Solved | Scientific American",
+      "domain": "scientificamerican.com",
+      "snippet": "Thus far, such a proof has been out of reach, so researchers took a different approach. They tried to show that there is, at most, a certain number N of zeros outside this straight line x = 1/2. The hope is to reduce N until N = 0 at some point, thereby proving the Riemann conjecture. Unfortunately, this path also turns out to be extremely difficult. In 1940 mathematician Albert Ingham was able to show that between 0.75 \u2264 x \u2264 1 there are at most y3/5+c zeros with an imaginary part of at most y, where c is a constant between 0 and 9. [...] But that alone is not a valid proof. You would only have to find a single zero that deviates from this scheme to disprove the Riemann hypothesis. Therefore we are looking for a proof that clearly demonstrates that there are no zeros outside x = 1/2 in the critical strip. [...] The exact number of prime numbers may differ from the estimate given by the t",
+      "best_rank": 13,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://seekoria.com/review/anthropic-levent-alpoge-riemann-hypothesis-claim-claude-lean-proof",
+      "title": "Riemann hypothesis claim: Anthropic's Alp\u00f6ge and AI - Seekoria",
+      "domain": "seekoria.com",
+      "snippet": "## What is being claimed\n\nLevent Alp\u00f6ge, who works at Anthropic, posted a four-page note on Friday saying he believes he has proved the generalized form of the Riemann hypothesis. Euronews reported that he reached the result late on a Sunday night, contacted Anthropic CEO Dario Amodei about announcing it, and that the announcement came a day after Anthropic's stock market debut.\n\nBernhard Riemann proposed the hypothesis in 1859. It concerns how prime numbers are distributed and suggests a hidden order in their spread. It is one of the seven Clay Millennium Prize Problems, each of which carries a $1 million award. Whether any prize could be claimed would depend on the Clay Mathematics Institute's own process, which the sources reviewed do not describe.\n\n## How AI was used [...] # Anthropic mathematician claims Riemann hypothesis proof with AI\n\nLevent Alp\u00f6ge says he and Claude proved the R",
+      "best_rank": 13,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "http://math.stackexchange.com/questions/1120103/why-proving-riemann-hypothesis-is-practically-important",
+      "title": "Why proving Riemann hypothesis is practically important? - Mathematics Stack Exchange",
+      "domain": "math.stackexchange.com",
+      "snippet": "I agree that studying pure mathematics is meaningful by intellectual curiosity itself.\n\nHowever, after AKS algorithm is found, I have a question \"Is still Riemann hypothesis practically important after discovery AKS algorithm?\"\n\nI read two non-formal textbooks \"Prime Obsession\" and \"The music of the primes\".\n\nThose book are published before discovery of AKS algorithm.\n\nSummarizing importance of proving Riemann hypothesis in those books is \"If Riemann hypothesis is true, Miller-Rabin algorithm became deterministic polytime O(bit^4) algorithm. And it is very helpful to fortifying RSA by increasing bit.\n\nBut I have two doubts: [...] But I have two doubts:\n\nAKS algorithm is also a poly prime determining algorithm with O(bit^{12}). It slower than Miller-Rabin but it is poly-time without any assumption and probably time complexity can be reduced. Miller-Rabin is still strong without Riemann-hy",
+      "best_rank": 14,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://www.reddit.com/r/singularity/comments/1vo2ovj/learning_more_about_claudes_mathematical",
+      "title": "r/singularity - Learning more about Claude's mathematical capabilities",
+      "domain": "reddit.com",
+      "snippet": "Claude managed to do some significant work on the Riemann Hypothesis increasing the provable lower. It improved the lower bound for the",
+      "best_rank": 14,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://jerrymathematics.wordpress.com/2018/12/21/lemma-of-proving-the-riemann-mapping-theorem",
+      "title": "Lemmas of Proving the Riemann Mapping Theorem \u2013 Jerry Mathematics",
+      "domain": "jerrymathematics.wordpress.com",
+      "snippet": "We are going to prove a remarkable theorem: the Riemann mapping theorem. It gives a characterization of simply connected domains that is not to be biholomorphic to . As it will be a long proof (in the sense that we need a few large lemmas), I will split the procedures of the proof into two posts. In this post, I will focus on the lemmas, and the proof will be done in the next post based on the lemmas developed in this post.\n\nTo begin, let\u2019s state the Riemann mapping theorem.\n\nTheorem: (Riemann Mapping Theorem) Let be a non-empty open, connected and simply connected set, and . Then there exists a unique biholomorphism such that and . [...] Remark: The condition that is necessary. In fact, there cannot be any biholomorphism from to since such mapping is a bounded entire function, which implies that is a constant, and of course, it cannot be a biholomorphism!\n\nIn the proof of the Riemann ma",
+      "best_rank": 15,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50574968",
+      "title": "Anthropic employee claims general proof of the Riemann Hypothesis [pdf]",
+      "domain": "news.ycombinator.com",
+      "snippet": "Image 1Hacker Newsnew | past | comments | ask | show | jobs | submitlogin\n\n 25 points by iamronaldo24 minutes ago | hide | past | favorite | 2 comments help Image 2) Insane if true! Would also be great for Alpoge after being scooped by OpenAI on Navier Stokes... reply Image 3) One more year, one more simple yet wrong proof of the Riemann Hypothesis. reply\nImage 4 Guidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact Search:",
+      "best_rank": 15,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "https://x.com/ChrSzegedy/all",
+      "title": "Christian Szegedy (@ChrSzegedy) ...",
+      "domain": "x.com",
+      "snippet": "In my understanding, the Alp\u00f6ge/Claude proof of the Riemann Hypothesis seems to be winding its way through a vast set of known methods and tricks.",
+      "best_rank": 15,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://math.stackexchange.com/questions/3549846/proving-fundamental-theorem-of-calculus-by-computing-riemann-integral-of-derivat",
+      "title": "real analysis - Proving fundamental theorem of calculus by computing Riemann integral of derivative - Mathematics Stack Exchange",
+      "domain": "math.stackexchange.com",
+      "snippet": "Title: real analysis - Proving fundamental theorem of calculus by computing Riemann integral of derivative - Mathematics Stack Exchange\n#### Stack Exchange Network. Stack Exchange network consists of 183 Q&A communities including Stack Overflow, the largest, most trusted online community for developers to learn, share their knowledge, and build their careers. ### current community. ### your communities. ### more stack exchange communities. Stack Overflow for Teams is now called **Stack Internal**. Bring the best of human thought and AI automation together at your work. Bring the best of human thought and AI automation together at your work. Bring the best of human thought and AI automation together at your work. # Proving fundamental theorem of calculus by computing Riemann integral of derivative. on an old mathoverflow question, I recently thought a lot about the fundamental theorem of ",
+      "best_rank": 16,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://www.quora.com/How-close-is-Claude-to-solving-the-Riemann-hypothesis",
+      "title": "How close is Claude to solving the Riemann hypothesis? - Quora",
+      "domain": "quora.com",
+      "snippet": "Something went wrong. Wait a moment and try again. Try again Please enable Javascript and refresh the page to continue",
+      "best_rank": 16,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://x.com/Almost_Sure/status/2123794330812887194",
+      "title": "Almost Sure on X: \"whaat?!\"",
+      "domain": "x.com",
+      "snippet": "# Almost Sure on X: \"whaat?!\"\n\nwhaat?!\n\n- Author: @Almost_Sure (Almost Sure)\n- Posted: 2026-11-20T15:03:21+00:00\n- Views: 3922\n- Likes: 53\n- Reposts: 2\n- Replies: 5\n- Quotes: 0\n- Bookmarks: 4\n\n> Quoting @HarryStoltz1 (Harry Stoltz):\n>\n> Well, looks like @__alpoge__ & @claudeai are claiming a proof of the Riemann Hypothesis\n> \n\n## People\n\n- @Almost_Sure (Almost Sure) \u2014 George Lowther, Author of Almost Sure blog, on maths, probability and stochastic calculus. Also on YouTube \n- @HarryStoltz1 (Harry Stoltz) \u2014 Math @NYU_Courant. Taught my course on spaceflight @UCRiverside.",
+      "best_rank": 16,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "https://diversedaily.com/the-connection-between-germains-prime-number-theorem-and-the-riemann-hypothesis",
+      "title": "The Connection between Germain's Prime Number Theorem and the Riemann Hypothesis - Diverse Daily",
+      "domain": "diversedaily.com",
+      "snippet": "Title: The Connection between Germain's Prime Number Theorem and the Riemann Hypothesis - Diverse Daily\n# The Connection between Germain\u2019s Prime Number Theorem and the Riemann Hypothesis. ## Sophie Germain\u2019s Prime Number Theorem. Sophie Germain\u2019s Prime Number Theorem is a mathematical theorem that provides important insights into the distribution of prime numbers. It is named after the French mathematician Sophie Germain, who made significant contributions to number theory in the 18th century. However, Germain\u2019s theorem goes a step further by providing a more refined estimate of the distribution of prime numbers. This theorem has profound implications for our understanding of prime numbers and their distribution. Germain\u2019s prime number theorem is a significant result in number theory, but it is also closely connected to another famous unsolved problem in mathematics known as the Riemann ",
+      "best_rank": 17,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://www.instagram.com/p/Df8zMjzD6tV",
+      "title": "by VideoFYI on Instagram: \"Who is the Claude behind Claude AI? \ud83d\udc40 The name is widely linked to Claude Shannon\u2014the mathematician \u2026\"",
+      "domain": "instagram.com",
+      "snippet": "# by VideoFYI on Instagram: \"Who is the Claude behind Claude AI? \ud83d\udc40 The name is widely linked to Claude Shannon\u2014the mathematician \u2026\"\n\nWho is the Claude behind Claude AI? \ud83d\udc40\n\nThe name is widely linked to Claude Shannon\u2014the mathematician and engineer known as the father of information theory.\n\nThe qualification matters: MIT CSAIL identifies Shannon as the namesake, while reporting also describes the connection as widely believed. We are using \u201creportedly,\u201d rather than claiming a definitive naming statement from Anthropic.\n\nBut Shannon\u2019s backstory is remarkable on its own.\n\nHis work connected mathematical logic with switching circuits. His 1948 paper founded information theory. He also built Theseus, a maze-solving electromechanical mouse, and loved juggling, unicycles and unusual inventions. [...] For people who work with digital images, sound and video, this is part of the history behind th",
+      "best_rank": 17,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://www.threads.com/@therundownai/post/Df-CPCqiNbY/anthropic-mathematician-levent-alpoge-claims-to-have-solved-the-year-old",
+      "title": "Anthropic mathematician Levent Alp\u00f6ge claims to have solved the 167-year-old Riemann Hypothesis with help from Claude, potentially resolving one of mathematics\u2019 biggest unsolved problems. Alp\u00f6ge, a Princeton PhD graduate and former Harvard Junior Fellow, says Claude played a crucial role in developing the proof, making mathematical discoveries that surpassed his own understanding near the final stages.",
+      "domain": "threads.com",
+      "snippet": "Home New thread Search Messages Activity Profile Insights Log in More Thread 25.2K views therundownai 1d Anthropic mathematician Levent Alp\u00f6ge claims to have solved the 167-year-old Riemann Hypothesis with help from Claude, potentially resolving one of mathematics\u2019 biggest unsolved problems. Alp\u00f6ge, a Princeton PhD graduate and former Harvard Junior Fellow, says Claude played a crucial role in developing the proof, making mathematical discoveries that surpassed his own understanding near the final stages. 102 17 7 17 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
+      "best_rank": 17,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "https://math.stackexchange.com/questions/4724807/riemann-hypothesis-implies-prime-number-theorem",
+      "title": "conjectures - Riemann Hypothesis implies Prime number theorem? - Mathematics Stack Exchange",
+      "domain": "math.stackexchange.com",
+      "snippet": "Following this thread Prime number theorem and M\u00f6bius \u03bc function\n\nI was looking into Apostol's book, Introduction to Analytic Number Theory, Springer 2000. And also note that RH is equivalent to Mertens conjecture, I thought if one can prove PNT using RH (Given the hypothesis is true)",
+      "best_rank": 18,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://www.reddit.com/r/singularity/comments/1y14vcd/levent_alp%C3%B6ge_working_with_claude_claims_to_have",
+      "title": "Levent Alp\u00f6ge working with Claude claims to have discovered a proof of the Riemann Hypothesis : r/singularity",
+      "domain": "reddit.com",
+      "snippet": "Skip to main contentLevent Alp\u00f6ge working with Claude claims to have discovered a proof of the Riemann Hypothesis : r/singularity\n\nOpen menu Open navigation, proved blow-up for 3D Euler with Buckmaster, disproved the Carath\u00e9odory conjecture, set elliptic curve rank records (30 and 31 with Ava Howell), and claims a proof that S\u2076 has a complex structure (Hopf\u2019s problem).\n\n Reply  Share \n\n8 more replies \n\n8 more replies \n\n8 more replies\n\nr/badmathematics\u202210mo ago    ### \"Let's Solve The Riemann Hypothesis\" (yes, that is actually the title of the article)    318 upvotes \u00b743 comments    \n\n  \n\n   One week to solve the Riemann HypothesisImage 36 r/math\u20229mo ago    ### One week to solve the Riemann Hypothesis    461 upvotes \u00b7179 comments [...] ELI5: can someone explain to me the reimann hypothesis as simply as possible?Image 40 r/explainlikeimfive\u20229mo ago    ### ELI5: can someone explain to me th",
+      "best_rank": 18,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=81MgfZMno7U",
+      "title": "Anthropic's Claude AI is Named After the Modern Genius Claude Shannon",
+      "domain": "youtube.com",
+      "snippet": "[2:53] talking about the hindrance. So, the symbol zero will be used to represent the hindrance of a closed circuit. So it's zero when there's current flowing\n[3:01] through it. And the symbol one to represent the hindrance of an open circuit. That's when the circuit AB is open, it's got a value of one. And when it's closed, it's got a value of zero.\n[3:10] So it's the other way around because he's talking about hindrance, not of conductivity. However, he does mention in the paper you could express it in either way. Today we're more used to\n[3:18] expressing it the other way around. But fundamentally, what he defined here was the same thing, just looking at it from hindrance rather than from conductivity. [...] [2:14] computer we've got. Every single smartphone every single microcontroller has got this logic in it but someone had to invent it and that's who Shannon was.\n[2:21] So here is",
+      "best_rank": 18,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://www.founderspodcast.com/episodes/428-how-claude-shannon-worked",
+      "title": "#428 How Claude Shannon Worked | Founders Podcast",
+      "domain": "founderspodcast.com",
+      "snippet": "5:20 \u2014 \"He worked with levity and played with gravity. He never acknowledged a distinction between the two.\"\n\n6:00 \u2014 \"Geniuses are the luckiest of mortals because what they do is the same as what they most want to do.\"\n\n6:59 \u2014 \"I do what comes naturally, and usefulness is not my main goal. I keep asking myself, 'How would you do this? Is it possible to make a machine to do this? Can I prove this theorem?'\" \u2014 Shannon\n\n11:50 \u2014 \"Chemistry always seemed dull to me. There's too many isolated facts and too few general principles for my taste.\" \u2014 Shannon\n\n19:09 \u2014 \"Specialization is the death of genius.\" \u2014 Vannevar Bush\n\n19:18 \u2014 \"The possibilities of being at once both broad and deep did not pass with Leonardo da Vinci or Benjamin Franklin.\" \u2014 Vannevar Bush [...] # How Claude Shannon Worked\n\n## Notes\n\nClaude Shannon changed your life and you probably don't even know it. Claude is the father of i",
+      "best_rank": 19,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    },
+    {
+      "url": "https://mathematics.stanford.edu/events/joint-berkeley-caltech-stanford-number-theory/primes-arithmetic-progressions-beyond-riemann",
+      "title": "Primes in arithmetic progressions beyond the Riemann Hypothesis | Mathematics",
+      "domain": "mathematics.stanford.edu",
+      "snippet": "Main content start\n\nSeminar\n\n# Primes in arithmetic progressions beyond the Riemann Hypothesis\n\nSpeaker\n\nJames Maynard (University of Oxford)\n\nDate\n\nMon, Feb 22 2021, 12:30pm\n\nLocation\n\nZoom\n\nAbstract: Questions about the distribution of primes in an arithmetic progression are closely linked to the Generalized Riemann Hypothesis (GRH), which unfortunately appears out of reach. A very useful unconditional substitute for the GRH is the Bombieri-Vinogradov Theorem, which shows that the GRH is true 'on average\u2019.\n\nI'll talk about some recent results on primes in arithmetic progressions which goes beyond the Bombieri-Vinogradov Theorem, and corresponds to proving something stronger than the Riemann Hypothesis holds 'on average\u2019.",
+      "best_rank": 19,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://www.metafilter.com/215250/Anthropic-mathematician-claims-to-prove-Riemann-hypothesis",
+      "title": "Anthropic mathematician claims to prove Riemann hypothesis | MetaFilter",
+      "domain": "metafilter.com",
+      "snippet": "> After a year of watching LLMs surpass one math benchmark after another, there is no more staggering achievement it could possibly reach. A machine may have just solved a problem that the smartest people on the planet all agreed they were nowhere close to figuring out. As MIT mathematician Andrew Sutherland once put it to me: \u201cAn AI that can prove the Riemann hypothesis is not one I\u2019d want to meet. If that happens, mathematicians having jobs will be the least of our problems.\u201d\n> \n> \u201cThis is indeed an historic moment,\u201d Sutherland told me today after he had independently compiled Alp\u00f6ge\u2019s result in Lean. \u201cThe world has changed\u2026 I know there will be a wide range of reactions in our community, but to me this is a human triumph, and a day for celebration.\u201d [...] # Anthropic mathematician claims to prove Riemann hypothesis November 20, 2026 10:49 AM Subscribe\n\nLevent Alp\u00f6ge: \"I believe I have",
+      "best_rank": 19,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/tag/quasi-riemann-hypothesis",
+      "title": "quasi-Riemann hypothesis | What's new",
+      "domain": "terrytao.wordpress.com",
+      "snippet": "You are currently browsing the tag archive for the \u2018quasi-Riemann hypothesis\u2019 tag.\n\nJust a short note that Maksym Radziwill will be giving a hybrid talk on the quasi-Riemann hypothesis at Courant tomorrow.\n\nWhat's new\n\nUpdates on my research and expository papers, discussion of open problems, and other maths-related topics. By Terence Tao\n\n27 October, 2026 in math.NT, talk | Tags: Maksym Radziwill, quasi-Riemann hypothesis | by Terence Tao | 5 comments [...] - paper (278)\n- question (129)\n  \n  - polymath (88)\n- talk (72)\n  \n  - DLS (20)\n- teaching (194)\n  \n  - 245A \u2013 Real analysis (11)\n  - 245B \u2013 Real analysis (22)\n  - 245C \u2013 Real analysis (6)\n  - 246A \u2013 complex analysis (11)\n  - 246B \u2013 complex analysis (5)\n  - 246C \u2013 complex analysis (5)\n  - 247A \u2013 Classical Fourier Analysis (4)\n  - 247B \u2013 Classical Fourier Analysis (5)\n  - 254A \u2013 analytic prime number theory (19)\n  - 254A \u2013 ergodic the",
+      "best_rank": 20,
+      "query": "AI theorem proving mathematics Riemann hypothesis"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=UZ1rgMaPY58",
+      "title": "Riemann Hypothesis Solved by Anthropic AI's Levent Alpoge",
+      "domain": "youtube.com",
+      "snippet": "Riemann Hypothesis Solved by Anthropic AI's Levent Alpoge. @SamiLifeBook 4 likes 157 views 16h ago. more.",
+      "best_rank": 20,
+      "query": "alpo.ge remark.pdf"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=WsyCHuMCv7o",
+      "title": "The Useless Machine: The dark and fun side of the Father of the Digital Age",
+      "domain": "youtube.com",
+      "snippet": "[0:57] halls of Bell Labs at midnight. He built chess playing machines and mazeolving mice long before artificial intelligence\n[1:06] was a buzzword. He was the father of information theory. The man who coined the term bit. And yet he viewed his most\n[1:16] profound discoveries as merely solving puzzles. Today we are decoding the life\n[1:22] of the playful genius who constructed the mathematical foundation of the internet digital computing and the very\n[1:30] screen you are watching this on. This is the story of Claude Elwood Shannon.\n[1:38] The greatest mathematicians of all time. Episode 35.\n[1:44] Claude Shannon.\n[1:51] Claude Elwood Shannon was born on April 30th, 1916 in Gaylord, Michigan, United\n[1:58] States and died on February 24th, 2001 in Medford, Massachusetts. [...] # The Useless Machine: The dark and fun side of the Father of the Digital Age\n## Channel: Math Everywhere\n10.2",
+      "best_rank": 20,
+      "query": "Riemann hypothesis Claude AI proof claim"
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "capture": {
+    "id": 778,
+    "created_at": "2026-11-15",
+    "summary": "Gabriele Berton highlights Google DeepMind's EmbeddingGemma 2 paper, exploring an open multimodal embedding model that topped Hugging Face's trending list.",
+    "details": "AI researcher Gabriele Berton shares the title page of Google DeepMind's paper, \"EmbeddingGemma 2: Unified and Efficient Multimodal Representations,\" kicking off an explanatory thread detailing its architecture, mechanics, and training. Berton notes that the model held the top trending position on Hugging Face for over a week, a notable achievement given that leaderboards and developer attention are typically dominated by generative large language models (LLMs).  EmbeddingGemma 2 represents a major push toward bringing capable, lightweight multimodal representations directly to consumer and edge hardware. Built on Google's Gemma architecture, the model maps diverse data types\u2014including text, programming code, images, audio, and video\u2014into a unified 768-dimensional vector space. With a modular footprint totaling 740 million parameters (which can be trimmed to 270 million parameters for text-only workloads) and native support for Matryoshka Representation Learning (MRL), it allows developers to build low-latency, privacy-first retrieval-augmented generation (RAG) and cross-modal search pipelines entirely on-device.  To dive deeper, exploring the full technical report and reviewing the Hugging Face model card will provide specific benchmarks across the Massive Text Embedding Benchmark (MTEB) and audio evaluations, as well as deployment recipes for frameworks like Sentence Transformers and vLLM.",
+    "suggested_searches": [
+      "EmbeddingGemma 2 paper",
+      "EmbeddingGemma 2 Hugging Face",
+      "Google DeepMind multimodal embeddings",
+      "Gabriele Berton AI"
+    ]
+  },
+  "candidates": [
+    {
+      "url": "https://deepmind.google/research/publications/279443",
+      "title": "EmbeddingGemma 2: Unified and Efficient Multimodal Representations \u2014 Google DeepMind",
+      "domain": "deepmind.google",
+      "snippet": "We present EmbeddingGemma 2, an open multimodal embedding model which natively represents text, images, audio, video, and combinations thereof in a unified space. Our approach introduces improvements such as simplified per-layer embeddings and a multi-stage curriculum with modality and objective progression which ensure strong quality across unimodal, cross-modal, and mixed-modal evaluations. Notably, in comprehensive embedding benchmarks across all modalities, EmbeddingGemma 2 establishes a new Pareto frontier, outperforming both specialist models and models two to twelve times larger. Furthermore, our design offers flexibility for resource-constrained environments, supporting selective modality encoder loading, adjustable vision token budgets, truncatable embedding dimensions, and [...] vision token budgets, truncatable embedding dimensions, and quantized weights. We present ablations ",
+      "best_rank": 1,
+      "query": "Google DeepMind multimodal embeddings"
+    },
+    {
+      "url": "https://huggingface.co/papers/2610.37364",
+      "title": "Paper page - EmbeddingGemma 2: Unified and Efficient Multimodal Representations",
+      "domain": "huggingface.co",
+      "snippet": "Hugging Face's logo\n\n# EmbeddingGemma 2: Unified and Efficient Multimodal Representations\n\ngoogle\n\n## Abstract\n\nEmbeddingGemma 2 is an open multimodal embedding model that unifies text, images, audio, and video representations with efficient resource-flexible design and state-of-the-art benchmark performance. [...] ### Community\n\nThe technical report behind the excellent  model, one of the smallest omni-modal models I've seen, at just 740M parameters. You can even toggle off certain parts of the model, allowing for an even smaller footprint.\n\nThe model is Pareto-optimal for various different modalities, and proved one of the most exciting embedding model releases of recent months.\n\nThis is an automated message from the Librarian Bot. I found the following papers similar to this paper.\n\nThe following papers were recommended by the Semantic Scholar API\n\nPlease give a thumbs up to this comm",
+      "best_rank": 1,
+      "query": "EmbeddingGemma 2 paper"
+    },
+    {
+      "url": "https://huggingface.co/google/embeddinggemma-2",
+      "title": "google/embeddinggemma-2 \u00b7 Hugging Face",
+      "domain": "huggingface.co",
+      "snippet": "Hugging Face | GitHub | Launch Blog | Documentation | Technical Report  \nLicense: Apache 2.0 | Authors: Google DeepMind\n\nEmbeddingGemma 2 is an open multimodal embedding model built by Google DeepMind which maps text (incl. code), images, video, and audio inputs\u2014and combinations thereof\u2014into a single, unified 768-dimensional vector space. The model has 740M total parameters, combining a 270M parameter text model with modular vision (170M) and audio (300M) encoders.\n\nDesigned to run on consumer hardware such as mobile devices and laptops, EmbeddingGemma 2 delivers low-latency semantic representations for on-device applications, like search, retrieval-augmented generation (RAG), classification, and clustering. [...] ### Model Overview\n\n|  |  |  |\n---\n| Parameters | Total | 740M |\n|  | Backbone | 130M |\n|  | Embedder | 140M |\n|  | Modality Encoders | Vision: 170M Audio: 300M |\n| Architectur",
+      "best_rank": 1,
+      "query": "EmbeddingGemma 2 Hugging Face"
+    },
+    {
+      "url": "https://www.alphaxiv.org/abs/2610.37364",
+      "title": "EmbeddingGemma 2: Unified and Efficient Multimodal Representations | alphaXiv",
+      "domain": "alphaxiv.org",
+      "snippet": "We present EmbeddingGemma 2, an open multimodal embedding model which natively represents text, images, audio, video, and combinations thereof in a unified space. Our approach introduces improvements such as simplified per-layer embeddings and a multi-stage curriculum with modality and objective progression which ensure strong quality across unimodal, cross-modal, and mixed-modal evaluations. Notably, in comprehensive embedding benchmarks across all modalities, EmbeddingGemma 2 establishes a [...] 2 establishes a new Pareto frontier, outperforming both specialist models and models two to twelve times larger. Furthermore, our design offers flexibility for resource-constrained environments, supporting selective modality encoder loading, adjustable vision token budgets, truncatable embedding dimensions, and quantized weights. We present ablations analyzing key decisions and release Embeddin",
+      "best_rank": 2,
+      "query": "EmbeddingGemma 2 paper"
+    },
+    {
+      "url": "https://developers.googleblog.com/google-ai-edge-with-embeddinggemma-2",
+      "title": "Bring multimodal semantic search to the edge with EmbeddingGemma 2 - Google Developers Blog",
+      "domain": "developers.googleblog.com",
+      "snippet": "Today, Google DeepMind launched EmbeddingGemma 2, a best-in-class for its size, open-weight, multimodal embedding model that natively maps text, images, video frames, and audio into a single, unified vector space. For developers building local search and media retrieval experiences, it reduces the latency and memory overhead of chaining separate image captioning, speech-to-text, and text-embedding models. Designed specifically for local, privacy-first applications, EmbeddingGemma 2 covers text, vision, and audio modalities in a compact 740M parameter footprint, offering modular encoders that can run on as little as ~191MB active RAM for text-only weights and ~567MB for the full multimodal model on a Google Pixel 11 Pro. Most notably, EmbeddingGemma 2 can act as an ultra-low-latency [...] notably, EmbeddingGemma 2 can act as an ultra-low-latency on-device decision engine. Without requirin",
+      "best_rank": 2,
+      "query": "Google DeepMind multimodal embeddings"
+    },
+    {
+      "url": "https://huggingface.co/docs/transformers/model_doc/embedding_gemma2",
+      "title": "EmbeddingGemma2 \u00b7 Hugging Face",
+      "domain": "huggingface.co",
+      "snippet": "You can find all the original EmbeddingGemma checkpoints under the EmbeddingGemma collection. The examples below use the `google/embeddinggemma-2` identifier.\n\n## Usage examples\n\nA sentence or multimodal embedding is obtained in two steps: mask-aware mean pooling over the non-padded tokens of `last_hidden_state`, followed by L2 normalization in `float32`. Sentence Transformers (`>=6.1.0`) performs preprocessing, prompt formatting, mean pooling, and normalization automatically and is the recommended entry point. With AutoModel, use `processor.apply_chat_template` (or `AutoTokenizer` for plain text) and pool `last_hidden_state` directly.\n\n### Text retrieval ( encode\\_query / encode\\_document )\n\n```\npip install -U sentence-transformers\n``` [...] `from sentence_transformers import SentenceTransformer # Text-only deployment (skips both vision and audio towers) text_model = SentenceTransformer",
+      "best_rank": 2,
+      "query": "EmbeddingGemma 2 Hugging Face"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.37364",
+      "title": "[2610.37364] EmbeddingGemma 2: Unified and Efficient Multimodal Representations",
+      "domain": "arxiv.org",
+      "snippet": "> Abstract:We present EmbeddingGemma 2, an open multimodal embedding model which natively represents text, images, audio, video, and combinations thereof in a unified space. Our approach introduces improvements such as simplified per-layer embeddings and a multi-stage curriculum with modality and objective progression which ensure strong quality across unimodal, cross-modal, and mixed-modal evaluations. Notably, in comprehensive embedding benchmarks across all modalities, EmbeddingGemma 2 [...] EmbeddingGemma 2 establishes a new Pareto frontier, outperforming both specialist models and models two to twelve times larger. Furthermore, our design offers flexibility for resource-constrained environments, supporting selective modality encoder loading, adjustable vision token budgets, truncatable embedding dimensions, and quantized weights. We present ablations analyzing key decisions and rele",
+      "best_rank": 3,
+      "query": "EmbeddingGemma 2 paper"
+    },
+    {
+      "url": "https://huggingface.co/onnx-community/embeddinggemma-2-ONNX",
+      "title": "onnx-community/embeddinggemma-2-ONNX \u00b7 Hugging Face",
+      "domain": "huggingface.co",
+      "snippet": "Designed to run on consumer hardware such as mobile devices and laptops, EmbeddingGemma 2 delivers low-latency semantic representations for on-device applications, like search, retrieval-augmented generation (RAG), classification, and clustering.\n\nEmbeddingGemma 2 builds upon the architectural and capability advancements of Gemma 4, offering several core features:\n\n### Model Overview [...] ## Model Data\n\nOur pre-training dataset is a large-scale, diverse collection of data encompassing a wide range of domains and modalities, which includes web documents, code, images, video, and audio, with a cutoff date of January 2025. These include:\n\n### Data Processing\n\nSeveral data cleaning and filtering methods were applied to the training data:\n\n### Ethics & Safety\n\nEmbeddingGemma 2 is a pre-trained embedding model. Unlike generative models, it does not undergo post-training alignment, safety tuni",
+      "best_rank": 3,
+      "query": "EmbeddingGemma 2 Hugging Face"
+    },
+    {
+      "url": "https://academy.dair.ai/papers/embeddinggemma-2-unified-and-efficient-multimodal-representations-2610.37364",
+      "title": "EmbeddingGemma 2: Unified and Efficient Multimodal Representations | DAIR.AI Academy | DAIR.AI Academy",
+      "domain": "academy.dair.ai",
+      "snippet": "## Ask this paper\n\nModular design: A 167M vision encoder and a 305M audio encoder feed a 271M bidirectional transformer, so teams load only what they need. It runs at 271M for text, 439M as a vision-language model, and 577M as an audio-language model.\n\nTraining recipe: The model builds on the Gemma 4 family and learns from Gemini Embedding 2. Training runs in three stages, separating text-only from multimodal training and distillation from contrastive objectives. [...] We present EmbeddingGemma 2, an open multimodal embedding model which natively represents text, images, audio, video, and combinations thereof in a unified space. Our approach introduces improvements such as simplified per-layer embeddings and a multi-stage curriculum with modality and objective progression which ensure strong quality across unimodal, cross-modal, and mixed-modal evaluations. Notably, in comprehensive embe",
+      "best_rank": 4,
+      "query": "EmbeddingGemma 2 paper"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/vinija_gemini-embedding-2-google-deepmind-just-activity-7438407806631878656-zKJ8",
+      "title": "\ud83e\udde0 Gemini Embedding 2 Google DeepMind just released Gemini Embedding 2. The obvious headline is that it embeds text, images, audio, video, and documents. The more interesting shift is architectural:\u2026 | Vinija Jain",
+      "domain": "linkedin.com",
+      "snippet": "where vectors can be compared with cosine similarity. This makes cross-modal retrieval much simpler. A text query can retrieve a video moment. An image can retrieve documents. An audio clip can retrieve conversations. Instead of maintaining multiple modality-specific indices, you can run a single ANN index over embeddings and retrieve purely by semantic proximity. Technically, this only works if the model learns strong cross-modal alignment during training. Modern multimodal systems typically rely on combinations of: \u2022 cross-modal contrastive learning \u2022 masked multimodal modeling \u2022 generative multimodal supervision There is also interesting research emerging around how multimodal embeddings can be derived from large multimodal models. For example, a recent post from Jina AI ( describes [...] \ud83e\udde0 Gemini Embedding 2 Google DeepMind just released Gemini Embedding 2. The obvious headline is th",
+      "best_rank": 4,
+      "query": "Google DeepMind multimodal embeddings"
+    },
+    {
+      "url": "https://www.mindstudio.ai/blog/embeddinggemma-2-multimodal-embeddings",
+      "title": "Google EmbeddingGemma 2: How One Model Embeds Text, Images, and Audio | MindStudio",
+      "domain": "mindstudio.ai",
+      "snippet": "# Google EmbeddingGemma 2: How One Model Embeds Text, Images, and Audio\n\nGoogle's EmbeddingGemma 2 maps text, images, video, and audio into one 768-dim vector space under Apache 2.0. Here's how it actually works.\n\n## What is EmbeddingGemma 2?\n\nEmbeddingGemma 2 is an open embedding model from Google DeepMind that converts text, code, images, video, and audio into vectors living in the same 768-dimensional space. Released under Apache 2.0 with weights on Hugging Face, it lets you compare a voice memo to a video clip or a text query to a photo using one model instead of stitching together separate encoders. It totals 740 million parameters but loads modularly, so you only pull in the encoders for the modalities you actually use.\n\n## TL;DR [...] The combination of an Apache 2.0 license, modular loading, low VRAM requirements for text-only use, and Matryoshka truncation for storage efficiency",
+      "best_rank": 4,
+      "query": "EmbeddingGemma 2 Hugging Face"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2509.20354",
+      "title": "EmbeddingGemma: Powerful and Lightweight Text Representations",
+      "domain": "arxiv.org",
+      "snippet": "In this paper, we introduce EmbeddingGemma,\u00b2 a novel, 308M parameter embedding model built on the architecture of the powerful Gemma 3 language model family (Team, 2025). In order to leverage richer encoder representations, we first adapt Gemma 3 into an encoder-decoder model using the UL2 (Tay et al., 2023) objective, following T5Gemma (Zhang et al., 2025a). We then initialize EmbeddingGemma from the encoder of this encoder-decoder model. During training, we distill the state-of-the-art Gemini [...] ### 2.3. Recipe\n\nWe train EmbeddingGemma on a mixture of embedding tasks spanning various languages and task types. In total, including encoder-decoder training, EmbeddingGemma sees approximately 2.1T tokens, of which 314B are seen during pre-finetuning and 20B during finetuning. [...] MTEB(Multilingual, v2) We compare EmbeddingGemma to other top-ranked models from the MTEB multilingual benc",
+      "best_rank": 5,
+      "query": "EmbeddingGemma 2 paper"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2",
+      "title": "EmbeddingGemma 2 is a best-in-class open model for natively multimodal embeddings",
+      "domain": "blog.google",
+      "snippet": "Download the models: Find the model weights on Hugging Face and Kaggle, with Gemini Enterprise Agent Platform Model Garden availability coming soon. Visit LiteRT Community on Hugging Face for models optimized for on-device.\n On-device deployment: Develop cross-platform apps with Google AI Edge MediaPipe for turnkey embedding, retrieval & decision tasks or LiteRT for custom model integration. Build for the browser with transformers.js or WebGPU.\n Use your favorite development tools: Serve the model efficiently using transformers, sentence-transformers, MLX, vLLM, llama.cpp, SGLang, Ollama, and LMStudio. Store your embedding vectors with Qdrant.\n Fine-tuning: Follow guidance by Unsloth for how to fine-tune EmbeddingGemma 2 for your use cases. [...] Today, we\u2019re launching EmbeddingGemma 2, expanding beyond text to unify code, images, video, and audio in a shared embedding space. Built on th",
+      "best_rank": 5,
+      "query": "EmbeddingGemma 2 Hugging Face"
+    },
+    {
+      "url": "https://medium.com/accredian/multimodal-embeddings-explained-search-text-images-and-audio-together-d54878279ea1",
+      "title": "Medium",
+      "domain": "medium.com",
+      "snippet": "# Multimodal Embeddings Explained: Search Text, Images and Audio Together\n\nHow Google\u2019s EmbeddingGemma 2 puts text, code, images, video and audio into one vector space, and how to build search on top of it.\n\nAn embedding is a list of numbers that captures what a piece of content means. Items with similar meaning get vectors that sit close together, so search becomes a matter of finding the nearest vectors. Until recently, most teams embedded only text. On 6 October 2026, Google DeepMind released EmbeddingGemma 2, an open model that embeds text, code, images, video and audio into the same space, and it is small enough to run on a phone.\n\n## Why Multimodal Embeddings Matter Now [...] ## How Multimodal Embeddings Work\n\nEmbeddingGemma 2 combines a 270M text model with two optional encoders: vision (170M) for images and video frames, and audio (300M). The encoders turn their inputs into token",
+      "best_rank": 5,
+      "query": "Google DeepMind multimodal embeddings"
+    },
+    {
+      "url": "https://gemma.ai/models/embeddinggemma",
+      "title": "EmbeddingGemma model overview - Gemma Documentation",
+      "domain": "gemma.ai",
+      "snippet": "Skip to content\n\n Key features\n Previous Versions \n\n  + EmbeddingGemma\n\n1. Home\n2. Models\n3. Variants\n4. EmbeddingGemma\n\n# EmbeddingGemma model overview\u00b6\n\nModels EmbeddingGemma\n\nEmbeddingGemma 2 is a lightweight, open-source 740M parameter model designed for unified multimodal embeddings. Built on the Gemma 4 decoder architecture, it maps text, images, audio, and video into a unified 768-dimensional vector space. You can run demanding cross-modal workflows (e.g. multimodal Retrieval-Augmented Generation (RAG), semantic search, and zero-shot classification) locally and offline on consumer GPUs or CPUs.\n\nHugging Face \u2197\n\nGet it on Hugging Face [...] Hugging Face \u2197\n\nGet it on Hugging Face\n\nEmbeddingGemma 2 is provided with open weights and licensed under the Apache 2.0 License, allowing you to fine-tune and deploy it in your own projects and applications.\n\nTry EmbeddingGemma 2\n\nFine-tune Emb",
+      "best_rank": 6,
+      "query": "EmbeddingGemma 2 Hugging Face"
+    },
+    {
+      "url": "https://www.turingpost.com/p/why-embeddinggemma-2-is-so-interesting",
+      "title": "EmbeddingGemma 2: Agent Memory and Multimodal Search",
+      "domain": "turingpost.com",
+      "snippet": "- Towards Looped Models Done Right, Part II: Rethinking at Fixed Points(October 5) \u2013 Uses the convergence of recurrent states to reduce training and inference costs. At 1.6B parameters, its learned depth prior matches the fixed-depth comparison\u2019s downstream average with a three-times-smaller KV cache. The work connects repeated internal computation to practical savings in memory, prefill, and RL updates. \u2192read the paper [...] - REMORY: Learning Residual Memory for Context Compaction(October 8) \u2013 Supplements a textual summary with learned memory tokens that preserve information needed for subsequent decisions. On SummHay, it approaches the full-context joint score using 5.2% of the input positions. Agent evaluations also show fewer repeated tool outputs and errors, making it a substantive attempt to recover what ordinary summarization loses. \u2192read the paper [...] - A Self-Learning Scienti",
+      "best_rank": 6,
+      "query": "EmbeddingGemma 2 paper"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=anPsS6huQk0",
+      "title": "Introducing EmbeddingGemma 2: An open model for natively multimodal embeddings",
+      "domain": "youtube.com",
+      "snippet": "# Introducing EmbeddingGemma 2: An open model for natively multimodal embeddings\n\nSebastian Russo, Ivan Llanos, and Sahil Dua from Google DeepMind introduce EmbeddingGemma 2, a lightweight open model that maps text, images, video, and audio into a single unified embedding space.\n\nAt just 740 million parameters, EmbeddingGemma 2 is engineered for on-device use cases. Watch this  video to discover:\n\nEmbeddingGemma 2\u2019s modular architecture with optional audio and vision encoders\nInstant media search and video moment retrieval running fully offline on device\nRetrieval-augmented generation (RAG) pipelines where sensitive data never leaves the hardware\nFine-tuning for domain-specific use cases [...] Today, we're super excited to introduce EmbeddingGemma 2, a lightweight, open model for natively multimodal embeddings. - Traditionally, cross-modal retrieval required separate models, one for text",
+      "best_rank": 6,
+      "query": "Google DeepMind multimodal embeddings"
+    },
+    {
+      "url": "https://deepmind.google/models/gemini/embedding",
+      "title": "Gemini Embedding 2 \u2014 Google DeepMind",
+      "domain": "deepmind.google",
+      "snippet": "Google DeepMind\n\nBuild with Gemini Try Gemini\n\n \n\n# Gemini Embedding 2\n\nState-of-the-art multimodal embedding model\n\nRead publication\n\nMaps text, images, videos, audio, and documents into a single, unified embedding space to capture the semantic relationships across data\n\nRead blog\n\n Capabilities\n Performance\n Hands-on\n Showcase\n Model information\n\n## Capabilities\n\nGemini Embedding 2 enables enhanced understanding of multimodal data for downstream tasks, from retrieval and classification to clustering and recommendations\n\nSlide 1 of 5\n\n### Natively multimodal\n\nUnderstands different modalities and interleaved inputs, eliminating the need for separate embedding models and reducing pipeline complexity.\n\n### Contextual grounding for RAG [...] | Metric type | Metric name | Gemini Embedding 2 | gemini-embedding- 001 Legacy text-only Google model | multimodalembedding @001 Legacy multimodal Goo",
+      "best_rank": 7,
+      "query": "Google DeepMind multimodal embeddings"
+    },
+    {
+      "url": "https://developers.googleblog.com/embeddinggemma-2-the-developer-guide",
+      "title": "EmbeddingGemma 2: The Developer Guide - Google Developers Blog",
+      "domain": "developers.googleblog.com",
+      "snippet": "## See it in action\n\nWe embedded the Hugging Face transformers codebase with the 270M text-only setup. Then, the embeddings are used to efficiently search through this large codebase by matching the similarity of the query with the codebase using an Agent (Gemma 4 26B A4B with the Pi agent harness) .\n\n## Developer Guide: Using EmbeddingGemma 2\n\nYou can run EmbeddingGemma 2 across text, code, images, video, and audio with the sentence-transformers library (v6.1.0 or later):\n\n```\npip install -U sentence-transformers[image,audio,video] transformers\n```\n\nShell\n\nCopied\n\n### Step 1: Load the Model\n\nThe full model embeds text, code, images, video, and audio: [...] Download the Weights: Access the weights of the model (released under the Apache 2.0 license) directly on Hugging Face.\n Integrate & Learn: Read more about EmbeddingGemma 2 in the Gemma documentation.\n Use Your Favorite Development To",
+      "best_rank": 7,
+      "query": "EmbeddingGemma 2 Hugging Face"
+    },
+    {
+      "url": "https://mixpeek.com/model/google/embeddinggemma-2",
+      "title": "embeddinggemma-2 by google | Mixpeek Model Hub",
+      "domain": "mixpeek.com",
+      "snippet": "Yes. Google published the technical report, EmbeddingGemma 2: Unified and Efficient Multimodal Representations, on 27 October 2026 (arXiv 2610.37364). It covers the architecture, the training recipe (text-only training first, then multimodal training, then model merging and quantization-aware training) and ablations on per-layer embeddings, vision token budgets and native audio.\n\n### Should I transcribe audio before embedding it with EmbeddingGemma 2? [...] Run the model where you want the inference, on a device or your own GPU, and upsert the 768-d vectors into a Mixpeek collection; a retriever then searches them like any other vector index. Mixpeek does not run EmbeddingGemma 2 as a managed extractor today.\n\n### Specification\n\n### Research Paper\n\nEmbeddingGemma 2: Unified and Efficient Multimodal Representations (Google, technical report, October 2026)\n\narxiv.org\n\n### Build a pipeline ",
+      "best_rank": 7,
+      "query": "EmbeddingGemma 2 paper"
+    },
+    {
+      "url": "https://www.activepieces.com/blog/embeddinggemma-2-the-developer-guide-to-multimodal-embeddings",
+      "title": "EmbeddingGemma 2: The Developer Guide to Multimodal Embeddings",
+      "domain": "activepieces.com",
+      "snippet": "By mapping varied data inputs to a common coordinate system, Gemini Embedding 2 allows automation teams to index disparate media types into a single, unified mathematical space.\n\nSystems can then retrieve images and text using the same semantic queries. Developers can use this to eliminate the fragmented pipelines that traditionally separate visual assets from text documentation.\n\n## Gemini Embedding 2 multimodal search for automation workflows\n\n### Google's Gemini Embedding 2 release details and specs\n\nGoogle DeepMind released EmbeddingGemma 2, a 740M parameter open multimodal embedding model designed to bridge the gap between text and visual data. [...] Whether an automation pipeline can handle dense, multi-page documents or merely short captions is determined by the architectural trade-off between model size and input capacity.\n\nAccording to the Google DeepMind model card, EmbeddingGe",
+      "best_rank": 8,
+      "query": "Google DeepMind multimodal embeddings"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=aRIFzzr_Mi0",
+      "title": "EmbeddingGemma 2: How natively multimodal embeddings work",
+      "domain": "youtube.com",
+      "snippet": "[2:51] The training regime is two stages, pre-finetuning and finetuning. First of all, we don't train from scratch.\n[2:57] EmbeddingGemma 2 is initialized from a pre-trained Gemma 4 decoder model, so it inherits comprehensive world knowledge before the embedding training even begins.\n[3:07] Then it learns from the best.\n[3:09] Through distillation, EmbeddingGemma 2 studies the embedding space of its much larger teacher, Gemini Embedding 2. [...] [2:02] Then three steps collapse the intermediate output from the transformer into a single embedding.\n[2:09] Mean pooling averages vectors, compressing the sequence into a single representation.\n[2:13] A dense layer projects the pooled vector into its final output shape.\n[2:18] Finally, normalization maps the vector  onto unit sphere for both training stability and efficient comparisons.\n[2:25] - One key improvement in EmbeddingGemma 2 is per-la",
+      "best_rank": 8,
+      "query": "EmbeddingGemma 2 paper"
+    },
+    {
+      "url": "https://ai.google.dev/gemma/docs/embeddinggemma/fine-tuning-embeddinggemma-with-sentence-transformers",
+      "title": "Fine-tune EmbeddingGemma 2 with Sentence Transformers \u00a0|\u00a0 Google AI for Developers",
+      "domain": "ai.google.dev",
+      "snippet": "```\n# Login into Hugging Face Hub from  huggingface_hub  import login login()\n```\n\n## Load the Base Model\n\nLoad `google/embeddinggemma-2` using `SentenceTransformer`.\n\n> Tip: If you are fine-tuning exclusively on text data and want to minimize GPU memory usage, you can pass `config_kwargs={\"vision_config\": None, \"audio_config\": None}` during initialization to omit the vision and audio encoders.\n\n```\nfrom  sentence_transformers  import SentenceTransformer model_id =\"google/embeddinggemma-2\" model = SentenceTransformer(model_id, config_kwargs ={\"vision_config\": None, \"audio_config\": None},) print(f\"Device: {model. device} \") print(f\"dtype: {model. dtype} \") print(model) print(\"Total number of parameters in the model:\", sum([p. numel() for _, p in model. named_parameters()]))\n``` [...] ```\n#\n```\n\nTo share your adapted model with your team or deploy it from the Hugging Face Hub, use `push_to",
+      "best_rank": 9,
+      "query": "EmbeddingGemma 2 Hugging Face"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-embedding-2",
+      "title": "Gemini Embedding 2: Our first natively multimodal embedding model",
+      "domain": "blog.google",
+      "snippet": "Breadcrumb\n\n1. Home\n2. Innovation & AI\n3. Models & research\n4. Gemini Models\n\n# Gemini Embedding 2: Our first natively multimodal embedding model\n\nMar 10, 2026\n\n|\n\n x.com\n Facebook\n LinkedIn\n Mail\n\nGemini Embedding 2 is our first natively multimodal embedding model that maps text, images, video, audio and documents into a single embedding space, enabling multimodal retrieval and classification across different types of media \u2014 and it\u2019s available now in public preview.\n\nMin Choi\n\nProduct Manager, Google DeepMind\n\nTom Duerig\n\nDistinguished Engineer, Google DeepMind\n\nShare \n\n x.com\n Facebook\n LinkedIn\n Mail\n\nGemini Embedding 2\n\nListen to article \n\n minutes\n\nThis content is generated by Google AI. Generative AI is experimental [...] Google DeepMind \n\n### EmbeddingGemma 2: an open, lightweight multimodal embedding model\n\nBy Sahil Dua & Henrique Schechter Vera \n\nDeveloper tools \n\n### Build rea",
+      "best_rank": 9,
+      "query": "Google DeepMind multimodal embeddings"
+    },
+    {
+      "url": "https://ollama.com/library/embeddinggemma-2",
+      "title": "embeddinggemma-2",
+      "domain": "ollama.com",
+      "snippet": "| Massive Audio Embedding Benchmark (MAEB) Hugging Face | Mean(Task), Multiple | 49.87 [...] Native multimodality: Native multimodality: Unifies 4 modalities (text, images, video, and audio) in a single shared 768-dimensional embedding space.\n Multilinguality and code: EmbeddingGemma 2 understands 100+ languages, and achieves a ~14% improvement on code tasks relative to its predecessor.\n Flexible footprint: Combines a 270M parameter text backbone (130M transformer + 140M embedder) with selectively loadable vision (170M) and audio (300M) encoders, allowing developers to load only the modalities required for their use case.\n Matryoshka Representation Learning (MRL): Native support for truncated embeddings across 128d, 256d, 512d, and 768d, enabling up to a 6x reduction in vector storage costs with minimal impact on quality. [...] 1.3GB\n\n256K\n\nText, Image\n\n## Readme\n\nEmbeddingGemma 2 is an ",
+      "best_rank": 10,
+      "query": "EmbeddingGemma 2 paper"
+    },
+    {
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1wz5va3/googleembeddinggemma2_hugging_face",
+      "title": "google/embeddinggemma-2 \u00b7 Hugging Face : r/LocalLLaMA - Reddit",
+      "domain": "reddit.com",
+      "snippet": "EmbeddingGemma 2 is an open multimodal embedding model built by Google DeepMind which maps text (incl. code), images, video, and audio inputs\u2014",
+      "best_rank": 10,
+      "query": "EmbeddingGemma 2 Hugging Face"
+    },
+    {
+      "url": "https://cellcog.ai/blog/embeddinggemma-2",
+      "title": "EmbeddingGemma 2: Benchmarks, Specs and How to Run It | CellCog",
+      "domain": "cellcog.ai",
+      "snippet": "### Q4How is EmbeddingGemma 2 different from EmbeddingGemma 1?\n\nThe first version embedded text only, with a 2K-token context. Version 2 adds images, video and audio, quadruples the context to 8K tokens, and lifts MTEB Code from 68.76 to 78.68, while multilingual text stays level at 61.36 against 61.15, per Google\u2019s model card.\n\n### Q5Which embedding size should I use? [...] The context window is 8K tokens, which Google calls \u201c4x larger than EmbeddingGemma 1\u201d. Per the announcement, that fits up to 5.5 minutes of audio, 29 images or 58 video frames in one input.\n\nBar chart: MMEB v2 overall 59.01 at 768 dims, 58.38 at 512, 56.24 at 256 and 45.65 at 128, highlighted\n\n01What each vector size costs on MMEB v2, 768 down to 128 dims\n\nFour block stacks: 270M text and code, 440M plus vision, 570M plus audio, 740M all five inputs [...] | Modality | Benchmark | Metric | EmbeddingGemma 2 | Embedding",
+      "best_rank": 11,
+      "query": "EmbeddingGemma 2 paper"
+    },
+    {
+      "url": "https://huggingface.co/ggml-org/embeddinggemma-2-GGUF",
+      "title": "ggml-org/embeddinggemma-2-GGUF \u00b7 Hugging Face",
+      "domain": "huggingface.co",
+      "snippet": "# embeddinggemma-2\n\nRun it in the Llama app: \n\nOr from the terminal:\n\n`llama serve -hf ggml-org/embeddinggemma-2-GGUF`\n\n### Source models\n\n> This model is automatically converted using \n\nDownloads last month\n\n110,104\n\nHardware compatibility\n\nLog In to add your hardware\n\n8-bit\n\n16-bit",
+      "best_rank": 11,
+      "query": "EmbeddingGemma 2 Hugging Face"
+    },
+    {
+      "url": "https://www.reddit.com/r/aicuriosity/comments/1wz6wpc/google_deepmind_unveils_embeddinggemma_2_for_on",
+      "title": "Google DeepMind Unveils EmbeddingGemma 2 for On Device ...",
+      "domain": "reddit.com",
+      "snippet": "Google DeepMind just dropped EmbeddingGemma 2, their first natively multimodal open model built for on-device embeddings.",
+      "best_rank": 11,
+      "query": "Google DeepMind multimodal embeddings"
+    },
+    {
+      "url": "https://deepmind.google/models/gemma/embeddinggemma",
+      "title": "EmbeddingGemma \u2014 Google DeepMind",
+      "domain": "deepmind.google",
+      "snippet": "### Modular-by-design\n\nGet robust performance with the model's 740M parameter form factor, or run only what you need for your task with optional audio and vision encoders\n\n### 8K token context window\n\nProcess long documents, video recordings, or extended audio files up to 5.5 minutes with EmbeddingGemma 2's extended context window\n\n## Get started with EmbeddingGemma 2\n\n### Hugging Face\n\nDownload\n\n### Kaggle\n\nDownload\n\n### Google AI Edge [...] Google DeepMind\n\nBuild with Gemini Try Gemini\n\n \n\n# EmbeddingGemma\n\nLightweight, open embedding models optimized for on-device use cases\n\nRead docsDownload\n\nSearch images with a text query. Find a specific moment in a video using a voice memo. EmbeddingGemma 2 enables search, routing, and retrieval systems that can run on everyday devices.\n\n## Performance\n\nEmbeddingGemma 2 delivers high-quality embeddings for code, vision, and audio tasks.\n\nView mod",
+      "best_rank": 12,
+      "query": "EmbeddingGemma 2 Hugging Face"
+    },
+    {
+      "url": "https://deepmind.google/models",
+      "title": "Models \u2014 Google DeepMind",
+      "domain": "deepmind.google",
+      "snippet": "#### Try it in\n\nGoogle AI StudioGemini platform\n\nLearn more\n\n### Gemini Omni\n\nCreate anything from anything, starting with video\n\n#### Try it in\n\nGemini appGoogle Flow\n\nLearn more\n\n### Nano Banana \ud83c\udf4c\n\nCreate and edit images with Gemini Image\n\n#### Try it in\n\nGemini appGoogle AI StudioGemini platform\n\nLearn more\n\n### Lyria\n\nOur most advanced music generation model\n\n#### Try it in\n\nGemini appGoogle Flow MusicGoogle AI StudioGemini platform\n\nLearn more\n\n### Veo\n\nOur leading video generation model\n\n#### Try it in\n\nGemini appGoogle FlowGoogle AI StudioGemini platform\n\nLearn more\n\n### Gemma\n\nOur most capable open models\n\n#### Build with Gemma\n\nGoogle AI StudioRun GemmaDeveloper docs\n\nLearn more\n\n### Gemini Embedding\n\nState-of-the-art multimodal embedding model\n\n#### Build with Gemini Embedding [...] ### Create cinematic video with Veo\n\nView guide\n\nSynthID\n\n## Embedding watermarks to identify co",
+      "best_rank": 12,
+      "query": "Google DeepMind multimodal embeddings"
+    },
+    {
+      "url": "https://x.com/rohanpaul_ai/status/2115655095505576117",
+      "title": "Rohan Paul on X",
+      "domain": "x.com",
+      "snippet": "Google released its EmbeddingGemma 2 paper. embedding model for on-device multimodal AI, under an Apache 2.0 license.",
+      "best_rank": 12,
+      "query": "EmbeddingGemma 2 paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.27295",
+      "title": "[2605.27295] Gemini Embedding 2: A Native Multimodal Embedding Model from Gemini",
+      "domain": "arxiv.org",
+      "snippet": "> Abstract:We introduce Gemini Embedding 2, a native multimodal embedding model that allows embedding video, audio, image, and text modalities in a unified representation space. We leverage the multimodal capabilities of Gemini to produce embeddings for arbitrary combinations of interleaved inputs across all these modalities that generalize well across a wide variety of tasks. Applying large-scale contrastive learning in a multi-task multi-stage training setup, we achieve state-of-the-art performance on key embedding benchmarks including unimodal, cross-modal, and multimodal retrieval spanning a diverse set of tasks. We show that our embedding model demonstrates strong performance (with a score of 62.9 R@1 on MSCOCO, 68.8 NDCG@10 on Vatex, 69.9 on MTEB multilingual and 84.0 on MTEB Code) [...] on Vatex, 69.9 on MTEB multilingual and 84.0 on MTEB Code) across a variety of tasks surpassing",
+      "best_rank": 13,
+      "query": "Google DeepMind multimodal embeddings"
+    },
+    {
+      "url": "https://huggingface.co/spaces/webml-community/embeddinggemma-2-webgpu",
+      "title": "EmbeddingGemma 2 WebGPU - a Hugging Face Space by webml-community",
+      "domain": "huggingface.co",
+      "snippet": "webml-community / embeddinggemma-2-webgpu Like 72 Refreshing",
+      "best_rank": 13,
+      "query": "EmbeddingGemma 2 Hugging Face"
+    },
+    {
+      "url": "https://ai.google.dev/gemma/docs/embeddinggemma/multimodal-embeddinggemma-with-sentence-transformers",
+      "title": "EmbeddingGemma 2 \u2014 Multimodal Embeddings with Sentence Transformers - Gemma Documentation",
+      "domain": "ai.google.dev",
+      "snippet": "## Setup and Installation\u00b6\n\nInstall `sentence-transformers`, `transformers`, and the multimedia libraries (`pillow`, `soundfile`, `torchcodec`) required for processing images, audio, and video.\n\nSentence Transformers is a Python framework for using and training embedding and reranker models. For more details on the framework, see the Sentence Transformers documentation.\n\n## Model Initialization\u00b6\n\nInstantiate EmbeddingGemma 2 directly using the `SentenceTransformer` class. By default, it loads the text backbone alongside both the vision and audio encoders. [...] `fromsentence_transformersimport SentenceTransformer model_id = \"google/embeddinggemma-2\" model = SentenceTransformer(model_id) print(f\"device: {model.device}\") print(f\"dtype: {model.dtype}\") print(f\"Supported modalities: {model.modalities}\") print(\"Total number of parameters in the model:\", sum(p.numel() for p in model.parameters",
+      "best_rank": 14,
+      "query": "EmbeddingGemma 2 paper"
+    },
+    {
+      "url": "https://www.yahoo.com/tech/google-unveils-ai-model-lays-170343962.html",
+      "title": "Google unveils an AI model that lays out its thought process clearly",
+      "domain": "yahoo.com",
+      "snippet": "In another demo from Kilpatrick, the model shows off its impressive reasoning skills by combining visual and text data to solve a problem. It highlights how well the model can process and blend info from different sources.\n\nWhile early demos have shown some missteps or missed details, it's important to remember that this model is still in its early stages. Even so, these first impressions highlight the impressive potential of the DeepMind AI architecture.\n\nThe new model is free for everyone to try on Google's AI Studio platform. That said, it has a 32,767-token limit, so it's a bit capped compared to other versions. Still, it's impressive how quickly it handles tricky problems that usually leave regular AI models scratching their heads. [...] Logan Kilpatrick, head of product for AI Studio, calls this model a big first step in Google's push for smarter AI reasoning (via TechCrunch). Unli",
+      "best_rank": 14,
+      "query": "Google DeepMind multimodal embeddings"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=J-f54pOnDXU",
+      "title": "EmbeddingGemma 2 is incredible",
+      "domain": "youtube.com",
+      "snippet": "# EmbeddingGemma 2 is incredible\n\n\ud83d\udc49 Get the Android and Web Stater apps from this video in our community \n\n\ud83d\udd17 EmbeddingGemma 2 Model (Hugging Face):  Developer guide:  Announcement:  Docs: \n\nI built a native Android app that searches a maintenance contractor's photos, voice notes and reports just by describing what you're looking for. \n\nIt runs completely offline, in airplane mode, on a Samsung S21 Ultra, which is not a new phone. Type a question and the matching photo, report and voice note come straight back, or take a photo to find similar ones. [...] It's all powered by Google's new EmbeddingGemma 2, a small open model (just under a billion parameters, Apache 2.0) that puts text, code, images, video and audio into one shared search space. Instead of a separate model for each file type, or captioning images and transcribing audio first, one question can pull back a photo, a video clip ",
+      "best_rank": 14,
+      "query": "EmbeddingGemma 2 Hugging Face"
+    },
+    {
+      "url": "https://tavily.com/knowledge/company/zSkGGhiz7cLX",
+      "title": "Google DeepMind",
+      "domain": "tavily.com",
+      "snippet": "# Google DeepMind\nID: zSkGGhiz7cLX\nWebsite: www.deepmind.google\nLegal name: DeepMind Technologies Limited\nHeadquarters: London, London, United Kingdom\nLinkedIn: www.linkedin.com/company/googledeepmind \u00b7 1,693,690 followers\nIndustry: Research Services\nIndustry codes: SIC 73, 737, NAICS 54, 541\nCompany type: Privately Held\nParent company: Google, LLC (www.google.com/)\nFounded: 2010\nBusiness model: B2B\nSaaS: yes\nSocial profiles: www.twitter.com/deepmindai, www.twitter.com/googledeepmind?ref_src=twsrc%5egoogle%7ctwcamp%5eserp%7ctwgr%5eauthor, www.twitter.com/googledeepmind, www.crunchbase.com/organization/deepmind, www.instagram.com/googledeepmind, www.youtube.com/@googledeepmind, github.com/google-deepmind\nEmail: contact@deepmind.com [...] ## Products and services\nBusiness areas: Artificial Intelligence Research, Generative AI Models, Scientific Discovery Software, AI Safety and Ethics\nProd",
+      "best_rank": 15,
+      "query": "Google DeepMind multimodal embeddings"
+    },
+    {
+      "url": "https://www.alphaxiv.org/@sahil-dua",
+      "title": "Sahil Dua on alphaXiv",
+      "domain": "alphaxiv.org",
+      "snippet": "in T5Gemma -- adapting a pretrained decoder-only model into an encoder-decoder model, and extends it from text-only regime to multimodal based on the Gemma 3 models. We further propose two methods to improve the efficiency: tied word embedding that shares all embeddings across encoder and decoder, and merged attention that unifies decoder self- and cross-attention into a single joint module. Experiments demonstrate the generality of the adaptation strategy over architectures and modalities as well as the unique strength of the encoder-decoder architecture on long context modeling. Similar to T5Gemma, T5Gemma 2 yields comparable or better pretraining performance and significantly improved post-training performance than its Gemma 3 counterpart. We release the pretrained models (270M-270M, [...] ## alphaXiv\n\n### Explore\n\n### Researchers\n\n### NeurIPS 2026\n\n### Sign in\n\n### MCP Server\n\n### Au",
+      "best_rank": 16,
+      "query": "Google DeepMind multimodal embeddings"
+    },
+    {
+      "url": "https://huggingface.co/collections/google/embeddinggemma-2",
+      "title": "EmbeddingGemma 2 - a google Collection",
+      "domain": "huggingface.co",
+      "snippet": "Hugging Face Search models, datasets, users... \u2318K Models Datasets Spaces Buckets Docs Enterprise Pricing Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up google 's Collections EmbeddingGemma 2 Gemma 4 DiffusionGemma Gemma 4 QAT Mobile Gemma 4 QAT Q4\\_0 TIPSv2 TranslateGemma AlphaGenome Gemma Scope 2 T5Gemma 2 FunctionGemma EmbeddingGemma Gemma 3n Gemma 3 Release MedGemma Concept Apps T5Gemma VideoPrism Gemma 3n Preview HAI-DEF Concept Apps MedGemma Release Gemma 3 QAT TxGemma Release ShieldGemma SigLIP2 PaliGemma 2 Mix PaliGemma 2 Release MetricX-23 MetricX-24 Health AI [...] 2 Mix PaliGemma 2 Release MetricX-23 MetricX-24 Health AI Developer Foundations (HAI-DEF) Gemma 2 R",
+      "best_rank": 16,
+      "query": "EmbeddingGemma 2 Hugging Face"
+    },
+    {
+      "url": "https://inamdaraditya.medium.com/embeddinggemma-2-the-small-multimodal-embedding-model-that-changes-how-we-build-search-61da9bbccb15",
+      "title": "EmbeddingGemma 2: The Small Multimodal Embedding Model That ...",
+      "domain": "inamdaraditya.medium.com",
+      "snippet": "EmbeddingGemma 2 is a multimodal embedding model from Google built around the Gemma 4 architecture. The complete model contains approximately",
+      "best_rank": 17,
+      "query": "EmbeddingGemma 2 paper"
+    },
+    {
+      "url": "https://networth.com/news/google-deepmind-uniting-ai-powerhouses-for-a-smarter-future",
+      "title": "Google DeepMind: Uniting AI Powerhouses for a Smarter Future - NetWorth",
+      "domain": "networth.com",
+      "snippet": "## A United Vision for AI Advancements\n\nGoogle DeepMind aims to drive the next generation of AI products and services. The union of Brain and DeepMind brings together the collective accomplishments and breakthroughs in AI from both teams. \n\nThese accomplishments include WaveNet, AlphaFold, AlphaGo, distillation, deep reinforcement learning, Transformers, word2vec, sequence to sequence models, and the distributed systems and software frameworks like TensorFlow and JAX.\n\nBy working together under the Google DeepMind umbrella, the team will be better positioned to push the boundaries of AI research and development. [...] Google has recently made a game-changing decision. \n\nThey are bringing together their artificial intelligence (AI) powerhouses, Brain and DeepMind, to form a single entity known as Google DeepMind. \n\nThis strategic move is designed to maximize the potential of both groups a",
+      "best_rank": 17,
+      "query": "Google DeepMind multimodal embeddings"
+    },
+    {
+      "url": "https://www.urvanov.com/materials/glossary/google-deepmind",
+      "title": "Google DeepMind: what it is",
+      "domain": "urvanov.com",
+      "snippet": "Egor Urvanov\n\n# Google DeepMind\n\nCompanies\u00b7 DeepMind \u00b7 Gemini\n\nGoogle DeepMind is the AI is a program where an LLM works inside a harness: it picks its own steps, reads files, runs commands, calls tools and checks the result right inside your environment.\") research lab inside Google that builds the Gemini models and the scientific systems AlphaGo, AlphaFold and AlphaEvolve. The DeepMind lab started in 2010, and in April 2023 Google merged it with Google Brain into one team led by Demis Hassabis. For agents the company has the Google Antigravity development platform.\n\n## Frequently asked questions\n\n### What is Google DeepMind? [...] ### What is Google DeepMind?\n\nThe AI is a program where an LLM works inside a harness: it picks its own steps, reads files, runs commands, calls tools and checks the result right inside your environment.\") lab inside Google: it builds the Gemini models and th",
+      "best_rank": 18,
+      "query": "Google DeepMind multimodal embeddings"
+    },
+    {
+      "url": "https://x.com/gabriberton/status/2121692317069525351",
+      "title": "Gabriele Berton on X: \"EmbeddingGemma 2 was the #1 trending model on HuggingFace for over a week. A spot usually only held by LLMs.\n\nWhat it is, how it works, and how it was trained: [1/6]\" / X",
+      "domain": "x.com",
+      "snippet": "## Post\n\n## Post\n\n# Gabriele Berton on X: \"EmbeddingGemma 2 was the #1 trending model on HuggingFace for over a week. A spot usually only held by LLMs. What it is, how it works, and how it was trained: [1/6]\"\n\n## Conversation\n\n## Log in or sign up for X\n\nSee what\u2019s happening and join the conversation\n\n## Relevant people\n\nAvatar\n\n## What\u2019s happening\n\n@gabriberton\n\n@gabriberton\n\n@gabriberton\n\n@gabriberton\n\n@gabriberton\n@gabriberton\n\n@gabriberton\n\n@shashank_s93963",
+      "best_rank": 18,
+      "query": "EmbeddingGemma 2 Hugging Face"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/sahildua2305_excited-to-announce-embeddinggemma-2-our-activity-7513380382977765376-cFNS",
+      "title": "our first open, lightweight & natively multimodal embedding model ...",
+      "domain": "linkedin.com",
+      "snippet": "EmbeddingGemma 2 is a real shift for retrieval pipelines: a single sub-billion model that embeds text, code, images, audio and video, and",
+      "best_rank": 19,
+      "query": "EmbeddingGemma 2 paper"
+    },
+    {
+      "url": "https://unsloth.ai/docs/models/embeddinggemma-2",
+      "title": "EmbeddingGemma 2 - Run Locally | Unsloth Documentation",
+      "domain": "unsloth.ai",
+      "snippet": "# EmbeddingGemma 2 - Run Locally\n\nRun EmbeddingGemma 2 locally and fine-tune the model with Unsloth.\n\nEmbeddingGemma 2 is Google\u2019s new embedding model for text, code, images, video and audio. The model has 740M parameters, combininga 270M parameter text model with modular vision (170M) and audio (300M) encoders. It supports an Apache 2.0 license, 100+ languages and an 8K context window for tasks like semantic search, RAG and classification. For text and code only, you can load the smaller 270M text model.\n\nYou can run EmbeddingGemma 2 locally via our GGUFs using Unsloth Desktop or even fine-tune the model via Unsloth. embeddinggemma-2-GGUF\n\n### \u2699\ufe0f Usage Guide\n\nParameters\n\n740M total (can choose which to use):\n\n270M text + 170M vision + 300M audio\n\nInputs [...] 270M text + 170M vision + 300M audio\n\nInputs\n\nText, code, images, video, audio and mixed inputs\n\nContext length\n\n8,192 tokens, sh",
+      "best_rank": 19,
+      "query": "EmbeddingGemma 2 Hugging Face"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=QN_7Cqxypro",
+      "title": "Google's New AI Lets You Steer Its Worlds\u2014Here's the Catch",
+      "domain": "youtube.com",
+      "snippet": "Google's new AI pitch goes beyond a video you can watch. It describes a generated world you can steer while it unfolds. Move through a scene, change an instruction, and the next moment can respond. The interesting question is, what happens when you stop following the obvious path? Google DeepMind calls the model Genie 4. Its October 27th announcement describes a research preview for trusted testers. The company says people can navigate with ordinary controls and change a scene through text. Wider access is planned rather than available to everyone today. On its official model page, Google describes changing weather, camera movement, and characters. It also describes generated sound and dialogue. Those are company claims about an experimental system. They are not a promise that every [...] # Google's New AI Lets You Steer Its Worlds\u2014Here's the Catch\n\nGoogle's New AI Lets You Steer Its Wor",
+      "best_rank": 19,
+      "query": "Google DeepMind multimodal embeddings"
+    },
+    {
+      "url": "https://huggingface.co/models?sort=trending&search=embedding",
+      "title": "Models \u2013 Hugging Face",
+      "domain": "huggingface.co",
+      "snippet": "OpenMed/GTE-ModernBERT-Biomedical-Embedding-Base-v1 Sentence Similarity \u2022 0.1B \u2022 Updated 5 days ago \u2022 72 \u2022 2\n\nOpenMed/EmbeddingGemma2-BiomedicalEvidence-270M-v2 Sentence Similarity \u2022 0.3B \u2022 Updated 5 days ago \u2022 76 \u2022 5\n\nFinLang/finance-embeddings-investopedia Sentence Similarity \u2022 0.1B \u2022 Updated Apr 30, 2024 \u2022 12k \u2022 \u2022 73\n\nibm-granite/granite-embedding-30m-english Sentence Similarity \u2022 30.3M \u2022 Updated Aug 22, 2025 \u2022 39.7k \u2022 \u2022 34\n\nibm-granite/granite-embedding-107m-multilingual Sentence Similarity \u2022 0.1B \u2022 Updated Aug 19, 2025 \u2022 53.9k \u2022 \u2022 54",
+      "best_rank": 20,
+      "query": "EmbeddingGemma 2 Hugging Face"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=_mdKekS_nrc",
+      "title": "Google Merges its AI Subsidiaries into Google DeepMind",
+      "domain": "youtube.com",
+      "snippet": "tensorflow and Jacks for expressing training and deploying large-scale ml models as a CEO of this group Dumas hasabis a previous CEO of deepmind will work together with Jeff Dean now promoted to Google's Chief scientist where he will report to the Sundar in the spirit of a new role Jeff Dean will work as a chief scientist at Google research and Google deepmind where he will set the goal for eye research at both units this corporate restructuring will help the two previously separate teams work together on a single plan and help advance Eye capabilities faster we are eager to see the upcoming developments these teams accomplish [...] Google merges its eye subsidiaries into Google deepmind Google has announced that the company is officially merging its subsidiaries focused on artificial intelligence to form a single group more specifically Google brain and deepmind companies are now joinin",
+      "best_rank": 20,
+      "query": "Google DeepMind multimodal embeddings"
+    }
+  ]
+}

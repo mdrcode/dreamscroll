@@ -1,0 +1,472 @@
+{
+  "capture": {
+    "id": 730,
+    "created_at": "2026-11-06",
+    "summary": "An academic paper from The Quarterly Journal of Economics uses economic trade data and a structural gravity model to locate lost Bronze Age cities.",
+    "details": "This study applies quantitative economic theory to archaeological inquiry. By examining thousands of 19th-century BCE clay cuneiform tablets from Assyrian merchants excavated at Kanesh (K\u00fcltepe, modern Turkey), the authors reconstructed ancient commodity trade flows between Anatolian and Mesopotamian urban centers.  Using a structural gravity model of trade\u2014which predicts transaction volume based on economic size and travel friction\u2014the researchers triangulated the probable geographic coordinates of several historically documented but physically unlocated Bronze Age cities. The model's predictions align closely with historical hypotheses and offer new spatial evidence for how trade networks and topography shaped urbanization across millennia.",
+    "suggested_searches": [
+      "Trade Merchants and the Lost Cities of the Bronze Age QJE",
+      "K\u00fcltepe Kanesh Assyrian trade tablets",
+      "Gravity model of trade in archaeology",
+      "Gojko Barjamovic Assyriology"
+    ]
+  },
+  "candidates": [
+    {
+      "url": "https://art.thewalters.org/object/48.1462",
+      "title": "Tablet Recording a Business Letter, ca. 1840-1730 BCE (Assyrian Colony). Acquired by Henry Walters, 1913, 48.1462 | The Walters Art Museum",
+      "domain": "art.thewalters.org",
+      "snippet": "Around 20,000 clay tablets dating to the 2nd millennium BCE have been discovered at K\u00fcltepe (ancient Kanesh), Turkey, which was near Kayseri (ancient Caesarea) where this tablet is said to have been found. During this period, Kanesh had a large commercial quarter and was part of a network of Assyrian trade colonies. Many tablets found at Kanesh are letters recording business transactions between Kanesh and Assyria in northern Mesopotamia. They were enclosed in clay envelopes and impressed with [...] This square clay tablet is densely covered on all sides in a cuneiform text that was read from left to right. The tablet is a business transaction and details the trade of precious metals that occurred between Assyria and Kanesh. In the letter, Itur-ili in Assyria instructs Ennam-Ashur in Kanesh to acquire red gold, a type of gold with distinctive red coloration, and send it back to Assyria w",
+      "best_rank": 1,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://www.maximum-progress.com/p/how-to-find-ancient-assyrian-cities",
+      "title": "How to Find Ancient Assyrian Cities Using Economics",
+      "domain": "maximum-progress.com",
+      "snippet": "### Model\n\nThe central model here is the gravity model of trade which in simplest terms predicts the amount of trade between two places as proportional to the economic \u201cmass\u201d of the two places (e.g their population or GDP) and inversely proportional to the distance between them, echoing Newtonian gravity.\n\nUsually, the gravity equation takes the distances and masses of countries or cities as an input and outputs a prediction of trade between them. The authors of this paper flip this around. They have some data on the amount of trade between cities, as well as the location of some known cities, and they use this to back out what the size and location of all the other cities is likely to be. [...] The authors use their gravity model of trade as well as data on the local topography to predict the population sizes of the ancient cities in their sample. They find that higher city population i",
+      "best_rank": 1,
+      "query": "Trade Merchants and the Lost Cities of the Bronze Age QJE"
+    },
+    {
+      "url": "https://www.nber.org/system/files/working_papers/w23992/w23992.pdf",
+      "title": "Trade, Merchants, and the Lost Cities of the Bronze Age - NBER",
+      "domain": "nber.org",
+      "snippet": "Our second contribution is to estimate a structural gravity model of ancient trade. We build a simple Ricardian model of trade. Further imposing that bilateral trade frictions can be summa-rized by a power function of geographic distance, our model makes predictions on the number of transactions between city pairs, which is observed in our data. The model can be estimated solely on bilateral trade \ufb02ows and on the geographic location of at least some cities. [...] Aside from allowing us to recover the location of lost cities, our gravity model yields a structural estimate for the fundamental economic size of ancient cities, when no reliable data on production and consumption, or even population size or density in the 19th century BCE survives. Instead, we structurally estimate fundamental city sizes in a general equilibrium trade model. Estimated ancient city sizes are strongly correlated",
+      "best_rank": 1,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "https://www.biblicalarchaeology.org/daily/news/kultepe-excavations-reveal-remains-predating-karum-kanesh",
+      "title": "Biblical Archaeology Society - K\u00fcltepe Excavations Reveal Remains Predating Karum Kanesh",
+      "domain": "biblicalarchaeology.org",
+      "snippet": "The tablets uncovered at K\u00fcltepe describe the presence of an Old Assyrian trade colony known as Karum Kanesh adjacent to the site. In the 20th and 19th centuries B.C.E. Assur, the capital of the Old Assyrian Kingdom, established the largest trade network the world had ever seen. Donkeys transported tin from Iran, textiles from Babylonia and silver and gold from Karum Kanesh in Anatolia, which was located some 600 miles from Assur. Independent Assyrian merchant families would travel to K\u00fcltepe, [...] travel to K\u00fcltepe, where the Assyrian population at Karum Kanesh would collect goods to be distributed within Anatolia. Because the voyage was so long and the connections between Assur and Karum Kanesh were so strong, the trade network is remarkably well documented in highly personal letters describing the quality of trade goods, family relations, prices, foodstuffs, marriage proposals and ot",
+      "best_rank": 2,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://www.jasss.org/23/3/10.html",
+      "title": "An Agent-Based Model for Simulating Inter-Settlement Trade in Past Societies",
+      "domain": "jasss.org",
+      "snippet": "Concluding this section, we remind here the reader that the Gravity model is able to better capture the trend in settlement numbers that exist in archaeological record. This is a reason to believe that, in this case, Gravity allows us to better interpret the structure and dynamics of the formed trading network. The \u201cunchanged\" behaviour of the XTENT model is justified, since it favours the distance between settlements rather than their importance. Thus, it should be used in cases where settlements importance is not known, or cannot be properly modeled.\n\n### Conclusions and Future Work [...] As a final note, and to the best of our knowledge, the only archaeology-related ABM that utilizes a spatial inter- action model, is that of Graham (2006) . The ABM simulates movement of travellers (agents) between settlement locations known through archaeological field survey in specific regions of Ce",
+      "best_rank": 2,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "https://keremcosar.uvacreate.virginia.edu/publications/BCCH-BronzeAgeTrade-qje.pdf",
+      "title": "[PDF] Trade, Merchants and Lost Cities of the Bronze Age - A. Kerem Cosar",
+      "domain": "keremcosar.uvacreate.virginia.edu",
+      "snippet": "C \u20ddThe Author(s) 2019. Published by Oxford University Press on behalf of President and Fellows of Harvard College. All rights reserved. For Permissions, please email: journals.permissions@oup.com The Quarterly Journal of Economics (2019), 1455\u20131503. doi:10.1093/qje/qjz009.\nAdvance Access publication on March 27, 2019. [...] TRADE, MERCHANTS, AND THE LOST CITIES OF THE BRONZE AGE\u2217 GOJKO BARJAMOVIC THOMAS CHANEY KEREM COS \u00b8AR ALI HORTAC \u00b8SU We analyze a large data set of commercial records produced by Assyrian mer-chants in the nineteenth century BCE. Using the information from these records, we estimate a structural gravity model of long-distance trade in the Bronze Age. [...] Downloaded from  by University of Virginia user on 20 August 2019 THE LOST CITIES OF THE BRONZE AGE 1471 Step 2 of our estimation uses the distance elasticity \u02c6 \u03b6 from step 1, and our data set on all trade \ufb02ows betw",
+      "best_rank": 2,
+      "query": "Trade Merchants and the Lost Cities of the Bronze Age QJE"
+    },
+    {
+      "url": "https://www.academia.edu/127515905/Quantitative_modelling_of_Viking_Age_Trade",
+      "title": "Quantitative modelling of Viking Age Trade",
+      "domain": "academia.edu",
+      "snippet": "... Read more\n\n## Key takeaways\n\nImage 10: sparkles\nAI\n\n1.   The gravity model effectively approximates Viking Age trade flows using radiocarbon proxies and geodesic distances.\n2.   North Sea trade networks reveal complex interactions among Viking settlements, impacting economic and cultural landscapes.\n3.   Network analysis identifies key hubs such as Jorvik and Dublin, crucial for Viking trade dynamics.\n4.   The study integrates archaeological data with modern GIS techniques for enhanced spatial analysis of trade routes.\n5.   Significant correlation (0.5) between modelled trade flows and historical records validates the gravity model's accuracy.\n\nthumb_up Helpful thumb_down Not Helpful\n\ndescription See full PDF download Download PDF\n\n## Related papers [...] This paper uses network approaches to study early medieval North Sea trade and movement and test the validity of network methods t",
+      "best_rank": 3,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "https://www.keremcosar.com/publications/BCCH-BronzeAgeTrade-qje.pdf",
+      "title": "[PDF] Trade, Merchants, and the Lost Cities of the Bronze Age",
+      "domain": "keremcosar.com",
+      "snippet": "C \u20ddThe Author(s) 2019. Published by Oxford University Press on behalf of President and Fellows of Harvard College. All rights reserved. For Permissions, please email: journals.permissions@oup.com The Quarterly Journal of Economics (2019), 1455\u20131503. doi:10.1093/qje/qjz009.\nAdvance Access publication on March 27, 2019. [...] TRADE, MERCHANTS, AND THE LOST CITIES OF THE BRONZE AGE\u2217 GOJKO BARJAMOVIC THOMAS CHANEY KEREM COS \u00b8AR ALI HORTAC \u00b8SU We analyze a large data set of commercial records produced by Assyrian mer-chants in the nineteenth century BCE. Using the information from these records, we estimate a structural gravity model of long-distance trade in the Bronze Age. [...] Downloaded from  by University of Virginia user on 20 August 2019 THE LOST CITIES OF THE BRONZE AGE 1471 Step 2 of our estimation uses the distance elasticity \u02c6 \u03b6 from step 1, and our data set on all trade \ufb02ows betw",
+      "best_rank": 3,
+      "query": "Trade Merchants and the Lost Cities of the Bronze Age QJE"
+    },
+    {
+      "url": "https://trippingsoulz.com/assyrian-trade-tablets-anatolian-kultepe",
+      "title": "Assyrian Trade Tablets in Anatolian K\u00fcltepe: History Guide",
+      "domain": "trippingsoulz.com",
+      "snippet": "At Kanesh, the merchants established a k\u0101rum: a trading quarter outside the main citadel, where Assyrian families lived alongside local Anatolian residents. The k\u0101rum at Kanesh was the headquarters of an entire network of Assyrian trading posts scattered across Anatolia, approximately forty stations connected by donkey caravan routes that moved tin, textiles, copper, gold, and silver across a geography larger than most modern European countries. [...] Lawsuits. Merchants sued each other. Court depositions were recorded. Witnesses testified. The longest Old Assyrian legal text yet found is from K\u00fcltepe: a record of a court case between two merchants, delivered before witnesses representing the merchant government in Kanesh and sworn upon the dagger of the god Ashur. The dagger served the same function as a Bible in a modern courtroom. The principle, sacred oath-binding, has not changed in",
+      "best_rank": 3,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://antiquity.ac.uk/projgall/kulakoglu343",
+      "title": "New evidence for international trade in Bronze Age central Anatolia: recently discovered bullae at K\u00fcltepe-Kanesh | Antiquity Journal",
+      "domain": "antiquity.ac.uk",
+      "snippet": "The archaeological site of K\u00fcltepe\u2014the location of the capital city of the ancient kingdom of Kanesh\u2014is located near Kayseri, central Turkey. The large corpus of Old Assyrian cuneiform tablets (c. 23 000 in number) from this site has shed light not only on the history of Anatolia but also on the history of the entire ancient Near East. Previous research focused on the early Middle Bronze Age levels (early second millennium BC), which are also known as the \u2018Assyrian Trading Colonies Period\u2019, and [...] Recent excavations have revealed a unique collection of stamp- and cylinder-seal impressions. These discoveries provide the first clear evidence of tags attached to goods sent from northern Mesopotamia to Anatolia before the strong commercial links of the Assyrian trading network were established in the second millennium BC. As well as further excavation, the ongoing project will study the s",
+      "best_rank": 4,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://www.nber.org/papers/w23992",
+      "title": "Trade, Merchants, and the Lost Cities of the Bronze Age | NBER",
+      "domain": "nber.org",
+      "snippet": "Gojko Barjamovic, Thomas Chaney, Kerem A. Co\u015far, and Ali Horta\u00e7su, \"Trade, Merchants, and the Lost Cities of the Bronze Age,\" NBER Working Paper 23992 (2017), \n\n  Download Citation\n\n## Published Versions\n\nGojko Barjamovic & Thomas Chaney & Kerem Co\u015far & Ali Horta\u00e7su, 2019. \"Trade, Merchants, and the Lost Cities of the Bronze Age\\,\" The Quarterly Journal of Economics, vol 134(3), pages 1455-1503. citation courtesy of [](\n\n## Related\n\n### Topics\n\nHistory\n\nMacroeconomic History\n\nOther History [...] We analyze a large dataset of commercial records produced by Assyrian merchants in the 19th Century BCE. Using the information collected from these records, we estimate a structural gravity model of long-distance trade in the Bronze Age. We use our structural gravity model to locate lost ancient cities. In many instances, our structural estimates confirm the conjectures of historians who follow d",
+      "best_rank": 4,
+      "query": "Trade Merchants and the Lost Cities of the Bronze Age QJE"
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7500059",
+      "title": "1 Title: Bayesian reverse gravity model reveals the market structure ...",
+      "domain": "papers.ssrn.com",
+      "snippet": "Standard gravity models have long been used in archaeology to predict trade flows using pre-. 64 defined site properties and geographic distance (Hodder",
+      "best_rank": 5,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "https://portal.mardi4nfdi.de/wiki/Trade,_merchants,_and_the_lost_cities_of_the_Bronze_Age",
+      "title": "Trade, merchants, and the lost cities of the Bronze Age - MaRDI portal",
+      "domain": "portal.mardi4nfdi.de",
+      "snippet": "Trade, merchants, and the lost cities of the Bronze Age ; Gojko Barjamovic ; Publication date 18 February 2022 ; Published in The Quarterly Journal of Economics (",
+      "best_rank": 5,
+      "query": "Trade Merchants and the Lost Cities of the Bronze Age QJE"
+    },
+    {
+      "url": "https://whc.unesco.org/en/tentativelists/5905",
+      "title": "Archaeological Site of K\u00fcltepe-Kanesh - UNESCO World Heritage Centre",
+      "domain": "whc.unesco.org",
+      "snippet": "and personal relationships of its inhabitants, were recorded on clay tablets in the Old Assyrian dialect of the Akkadian language using the cuneiform (wedge-shaped) script, the knowledge of which came into Anatolia with Assyrian merchants. [...] Criterion (ii): K\u00fcltepe-Kanesh was the administrative centre of the complex trade network established between the north Mesopotamian city of Ashur and Anatolia during the first quarter of the second millennium B.C. As such, K\u00fcltepe-Kanesh became the core settlement for Assyrian merchants in Anatolia. In keeping with the high intensity of Assyrian presence, the site possesses the largest collection of cuneiform texts comprising the private archives of its Assyrian residents, as well as those of [...] Criterion (iii): K\u00fcltepe-Kanesh is the longest -and the most intensely- excavated site belonging to the period of Assyrian colonies. Archaeological e",
+      "best_rank": 5,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://consensus.app/questions/study-model-ancient-trade-networks-exchange-systems",
+      "title": "How Do We Study And Model Ancient Trade Networks And Exchange Systems? - Consensus Academic Search Engine",
+      "domain": "consensus.app",
+      "snippet": "### Agent-Based Models (ABMs) in Archaeological Research\n\nAgent-based models (ABMs) have become a pivotal tool in the study of ancient trade networks and exchange systems. These models simulate the interactions of autonomous agents, which can represent households or settlements, to explore the distribution and exchange of resources. For instance, a novel ABM was developed to simulate the trading dynamics of the Minoan society during the Bronze Age in Crete, Greece. This model utilized spatial interaction sub-models like XTENT and Gravity to evaluate the sustainability and structural properties of the trading network, revealing insights into the settlement organization and trading patterns post the Theran volcanic eruption . [...] ### Conclusion\n\nThe study and modeling of ancient trade networks and exchange systems involve a combination of agent-based models, network theory, distance deca",
+      "best_rank": 6,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "https://dash.harvard.edu/entities/publication/c3fe612d-a2db-47e2-b6b0-b395a9f657fc",
+      "title": "An Analysis of the Texts From K\u00fcltepe-Kanesh (1950-1750 B.C.E.)",
+      "domain": "dash.harvard.edu",
+      "snippet": "6,000 Old Assyrian texts from K\u00fcltepe, Turkey. yielded thousands of cuneiform tablets. central trade hub in Anatolia, known as Kanesh.",
+      "best_rank": 6,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm/d4dcd675-5595-439a-a4a5-974296b2a82c-MECA.pdf?abstractid=7500059&mirid=1",
+      "title": "1 Title - SSRN",
+      "domain": "papers.ssrn.com",
+      "snippet": "Standard gravity models have long been used in archaeology to predict trade flows using pre-. 64 defined site properties and geographic distance (Hodder",
+      "best_rank": 7,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "https://thedangerouseconomist.blogspot.com/2025/07/how-to-find-ancient-assyrian-cities.html",
+      "title": "How to Find Ancient Assyrian Cities Using Economics",
+      "domain": "thedangerouseconomist.blogspot.com",
+      "snippet": "\"Trade, Merchants, and the Lost Cities of the Bronze Age is an economics paper published in the QJE in 2019 and written as a collaboration between three",
+      "best_rank": 7,
+      "query": "Trade Merchants and the Lost Cities of the Bronze Age QJE"
+    },
+    {
+      "url": "https://wowcappadocia.com/kultepe-kanesh-karum-kanis.html",
+      "title": "K\u00fcltepe Kanesh Karum | The Birth of Writing in Anatolia",
+      "domain": "wowcappadocia.com",
+      "snippet": "The tablets found here are unique because they aren't just official state records; they are private letters. We read about merchants complaining about taxes, wives asking their husbands to come home, and entrepreneurs asking for loans. This makes K\u00fcltepe the birthplace of the Middle Class and private enterprise in the region. [...] The history of K\u00fcltepe spans from the Early Bronze Age to the Roman period, but its \"Golden Age\" was the Assyrian Trade Colony Period (c. 1950\u20131750 BC). During this time, Kanesh was the \"headquarters\" for all Assyrian merchants in Anatolia. They brought tin and expensive textiles from the south and traded them for Anatolian silver, gold, and copper. [...] K\u00fcltepe is also critical to the history of the Hittites. It was from Kanesh that the early Hittite kings (like Anitta) began their expansion, eventually creating the great empire that would rule all of Anatol",
+      "best_rank": 7,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://jmboehm.github.io/coins.pdf",
+      "title": "coins.pdf",
+      "domain": "jmboehm.github.io",
+      "snippet": "Ashtor, E. (1970): \u201cQuelques observations d\u2019un orientaliste sur la th\u00e8se de Pirenne,\u201d Journal of the Economic and Social History of the Orient , 13, 166\u2013194. \n\nBanaji, J. (2016): Exploring the Economy of Late Antiquity: Selected Essays , Cambridge University Press. 40 Barjamovic, G., T. Chaney, K. Co\u015far, and A. Horta\u00e7su (2019): \u201cTrade, merchants, and the lost cities of the bronze age,\u201d The Quarterly Journal of Economics , 134, 1455\u20131503. [...] impact of the Roman transportation network on trade in ceramics (terra sigillata) from the 1st century bc to the 3rd century ad , while Michaels and Rauch (2018) study 3changes in the transportation and urban networks after the fall of the Western Roman Empire; Barjamovic et al. (2019) use shipment records from Assyrian merchant archives in Bronze Age Anatolia to estimate the location of ancient lost cities and their size. In contrast to this liter",
+      "best_rank": 8,
+      "query": "Trade Merchants and the Lost Cities of the Bronze Age QJE"
+    },
+    {
+      "url": "https://www.journals.uchicago.edu/doi/10.1086/jar.35.2.3629973",
+      "title": "Modelling Trade in Non-Literate Archaeological Contexts",
+      "domain": "journals.uchicago.edu",
+      "snippet": "Alternative Sources in Regional Exchange Systems: A Gravity Model Approach., Proceedings of the Prehistoric Society, 52, (131-142), (2014). Crossref. Rahul",
+      "best_rank": 8,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "https://x.com/histories_arch/status/1898334517787582638",
+      "title": "Post - X",
+      "domain": "x.com",
+      "snippet": "K\u00fcltepe, (Kanesh) is \u2026 was a major hub of trade during the Assyrian period. have unearthed over 20,000 cuneiform tablets, unearthed over 20,000",
+      "best_rank": 8,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/K%C3%BCltepe",
+      "title": "K\u00fcltepe - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "snippet": "The findings have included numerous baked-clay tablets, some of which were enclosed in clay envelopes stamped with cylinder seals. The documents record common activities, such as trade between the Assyrian colony and the city-state of Assur and between Assyrian merchants and local people. The trade was run by families rather than the state. The K\u00fcltepe texts are the oldest documents from Anatolia. Although they are written in Old Assyrian, the Hittite loanwords and names in the texts are the [...] and a lower city, where a k\u0101rum \"Karum (trade post)\") (the Assyrian word for trading district) was established in the beginning of the 2nd millennium BC. The over 23,000 cuneiform tablets recovered from residences at K\u00fcltepe constitute the largest collection of texts found in non-administrative locales of the ancient Near East. In 2014, the archaeological site was inscribed in the Tentative lis",
+      "best_rank": 9,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=48648493",
+      "title": "Trade, merchants, and the lost cities of the Bronze Age (2019) [pdf]",
+      "domain": "news.ycombinator.com",
+      "snippet": "This is just about a QJE article, the QJE by the way is famous for being a little more out there. The article takes a standard gravity equation from",
+      "best_rank": 9,
+      "query": "Trade Merchants and the Lost Cities of the Bronze Age QJE"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/344966004_Trade_Merchants_and_the_Lost_Cities_of_the_Bronze_Age",
+      "title": "Trade, Merchants, and the Lost Cities of the Bronze Age*",
+      "domain": "researchgate.net",
+      "snippet": "For instance, an economic gravity model of trade might predict that ancient cities will be found at certain locations, a hypothesis that can in",
+      "best_rank": 9,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "https://files.osf.io/v1/resources/8pu3f_v1/providers/osfstorage/67a6156ee78be335440c5ada?action=download&direct=&version=1",
+      "title": "Quantitative modelling of Viking Age Trade - OSF",
+      "domain": "files.osf.io",
+      "snippet": "This paper investigates the viability of applying the gravity model to Viking- age North Sea trade networks. Given a good population proxy",
+      "best_rank": 10,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/325849",
+      "title": "Cuneiform tablet: private letter - Old Assyrian Trading Colony - Middle Bronze Age\u2013Old Assyrian Trading Colony - The Metropolitan Museum of Art",
+      "domain": "metmuseum.org",
+      "snippet": "## Artwork Details\n\n- Title: Cuneiform tablet: private letter\n- Period: Middle Bronze Age\u2013Old Assyrian Trading Colony\n- Date: ca. 20th\u201319th century BCE\n- Geography: Anatolia, probably from K\u00fcltepe (Karum Kanesh)\n- Culture: Old Assyrian Trading Colony\n- Medium: Clay\n- Dimensions: 5.3 x 5 x 2 cm (2 1/8 x 2 x 3/4 in.)\n- Credit Line: Gift of Mr. and Mrs. J. J. Klejman, 1966\n- Object Number: 66.245.8\n- Curatorial Department: Ancient West Asian Art\n\n## More Artwork\n\n## Research Resources [...] This tablet is one of the many letters that come from K\u00fcltepe and attest to the communication of merchants across long distances. In the cuneiform text, which reads left to right, Ilabrat-bani writes to Amur-ili, a transporter from a well-known merchant family, to update him concerning textiles delivered to another trading settlement, to request garments for himself, and to offer advice for travel. Writi",
+      "best_rank": 10,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://sciencespo.hal.science/hal-03261799",
+      "title": "Trade, Merchants and the Lost Cities of the Bronze Age",
+      "domain": "sciencespo.hal.science",
+      "snippet": "by G Barjamovic \u00b7 2019 \u00b7 Cited by 183 \u2014 We analyze a large data set of commercial records produced by Assyrian merchants in the nineteenth century BCE. Using the information from these records,",
+      "best_rank": 10,
+      "query": "Trade Merchants and the Lost Cities of the Bronze Age QJE"
+    },
+    {
+      "url": "https://www.assyrianculture.org/stories/this-ancient-trade-colony-is-a-time-capsule-of-assyrias-grand-past",
+      "title": "This Ancient Trade Colony is a Time Capsule of Assyria\u2019s Grand Past \u2014 Assyrian Cultural Institute (ACI)",
+      "domain": "assyrianculture.org",
+      "snippet": "Approximately 20,000 administrative tablets have been excavated at this site, mostly relating to disputes, sales contracts, loans, as well as wills and marriage agreements between Assyrians and Anatolians at Kanesh. This complex body of work also provides us with significant insight into the social and economic culture at Kanesh, particularly about the lives of it\u2019s inhabitants. [...] According to historians, the tablets from Kanesh could possibly represent the largest body of private texts ever found anywhere in the Middle East. They were not only kept in archive rooms but neatly arranged inside clay vessels, wooden chests, as well as wicker baskets or sacks. [...] In antiquity, Kanesh was the centre of a sophisticated trade network established by the Assyrians in the second millennium BCE, connecting Assyria with Anatolia. This sprawling site was inhabited from the Early Bronze age unt",
+      "best_rank": 11,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gravity_model_of_trade",
+      "title": "Gravity model of trade - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "snippet": "impact of the Linder effect, but others have had weaker results. Studies that do not support Linder have only counted countries that actually trade; they do not input zero values for the dyads where trade could happen but does not. This has been cited as a possible explanation for their findings. Also, Linder never presented a formal model for his theory, so different studies have tested his hypothesis in different ways. [...] However, this approach has two major problems. First, it obviously cannot be used when there are observations for which {\\displaystyle F_{ij}} is equal to zero. Second, Santos Silva and Tenreyro (2006) argued that estimating the log-linearized equation by least squares (OLS) can lead to significant biases if the researcher believes the true model to be nonlinear in its parameters. As an alternative, these authors have suggested that the model should be estimated in",
+      "best_rank": 11,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "https://ideas.repec.org/a/oup/qjecon/v134y2019i3p1455-1503..html",
+      "title": "Trade, Merchants, and the Lost Cities of the Bronze Age",
+      "domain": "ideas.repec.org",
+      "snippet": "by G Barjamovic \u00b7 2019 \u00b7 Cited by 183 \u2014 We analyze a large data set of commercial records produced by Assyrian merchants in the nineteenth century BCE. Using the information from these records,",
+      "best_rank": 11,
+      "query": "Trade Merchants and the Lost Cities of the Bronze Age QJE"
+    },
+    {
+      "url": "https://www.academia.edu/Documents/in/Kanesh_Karum",
+      "title": "Kanesh Karum Research Papers - Academia.edu",
+      "domain": "academia.edu",
+      "snippet": "This theme explores the emergence, operation, and eventual decline of Kanesh (ancient K\u00fcltepe) as a major economic and urban center during the Old Assyrian Trade Colony Period (ca. 2000-1700 BCE), focusing on archaeological stratigraphy, cuneiform archives, trade commodities, and socio-political dynamics. Understanding these trade networks matters as they represent some of the earliest examples of complex long-distance commerce, urbanization, and cultural interactions in Anatolia, with [...] ## Key research themes\n\n### 1. What does archaeological and textual evidence reveal about Old Assyrian trade networks and urban organization at Kanesh (K\u00fcltepe) in the Middle Bronze Age? [...] This research theme assesses the archaeological materials\u2014cylinder seals, pottery, monumental architecture, and other material culture\u2014from K\u00fcltepe-Kanesh to understand the artistic styles, cultural influences,",
+      "best_rank": 12,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://academic.oup.com/qje/article-abstract/134/3/1455/5420484",
+      "title": "Trade, Merchants, and the Lost Cities of the Bronze Age - Oxford Academic",
+      "domain": "academic.oup.com",
+      "snippet": "by G Barjamovic \u00b7 2019 \u00b7 Cited by 183 \u2014 Abstract. We analyze a large data set of commercial records produced by Assyrian merchants in the nineteenth century BCE. Using the information from these.",
+      "best_rank": 12,
+      "query": "Trade Merchants and the Lost Cities of the Bronze Age QJE"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/226983600_Understanding_Prehistoric_Lithic_Raw_Material_Selection_Application_of_a_Gravity_Model",
+      "title": "(PDF) Understanding Prehistoric Lithic Raw Material Selection",
+      "domain": "researchgate.net",
+      "snippet": "This hypothesis relates to the Gravity Model as applied to archaeological research (Barjamovic, 2008;Diachenko and Menotti, 2012;Knappett et",
+      "best_rank": 12,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "https://www.alamy.com/stock-photo/probably-from-k%C3%BCltepe-karum-kanesh.html",
+      "title": "Probably from k\u00fcltepe karum kanesh Stock Photos and Images",
+      "domain": "alamy.com",
+      "snippet": "Cuneiform tablet with a small second tablet: private letter, Old Assyrian Trading Colony,. RM 2B0MRX2\u2013Cuneiform tablet with a small second tablet: private",
+      "best_rank": 13,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3066020",
+      "title": "Trade, Merchants and Lost Cities of the Bronze Age",
+      "domain": "papers.ssrn.com",
+      "snippet": "by G Barjamovic \u00b7 2017 \u00b7 Cited by 183 \u2014 Abstract. We analyze a large dataset of commercial records produced by Assyrian merchants in the 19th Century BCE.",
+      "best_rank": 13,
+      "query": "Trade Merchants and the Lost Cities of the Bronze Age QJE"
+    },
+    {
+      "url": "https://unctad.org/system/files/official-document/gds2012d2_ch3_en.pdf",
+      "title": "[PDF] CHAPTER 3: Analyzing bilateral trade using the gravity equation",
+      "domain": "unctad.org",
+      "snippet": "The problem stems from the fact that the standard way of estimating a gravity model is to take logarithms and estimate its log-linear version. Therefore, zero trade flows will be dropped out of the estimation as the log of zero is not defined. Traditionally, three alternative approaches have been used to handle zero trade: (i) truncating the sample by dropping the observations with zero trade; (ii) adding a small constant (1 dollar, say) to the value of trade before taking logarithms; or (iii) estimating the model in levels. The first methodology is correct if the zeros are randomly distributed, e.g. when zeros are random missing data or random rounding errors. The intuition for this is that these zeros are not informative, therefore they can be dropped. [...] bilateral trade using the gravity equation 113 CHAPTER 3 model. As a consequence, the Tobit model is not the appropriate model to",
+      "best_rank": 13,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "https://www.si.edu/object/ancient-kanesh-merchant-colony-bronze-age-anatolia-mogens-trolle-larsen%3Asiris_sil_1088007",
+      "title": "a merchant colony in Bronze Age Anatolia / Mogens Trolle Larsen",
+      "domain": "si.edu",
+      "snippet": "The texts record common activities such as trade between Kanesh and the city-state of Assur and between Assyrian merchants and local people. The tablets tell us",
+      "best_rank": 14,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://www.usitc.gov/data/gravity/gravity-in-diagrams",
+      "title": "Gravity in diagrams",
+      "domain": "usitc.gov",
+      "snippet": "1. The transition path from the initial disequilibrium to the arbitrage equilibrium is the subject of a literature on spatial price arbitrage that uses gravity structure with data on prices at points in time that are close together. The gravity model of trade, in contrast, assumes arbitrage equilibrium and uses gravity structure for trade flows over an interval of time (usually a year) taken to reflect long run equilibrium. Trade policy analysis is appropriately focused on long run considerations because trade policy is usually set with long term commitments. Empirical gravity models interpret the inevitable arbitrage imperfections in observed annual trade flows as\n   \n   unsystematic, hence unrelated to the model's determinants of trade. \u21a9 [...] Gravity models of trade assume that spatial arbitrage is perfectly efficient to focus on the determinants of bilateral trade in a spatial arbit",
+      "best_rank": 14,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "https://www.geographyrealm.com/mapping-the-11-lost-cities-of-the-bronze-age",
+      "title": "Mapping the 11 Lost Cities of the Bronze Age",
+      "domain": "geographyrealm.com",
+      "snippet": "Bronze Age merchants kept records of what they were carrying, how much they spent, and the goods they received in the towns they traded with on",
+      "best_rank": 15,
+      "query": "Trade Merchants and the Lost Cities of the Bronze Age QJE"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/360417185_Kanesh_after_the_Assyrian_Colony_Period_Current_Research_at_Kultepe_and_the_Question_of_the_End_of_the_Bronze_Age_Settlement",
+      "title": "Kanesh after the Assyrian Colony Period: Current Research at ...",
+      "domain": "researchgate.net",
+      "snippet": "The material remains and the more than 23,500 cuneiform tablets unearthed at the site of K\u00fcltepe (ancient Kanesh) shed light on social, political, and economic",
+      "best_rank": 15,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://www.unescap.org/sites/default/files/Gravity-model-in-R_1.pdf",
+      "title": "[PDF] The gravity model of international trade: a user guide (R version)",
+      "domain": "unescap.org",
+      "snippet": "in sector k. Di\u00ad viding the above expression through by Yk and substituting \u03a0k i gives the Anderson and Van Wincoop (2003) gravity model: Xk ij = Y k i Ek j Y k \u03c4 k ij \u03a0k i P k j 1\u2212\u03c3k (28) (28) or in the more common log-linearized form: log Xk ij = log Y k i + log Ek j \u2212log Y k + (1 \u2212\u03c3k)[log \u03c4 k ij \u2212log \u03a0k i \u2212log P k j ] (29) (29) 19 The gravity model of international trade: a user guide [R version] 3 Estimating the Gravity Model This section addresses some of the basic econometric issues that arise when estimating gravity mo\u00ad dels in practice. It first uses the intuitive gravity model presented in Section 1, and discusses esti\u00ad mation via ordinary least squares and interpretation of results. The next part addresses estimation issues that arise in the context of the structural gravity [...] 2.3 Structural Gravity Models Issues such as those identified in the previous section led some res",
+      "best_rank": 15,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "https://www.cambridge.org/core/books/gravity-model-in-international-trade/introduction/6BE4E1E35D76F89B3853A55B0988039A",
+      "title": "Introduction (Chapter 1) - The Gravity Model in International Trade",
+      "domain": "cambridge.org",
+      "snippet": "The list of applications is long and, most remarkably, empirical tests show that this simple idea is very successful from an empirical point of view and is able to show that many economic phenomena between different locations can empirically be described by a gravity equation.\n\nTo save this book to your Kindle, first ensure no-reply@cambridge.org is added to your Approved Personal Document E-mail List under your Personal Document Settings on the Manage Your Content and Devices page of your Amazon account. Then enter the \u2018name\u2019 part of your Kindle email address below. Find out more about saving to your Kindle. [...] distances in miles, as an approximation of transportation costs, but over the years more subtle elements of distance-related factors have been considered. Economic factors such as tariffs and non-tariff barriers have been included in applications of the gravity model, but also",
+      "best_rank": 16,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "https://www.jstor.org/stable/j.ctvvnd58",
+      "title": "Current Research at Kultepe-Kanesh: An Interdisciplinary and ... - Jstor",
+      "domain": "jstor.org",
+      "snippet": "The material remains and the more than 23,500 cuneiform tablets unearthed at the site of Kultepe (ancient Kanesh) shed light on social, political, and economic",
+      "best_rank": 16,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://www.washingtonpost.com/news/wonk/wp/2017/11/13/ancient-data-modern-math-and-the-hunt-for-11-lost-cities-of-the-bronze-age",
+      "title": "Ancient data, modern math and the hunt for 11 lost cities of the Bronze Age - The Washington Post",
+      "domain": "washingtonpost.com",
+      "snippet": "Using numbers scrawled by Bronze Age merchants on 4,000-year-old clay tablets, a historian and three economists have developed a novel way to pinpoint the locations of lost cities of the ancient world.\n\nAnalysis by Christopher Ingraham [...] The ancient city of Kanesh, located in the middle of modern-day Turkey, was a hub of trade in the Anatolian region four millennia ago. Modern-day archaeologists have unearthed artifacts from the city, including more than 23,000 cuneiform texts, inscribed in clay by ancient Assyrian merchants.",
+      "best_rank": 16,
+      "query": "Trade Merchants and the Lost Cities of the Bronze Age QJE"
+    },
+    {
+      "url": "https://www.amazon.com/Current-Research-Kultepe-Kanesh-Interdisciplinary-Internationalism/dp/1937040194",
+      "title": "Current Research at Kultepe-Kanesh: An Interdisciplinary and ...",
+      "domain": "amazon.com",
+      "snippet": "The material remains and the more than 23,500 cuneiform tablets unearthed at the site of Kultepe (ancient Kanesh) shed light on social, political,",
+      "best_rank": 17,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://www.sciencespo.fr/en/news/in-search-of-lost-cities-0",
+      "title": "In search of lost cities",
+      "domain": "sciencespo.fr",
+      "snippet": "For this we use our Bronze Age trade data, information on the structure of the Roman and Byzantine transport network, and the topography of the",
+      "best_rank": 17,
+      "query": "Trade Merchants and the Lost Cities of the Bronze Age QJE"
+    },
+    {
+      "url": "https://www.tse-fr.eu/sites/default/files/medias/doc/by/chaney/distance.pdf",
+      "title": "[PDF] The Gravity Equation in International Trade: An Explanation\u2217",
+      "domain": "tse-fr.eu",
+      "snippet": "Third, the model predicts that as a \ufb01rm ages, not only does it acquire more contacts, but those contacts become increasingly dispersed over space. Let me denote by fK the geographic distribution of contacts of a \ufb01rm with K contacts.8 The average (squared) distance from the contact of a \ufb01rm with K contacts, \u2206(K), increases with its number of contacts, \u2206(K) \u2261 \u02c6 R x2 fK (x) K dx = \u22060 \uffffK K0 \uffff \u03b2 \u03b2\u2212\u03b4 (10) where \u22060 \u2261 \u00b4 R x2g0 (x) dx is the average (squared) distance from a \ufb01rm\u2019s initial contacts. While a \ufb01rm\u2019s initial contacts are some distance away, each wave of new contacts come from \ufb01rms who are themselves further away. As a consequence, each wave of new contacts is geographically more dispersed than the previous one. This e\ufb00ect is compounded by the fact that a \ufb01rm\u2019s contacts are also [...] Formally, the model is as follows.\nSpace: Firms are uniformly distributed over an in\ufb01nite one-dimensio",
+      "best_rank": 17,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "https://cepr.org/voxeu/columns/gravity-60-celebration-workhorse-model-trade",
+      "title": "Gravity at 60: A celebration of the workhorse model of trade | CEPR",
+      "domain": "cepr.org",
+      "snippet": "# Gravity at 60: A celebration of the workhorse model of trade\n\nThis year marks the 60th anniversary of the workhorse model of trade \u2013 the gravity equation. This column celebrates the anniversary by addressing some misconceptions about gravity and by tracing its evolution from an intuitive a-theoretical application to an estimating computable general equilibrium model that can be nested in more complex frameworks.",
+      "best_rank": 18,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "http://lockwoodpressonline.com/index.php/ebooks/catalog/book/31",
+      "title": "Current Research at K\u00fcltepe-Kanesh: An Interdisciplinary and ...",
+      "domain": "lockwoodpressonline.com",
+      "snippet": "The material remains and the more than 23,500 cuneiform tablets unearthed at the site of K\u00fcltepe (ancient Kanesh) shed light on social,",
+      "best_rank": 18,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://x.com/cremieuxrecueil/status/1695513196625326451",
+      "title": "\"Remember that time economists used a gravity model to find ancient ...",
+      "domain": "x.com",
+      "snippet": "Remember that time economists used a gravity model to find ancient lost cities from the Bronze Age? If you do or you don't, check out this",
+      "best_rank": 18,
+      "query": "Trade Merchants and the Lost Cities of the Bronze Age QJE"
+    },
+    {
+      "url": "https://www.academia.edu/30337685/From_institutional_to_private_traders_routes_and_commerce_from_the_Late_Bronze_Age_to_the_Iron_Age",
+      "title": "From 'institutional' to 'private': traders, routes and commerce from the Late ...",
+      "domain": "academia.edu",
+      "snippet": "Paperback Edition: ISBN 978-1-78570-283-9 Digital Edition: ISBN 978-1-78570-284-6 (epub) A CIP record for this book is available from the Library of",
+      "best_rank": 19,
+      "query": "Trade Merchants and the Lost Cities of the Bronze Age QJE"
+    },
+    {
+      "url": "https://linkedin.com/in/kanesh-kp-5a237b36",
+      "title": "Kanesh",
+      "domain": "linkedin.com",
+      "snippet": "# Kanesh\n\nHeadline: System Administrator in CCUB\nCurrent role: System Administrator\nSeniority: Specialist, Engineering and Technical\nLocation: Malappuram, Kerala, India\nExperience: 10 years 4 months\nLinkedIn: www.linkedin.com/in/kanesh-kp-5a237b36 \u00b7 33 followers\n\n## Experience\n- System Administrator at The Calicut Co-Operative Uraban Bank Ltd (Oct 2019 to present)\n- Software Programmer at Descpro (Jan 2008 to Jun 2011) [...] ## Skills\nsystem administrator, administrator, programming, software programming",
+      "best_rank": 19,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=I1WTAtHgK58",
+      "title": "The gravity model of international trade | Sonali Chowdhry | Schuman Short #55",
+      "domain": "youtube.com",
+      "snippet": "### Transcript\n[0:02] In physics, Newton's famous Law of Universal  Gravitation states that two bodies in space  \n[0:09] will pull each other with a force that is  directly proportional to the product of their   masses and inversely proportional to the distance  between them. There is an analogue model to this  \n[0:20] in economics that helps us understand patterns  of international trade. In its simplest form,  \n[0:25] this gravity model suggests that trade flows  between countries increases with their market  \n[0:31] sizes and reduces as distance between them  grows. Beyond the intuitive appeal, the gravity  \n[0:37] model also delivers a good fit to the patterns  that we observe on data regarding trade flows. [...] [0:43] It can help us understand not only aggregate  trade between countries, but also trade flows at  \n[0:49] the sectoral level. Subsequent research has also  expanded thi",
+      "best_rank": 19,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "https://linkedin.com/in/kanesh-ks-230617242",
+      "title": "Kanesh",
+      "domain": "linkedin.com",
+      "snippet": "# Kanesh\n\nHeadline: Senior Manager Internal Audit at Indel Money\nCurrent role: Senior Manager Internal Audit\nSeniority: Senior, Finance & Accounting\nLocation: Kochi, Kerala, India\nExperience: 11 years 5 months\nLinkedIn: www.linkedin.com/in/kanesh-ks-230617242 \u00b7 95 followers\n\n## Experience\n- Senior Manager Internal Audit at Indel Money\n- Cheif Manager at Indel Money (Feb 2015 to present) [...] ## Skills\naudit, management, internal audit, senior management [...] - Ks Liked: A proud moment for all of us at Indel Money! 8 years ago a humble journey with an AUM of around \u20b950 Cr and 60 branches in a single state...\n- Ks Liked: Explore the world of Indel Corporation, a Mumbai-based investment company with its corporate office in Kochi. From financial services and...",
+      "best_rank": 20,
+      "query": "K\u00fcltepe Kanesh Assyrian trade tablets"
+    },
+    {
+      "url": "https://www.nber.org/papers/w19285",
+      "title": "The Gravity Equation in International Trade: An Explanation | NBER",
+      "domain": "nber.org",
+      "snippet": "The gravity equation in international trade is one of the most robust empirical finding in economics: bilateral trade between two countries is proportional to size, measured by GDP, and inversely proportional to the geographic distance between them. While the role of size is well understood, the role of distance remains a mystery. I propose the first explanation for the gravity equation in international trade, based on the emergence of a stable network of input-output linkages between firms. Over time, a firm acquires more suppliers and customers, which tend to be further away. I show that if, as observed empirically, (i) the distribution of firm sizes is well approximated by Zipf's law and (ii) larger firms export over longer distances on average, then aggregate trade is inversely [...] distances on average, then aggregate trade is inversely proportional to distance. Data on firm level,",
+      "best_rank": 20,
+      "query": "Gravity model of trade in archaeology"
+    },
+    {
+      "url": "https://scholar.google.com/scholar_lookup?title=Trade%2C+merchants%2C+and+the+lost+cities+of+the+Bronze+Age&author=G.+Barjamovic&author=T.+Chaney&author=K.+Co%C5%9Far&author=A.+Horta%C3%A7su&publication_year=2019&journal=Q.+J.+Econ.&pages=1455-1503&doi=10.1093%2Fqje%2Fqjz009",
+      "title": "https://scholar.google.com/scholar_lookup?title=Tr...",
+      "domain": "scholar.google.com",
+      "snippet": "No information is available for this page.",
+      "best_rank": 20,
+      "query": "Trade Merchants and the Lost Cities of the Bronze Age QJE"
+    }
+  ]
+}

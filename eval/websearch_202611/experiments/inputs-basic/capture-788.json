@@ -1,0 +1,416 @@
+{
+  "capture": {
+    "id": 788,
+    "created_at": "2026-11-19",
+    "summary": "An infographic detailing filmmaker James Cameron's historic 2012 solo dive to Challenger Deep, featuring schematics of the Deepsea Challenger submersible and depth comparisons.",
+    "details": "This infographic illustrates James Cameron's March 2012 solo descent to Challenger Deep, the deepest known point on Earth located within the Mariana Trench at approximately 10,898 meters (nearly 36,000 feet) below sea level. Overseen in partnership with the National Geographic Society, this marked the first solo expedition to the ocean's deepest abyss and the first visit since the historic two-man dive of the bathyscaphe Trieste in 1960.  The diagram breaks down the engineering of the specialized *Deepsea Challenger* submersible, which was designed vertically to streamline its descent and ascent. Key architectural highlights include a high-density 'Iso-float' syntactic foam comprising 70% of the craft's volume, an array of 2.4-meter-tall LEDs capable of illuminating deep-sea darkness up to 30 meters, and a 2.4-ton spherical steel cockpit measuring just 109 centimeters in internal diameter to withstand extreme hydrostatic pressures.  A comparative ocean depth scale contextualizes the sheer scale of the abyss alongside benchmarks such as scuba diving records, whale diving limits, the wreck site of the RMS *Titanic* (3,800 m), and an inverted Mount Everest (8,840 m). The graphic also contrasts the 2012 expedition against the 1960 *Trieste* dive, highlighting advances in bottom time, instrumentation, weight efficiency, and sampling capabilities.",
+    "suggested_searches": [
+      "Deepsea Challenger submersible specifications",
+      "James Cameron Mariana Trench expedition 2012",
+      "Trieste bathyscaphe vs Deepsea Challenger",
+      "Challenger Deep geology and pressure"
+    ]
+  },
+  "candidates": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Deepsea_Challenger",
+      "title": "Deepsea Challenger - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "snippet": "The submersible features a pilot sphere, large enough for only one occupant. The sphere, with steel walls 64 mm (2.5 in) thick, was tested for its ability to withstand the required 114 megapascals \"Pascal (unit)\") (16,500 pounds per square inch) of pressure in a pressure chamber at Pennsylvania State University. The sphere sits at the base of the 11.8-tonne (13.0-short-ton) vehicle. The vehicle operates in a vertical attitude, and carries 500 kg (1,100 lb) of ballast weight that allows it to both sink to the bottom and, when released, rise to the surface. If the ballast weight release system fails, stranding the craft on the seafloor, a backup galvanic release is designed to corrode in salt water in a set period of time, allowing the sub to automatically surface. Deepsea Challenger is [...] Not to be confused with DeepFlight Challenger.\n\n|  |\n\n| Drawing of the DCV1, based on imagery from",
+      "best_rank": 1,
+      "query": "Trieste bathyscaphe vs Deepsea Challenger"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/James_Cameron",
+      "title": "James Cameron - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "snippet": "He has contributed to advancements in underwater filming and remotely operated vehicles, and helped develop the 3D Fusion Camera System.\\\\\\ In 2011, Cameron became a National Geographic explorer-in-residence.\\ In this role, on March 7, 2012, he dived five miles deep to the bottom of the New Britain Trench with the Deepsea Challenger.\\ 19 days later, Cameron reached the Challenger Deep, the deepest part of the Mariana Trench.\\\\\\ He spent more than three hours exploring the ocean floor, becoming the first to accomplish the trip alone.\\\\ During his dive to the Challenger Deep, he discovered new species of sea cucumber, squid worm and a giant single-celled amoeba.\\ He was preceded by unmanned dives in 1995 and 2009, as well as by Jacques Piccard and Don Walsh, the first men to reach the [...] In addition to filmmaking, Cameron is a National Geographic explorer-in-residence and has produced m",
+      "best_rank": 1,
+      "query": "James Cameron Mariana Trench expedition 2012"
+    },
+    {
+      "url": "https://www.whoi.edu/what-we-do/explore/underwater-vehicles/deepseachallenger",
+      "title": "HOV DEEPSEA CHALLENGER | Woods Hole Oceanographic Institution",
+      "domain": "whoi.edu",
+      "snippet": "### Specifications\n\n|  |  |\n --- |\n| Displacement: | 11.8 metric tons (13 short tons) |\n| Dimensions (in dive attitude): | 2.3m (7.7 ft.) X 1.7m (5.5 ft.) X 8.1m (26.6 ft.) |\n| Test depth: | 11,000m (36,000 ft.) |\n| Personnel sphere: | Steel, 6.4cm (2.5 in.) thick, 109cm (43 in.) diameter, .35m3(12.4 ft3) working volume |\n| Complement: | 1 |\n| Power: | Max. 80 lithium ion battery boxes (16 Ah/3.6v ea.) |\n| Propulsion: | 12 thrusters |\n| Speed: | 3 knots forward, 3.5 knots vertical |\n| Endurance: | 56 hours |\n| Cameras: | 4 external, 2 internal |\n| External lighting: | 3 TY lights (42,000 lumens ea.); 26 LED brick lights (3,000 lumens ea.) |\n\n### News Releases\n\n#### DEEPSEA CHALLENGER Travels to NYC for Cameron Film Premiere\n\nAugust 4, 2014 [...] The 24-foot (7.3-meter) vehicle has three main sections. The biggest section, the \"beam,\" is made of a new kind of syntactic foam, the only flot",
+      "best_rank": 1,
+      "query": "Deepsea Challenger submersible specifications"
+    },
+    {
+      "url": "https://education.nationalgeographic.org/resource/bathyscaphe",
+      "title": "Bathyscaphe",
+      "domain": "education.nationalgeographic.org",
+      "snippet": "An amazing feat of oceanic navigation, the Trieste expedition remained the only manned dive to reach the Challenger Deep until the DEEPSEA CHALLENGE expedition in March 2012. In that expedition, Canadian inventor and filmmaker James Cameron became the first person to dive solo to the bottom of the Mariana Trench. Cameron and the DEEPSEA CHALLENGE team relied on research and challenges presented by the Trieste in developing their sophisticated submersible, the DEEPSEA CHALLENGER. In particular, [...] In 1958, the United States Navy purchased the Trieste and designed a new cabin that would enable it to reach the floor of deep ocean trenches. Equipped with this new cabin, the Trieste reached the deepest known point on Earth, the Challenger Deep in the Mariana Trench, on January 23, 1960. Located 10,916 meters (35,813 feet) below the oceans surface, the Challenger Deep is deeper than the hei",
+      "best_rank": 2,
+      "query": "Trieste bathyscaphe vs Deepsea Challenger"
+    },
+    {
+      "url": "https://lemelson.mit.edu/resources/james-cameron",
+      "title": "James Cameron | Lemelson",
+      "domain": "lemelson.mit.edu",
+      "snippet": "Inspired by his childhood heroes, in 2012, he partnered with National Geographic to reach the deepest part of the ocean. He successfully reached the Challenger Deep in the Pacific Ocean\u2019s Mariana Trench, in a vessel known as the Deep Sea Challenger.\n\nCameron continues to blend his interest in science and technology with environmental sustainability practices. Since the 2010s, he has been working to transform his production company into a \u201cgreen\u201d practice by installing solar panels. He hopes to make the \u201cAvatar\u201d sequels completely solar-powered, a first in history for films! [...] James Cameron was born on August 16, 1954 in Kapuskasing, Ontario, Canada. His father, Philip, was an electrical engineer, and his mother, Shirley, was an artist and nurse. As a child, Cameron was fascinated by science and technology. After seeing an exhibit on submarines at the Royal Ontario Museum in Toronto, ",
+      "best_rank": 2,
+      "query": "James Cameron Mariana Trench expedition 2012"
+    },
+    {
+      "url": "https://deepseachallenge.com/the-sub/systems-and-technology",
+      "title": "Systems and Technology - DEEPSEA CHALLENGE",
+      "domain": "deepseachallenge.com",
+      "snippet": "A sleek, narrow, 24-foot-tall (7.3-meter) vessel, the DEEPSEA CHALLENGER has three main sections. The beam, the biggest single component, is made of a new kind of foam that provides both flotation and a strong structural core. The pilot sphere is slung below the beam, and below that an array of scientific gear stands ready to deploy at the bottom.\n\nWhile submersibles are traditionally designed along a horizontal axis, the 11.8-ton DEEPSEA CHALLENGER is one of a kind\u2014it slips rapidly through the water vertically. [...] The DEEPSEA CHALLENGER\u2018s pilot will be alone, but he\u2019ll spend a lot of the journey talking: He\u2019ll narrate a \u201cdive log\u201d to two small cameras (two are needed to create 3-D video) inside the sphere. He\u2019ll also talk to the surface through several systems\u2014one with a 19-mile (30-kilometer) range underwater. When necessary, he\u2019ll be able to send text messages, which are more effic",
+      "best_rank": 3,
+      "query": "Deepsea Challenger submersible specifications"
+    },
+    {
+      "url": "https://www.sea.museum/ocean-futures/full-ocean-depth",
+      "title": "Full ocean depth - from bathysphere to DEEPSEA CHALLENGER | Australian National Maritime Museum",
+      "domain": "sea.museum",
+      "snippet": "On 26 March 2012, with Trieste pioneer Don Walsh watching from on board tender Mermaid Sapphire, the DEEPSEA CHALLENGER submersible started its descent into Challenger Deep. The interior diameter of the pilot sphere is 121 cm, a bit of a squeeze for Cameron\u2019s 1.87-metre frame. To prepare for the dive, he studied Pilates and assessed various positions for their suitability within the space. After a gruelling 2 hour and 37-minute descent, Cameron touched down 10,898 metres deep at the bottom of the Mariana Trench. He was the first person to go there alone \u2013 and surpassed his own solo dive record, set just days before. [...] To withstand this, the 2 + tonne cast steel bathysphere had walls 3.8cm thick and an internal living space only 137cm wide. It had three portholes, each 20cm wide with 7.6cm thick fused quartz windows. At the time, fused quartz was the best material for transmitting lig",
+      "best_rank": 3,
+      "query": "Trieste bathyscaphe vs Deepsea Challenger"
+    },
+    {
+      "url": "https://tv.apple.com/us/person/james-cameron/umc.cpc.4lrx2mxaz5yw3h1sexfbhx4u0",
+      "title": "\u200eJames Cameron Movies and Shows - Apple TV",
+      "domain": "tv.apple.com",
+      "snippet": "# James Cameron\n\nJames Francis Cameron is a Canadian filmmaker and explorer. His films combine cutting-edge film technology with classical filmmaking techniques and have grossed over $10 billion worldwide, making him the second highest-grossing film director of all time. A major figure in the post-New Hollywood era, Cameron has received numerous accolades including three Academy Awards, two Primetime Emmy Awards, and four Golden Globe Awards, as well as nominations for six British Academy Film Awards.",
+      "best_rank": 3,
+      "query": "James Cameron Mariana Trench expedition 2012"
+    },
+    {
+      "url": "https://deepseachallenge.com",
+      "title": "Home - DEEPSEA CHALLENGE",
+      "domain": "deepseachallenge.com",
+      "snippet": "As with spaceships, deep-sea submersibles must be engineered to accommodate innumerable challenges, including dramatic changes in pressure and temperature and a total absence of sunlight. In the process of meeting these challenges, the DEEPSEA CHALLENGER submersible engineering team has made historic breakthroughs in materials science, incorporated unique approaches to structural engineering, and innovated new ways of imaging through an ultrasmall stereoscopic camera capable of withstanding the pressure at full ocean depth. After reaching the seafloor, the DEEPSEA CHALLENGER was able to explore the bottom for several hours\u2014dramatically longer than the 20 minutes U.S. Navy Lt. Don Walsh and Swiss oceanographer Jacques Piccard were able to spend there during their expedition in the [...] ## TO ANSWER SCIENCE\u2019S ENDURING QUESTIONS\n\nWe know less about the deepest points on our planet than we ",
+      "best_rank": 4,
+      "query": "James Cameron Mariana Trench expedition 2012"
+    },
+    {
+      "url": "https://deepseachallenge.com/the-sub/then-and-now",
+      "title": "Then and Now - DEEPSEA CHALLENGE",
+      "domain": "deepseachallenge.com",
+      "snippet": "They made their journey on January 23, 1960, in the Swiss-designed, Italian-built, United States Navy bathyscaphe Trieste. After a descent that took almost five hours, they reached a depth of 35,800 feet (10,912 meters) in the Mariana Trench\u2019s Challenger Deep. The bathyscaphe carried no scientific equipment, and no experiments were conducted. Walsh and Piccard stayed on the bottom for 20 minutes before dumping tons of iron pellets to begin an ascent that lasted 3 hours and 15 minutes. [...] James Cameron\u2019s DEEPSEA CHALLENGER submersible deploys technologies unimagined in the 1960s. The craft is much lighter, using a special kind of foam to give it both buoyancy and protection from the extreme environment nearly 7 miles (11 kilometers) beneath the surface. Whereas the Trieste took nearly five hours to descend and more than three hours to ascend, the DEEPSEA CHALLENGER can reach the bottom",
+      "best_rank": 4,
+      "query": "Trieste bathyscaphe vs Deepsea Challenger"
+    },
+    {
+      "url": "https://www.popularmechanics.com/science/a44305386/titan-submersible-vs-deepsea-challenger",
+      "title": "Titan Sub vs. Deepsea Challenger: Design Specs, Safety, and More",
+      "domain": "popularmechanics.com",
+      "snippet": "The Deepsea Challenger\u2014made famous by film director and underwater explorer James Cameron\u2014was mostly built with a special syntactic foam, with the crew compartment composed of a steel orb attached to foam beams. \u201cRoughly 70 percent of the vehicle's volume is made up of this foam, which is composed of glass spheres embedded in an epoxy resin and which provides both flotation and structural support for the vehicle,\u201d according to the Woods Hole Oceanographic Institution, which now operates the vessel.\n\nThe carbon-fiber structure of Titan did offer lighter weight. The Deepsea Challenger displaced about 12 tons and carried a crew of one. Alvin, with a crew of one and two passengers, weighed in at about 17 tons. Titan carried a pilot and four passengers\u2014and only displaced about 10 tons. [...] The submersible, which imploded this week, killing all five on board, used lightweight materials and o",
+      "best_rank": 4,
+      "query": "Deepsea Challenger submersible specifications"
+    },
+    {
+      "url": "https://education.nationalgeographic.org/resource/preparing-failure-part-success",
+      "title": "Failure: The Key to Success",
+      "domain": "education.nationalgeographic.org",
+      "snippet": "Even though National Geographic Explorer-in-Residence James Cameron successfully piloted a submersible\u2014the DEEPSEA CHALLENGER\u2014on the first solo dive to the deepest known part of the Earth\u2019s ocean on March 26, 2012, the expedition was not without difficulties. The preparation and descent, nearly 11 kilometers (7 miles) to the Mariana Trench\u2019s Challenger Deep, presented challenges and unforeseen complications for DEEPSEA CHALLENGE engineers and scientists.  \n  \nFor instance, the sub\u2019s arm started to lose power due to a hydraulic leak. This was not a major failure, but still caused Cameron to leave the ocean bottom earlier than anticipated.  \n  \nYet Cameron realizes these setbacks are essential to science and exploration. [...] Challenger Deep\n\nnoun\n\ndeepest measured point in the ocean (part of the Mariana Trench), about 11,000 meters (36,198 feet), located in the South Pacific Ocean.\n\ncomp",
+      "best_rank": 5,
+      "query": "James Cameron Mariana Trench expedition 2012"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Trieste_(bathyscaphe)",
+      "title": "Trieste (bathyscaphe) - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "snippet": "with iron shot and floodable water tanks to sink.\\ This general configuration remained the same but after modifications to the hull for Project Nekton, which included the dive to Challenger Deep, Trieste was more than 15 metres (49ft) long. The hull was built by Cantieri Riuniti dell'Adriatico, in the Free Territory of Trieste on the border between Italy and Yugoslavia, now in Italy, hence the name. Recent historical research has highlighted the pivotal role of the Triestine collector and [...] Trieste is a Swiss-designed, Italian-built deep-diving research bathyscaphe. In 1960, it became the first crewed vessel to reach the bottom of Challenger Deep in the Mariana Trench, the deepest point in Earth's seabed.\\ The mission was the final goal for Project Nekton, a series of dives conducted by the United States Navy in the Pacific Ocean near Guam. The vessel was piloted by Swiss oceanograph",
+      "best_rank": 5,
+      "query": "Trieste bathyscaphe vs Deepsea Challenger"
+    },
+    {
+      "url": "https://mysticseaport.org/exhibit/deepsea-challenger",
+      "title": "CLOSED | DEEPSEA CHALLENGER - Mystic Seaport Museum",
+      "domain": "mysticseaport.org",
+      "snippet": "DEEPSEA CHALLENGER is a submersible science platform built by explorer and filmmaker James Cameron to journey to the Challenger Deep, the deepest known point in any ocean at over 6.5 miles down and located in the western Pacific Ocean\u2019s Mariana Trench. The Challenger Deep is named for the research ship that first discovered the point in 1875, the HMS Challenger, using miles of rope to take depth soundings. In 1960, the first crewed mission reached the bottom in a submersible called Trieste. The two passengers, Swiss oceanographer Jacques Piccard and U.S. Navy Lieutenant Don Walsh, saw living creatures at depths where it was previously thought nothing could survive. On March 26, 2012, Cameron was the first solo pilot to reach the bottom. He then spent three hours exploring the sea floor, [...] To reach the Challenger Deep, Cameron needed a craft unlike any other\u2014a \u201cmoon lander\u201d for a plac",
+      "best_rank": 5,
+      "query": "Deepsea Challenger submersible specifications"
+    },
+    {
+      "url": "https://www.globaloceandesign.com/uploads/3/0/7/4/30747513/july_ont.pdf",
+      "title": "DEEPSEA CHALLENGE EXPEDITION - global ocean design",
+      "domain": "globaloceandesign.com",
+      "snippet": "The size of the submersible was quickly understood to drive both the cost of building the vehicle and its operations. The submersible size determined the size of the surface support ship needed, its availability and associated costs, including crew, fuel, food, deck gear, logistic support, and operational weather limitations. The Pilot Sphere would also require pressure test-ing, and that had limited choices above a certain size. With all factors weighed, Cameron made the final call that a single occu-pancy vehicle was the optimum solution. The resulting as-launched vehicle air weight was ~12.0 met-ric tonnes (\u224813.2 imperial tons), within an overall envelope measuring 8 x 6 x 27 ft. [...] In the round-trip journey into the deepest ocean trench, the ambient pressure changes from 1 bar/14.7 psi at the surface to 1,100bar/16,300 psi at floor of the trench. The submersible crosses the almost",
+      "best_rank": 6,
+      "query": "Deepsea Challenger submersible specifications"
+    },
+    {
+      "url": "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
+      "title": "H-041-6: Bathyscaphe Trieste's Deep Dive",
+      "domain": "history.navy.mil",
+      "snippet": "It wasn\u2019t until 2012 that anyone else attempted to dive to Challenger Deep, but in that year movie-maker/adventurer James Cameron made a solo descent in _Deepsea Challenger_, reaching 35,787 feet. In 2019, Victor Vescovo made a several descents in _Limiting Factor_ to 35,843 feet, which would be the world record deepest dive, 52 feet deeper than _Trieste_. [...] they would have been trapped inside the sphere for however long it took to tow _Trieste_ back to port. Although there was intent to conduct further dives, it turned out that _Trieste_ could not be reloaded with iron ballast while at sea. It would be over 50 years before another attempt would be made to reach Challenger Deep. [...] Unlike the U.S. rocket and space program, the U.S. deep-sea diving program was deliberately conducted with no publicity. Chief of Naval Operations Arleigh Burk knew about it, but few others not directly",
+      "best_rank": 6,
+      "query": "Trieste bathyscaphe vs Deepsea Challenger"
+    },
+    {
+      "url": "https://www.britannica.com/topic/Deepsea-Challenger",
+      "title": "Deepsea Challenger | submersible | Britannica",
+      "domain": "britannica.com",
+      "snippet": "The Information Architects of Encyclopaedia Britannica\n\nLast updated\n\nJuly 22, 2026\n\n## Quick Summary\n\nImage 5: Deepsea Challenger\n\nDeepsea ChallengerThe Deepsea Challenger being displayed outside the American Museum of Natural History on August 4, 2014, in New York City. On March 26, 2012, Canadian filmmaker James Cameron piloted the submersible to a depth of 35,756 feet (10,898 meters) in the Mariana Trench, which established a new world record depth for a solo descent.(more)\n\nThe Deepsea Challenger is a submersible that was designed and piloted by filmmaker and explorer James Cameron for a solo dive to the Challenger Deep, the deepest known point in Earth's oceans.1 2 [...] Ask Britannica AI about this topic\n\nImage 6: Britannica AI Icon Ask Anything \nBritannica doesn't have a full article on this topic, so we've curated a list of our relevant coverage.\n\n   Image 7: Mariana Arc Mariana",
+      "best_rank": 8,
+      "query": "Deepsea Challenger submersible specifications"
+    },
+    {
+      "url": "https://www.instagram.com/p/DWVDvBSIKrv",
+      "title": "On this day in 2012, James Cameron reached the very bottom of the ocean. ...",
+      "domain": "instagram.com",
+      "snippet": "James Cameron dived almost 11 km down, alone. In 2012 he spent about 3 hours at the bottom of the Mariana Trench. record by just 5 feet (1.5 m)",
+      "best_rank": 8,
+      "query": "James Cameron Mariana Trench expedition 2012"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=0KKHYtSLI1g",
+      "title": "Inside the Sub That Reached Earth's Deepest Point | Bathyscaphe Trieste",
+      "domain": "youtube.com",
+      "snippet": "[14:30] syntactic foam. Designs like DSV Alvin set the template. Compact, maneuverable, and equipped with robotic arms and\n[14:39] specialized instruments for scientific sampling.\n[14:42] Exploration kept pushing forward. On March 26th, 2012, film director James Cameron piloted the Deep Sea Challenger\n[14:50] to the Challenger Deep. Only the second crude mission thereafter the Trieste 1960 dive and the first solo descent. [...] [6:49] Years later, his son Jacqu Peicard would pilot the Triest and break deepest dive records. Only four baists gaps were ever\n[6:57] built, each capable of diving several thousand meters. Triest was the second of these designs named after the Italian\n[7:05] city where it was constructed later purchased and modified by the US Navy.\n[7:10] It became the first vessel that ultimately carried humans to the planet's deepest known point, the Challenger Deep. [...] [14",
+      "best_rank": 8,
+      "query": "Trieste bathyscaphe vs Deepsea Challenger"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=YvnsI82PrRA",
+      "title": "Inside James Cameron's Deepsea Challenger",
+      "domain": "youtube.com",
+      "snippet": "[1:49] considered because the the pressures involved are just you know so great even a piece of metal compressors it's\n[1:56] equivalent to like a couple of elephants standing on your finger uh on every square inch of space on that\n[2:07] vehicle there's a lot of tension or anticipation of the day before the dive you know that things have got to work\n[2:14] and these ships are are noisy you got gen sets you got um Motors running so they're generally fairly noisy but when\n[2:21] you first hop in that sub you're inside a steel sphere that's um 50 75 Ms in thickness and then you close a hatch and\n[2:30] it's just definitely silent you can feel the motion of a crane picking up the whole submersible [...] ### Transcript\n[0:00] [Music]\n[0:03] [Applause]\n[0:03] [Music]\n[0:10] my name's Ron Alam I was involved in James Cameron steep sea Challenger really it was my job to build the deepest diving",
+      "best_rank": 9,
+      "query": "Deepsea Challenger submersible specifications"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=f4SlMxTRhPM",
+      "title": "Journey to the Deep with James Cameron - Nierenberg Prize 2013",
+      "domain": "youtube.com",
+      "snippet": "[9:10] May 2002 Cameron piloted his robotic cameras inside the wreck of the dkm bismar at a depth of 16,000 ft for the\n[9:18] documentary Expedition bismar has continued to evolve and improve upon these Innovations for subsequent underwater documentaries on March 26\n[9:27] 2012 he became the only individual history to reach the Challenger Deep in a single pilot vehicle and the first\n[9:34] person in more than 50 years to descend to the deepest place on the planet in a man submersible achieving a depth of\n[9:41] 35,7 187 ft in the Mariana Trench his dive was part of the deep sea challenge Expedition the first scientific exploration of the Challenger Deep he [...] # Journey to the Deep with James Cameron - Nierenberg Prize 2013\n## Channel: University of California Television (UCTV) (verified)\n1.41M subscribers\n4.1K likes\n\n### Description\n819,290 views\nPosted: 2013-08-08\nOn March 26, 2012, ",
+      "best_rank": 9,
+      "query": "James Cameron Mariana Trench expedition 2012"
+    },
+    {
+      "url": "https://deepseachallenge.com/the-sub/pilot-sphere",
+      "title": "Pilot Sphere - DEEPSEA CHALLENGE",
+      "domain": "deepseachallenge.com",
+      "snippet": "When designing the sub, James Cameron and Ron Allum kept the sphere\u2019s internal diameter to 43 inches (109 centimeters) because, as the heaviest part of the sub, its weight dramatically impacts the overall size of the vehicle. The heavier the sphere, the more foam would be needed to float the entire structure back to the surface. And the foam itself, capable of withstanding the crushing pressures at full ocean depth, is quite dense. More weight, more foam. More foam \u2026 more weight. It adds up quickly and dramatically. To keep the sub small enough to launch and recover from a ship, as opposed to being towed to the site like the Trieste, it was critical to have as small a sphere as possible. [...] Engineers made the pilot\u2019s chamber spherical because the shape can be both strong and light. They also made the steel 2.5 inches (6.4 centimeters) thick to withstand the crushing pressure of the de",
+      "best_rank": 10,
+      "query": "Deepsea Challenger submersible specifications"
+    },
+    {
+      "url": "https://lynceans.org/tag/trieste",
+      "title": "Trieste | The Lyncean Group of San Diego",
+      "domain": "lynceans.org",
+      "snippet": "1960:Navy Lieutenant Don Walsh and Swiss engineer Jacques Piccard, in the bathyscaphe Trieste, made the first manned descent into the Challenger Deep and reached the bottom at 10,916 meters (35,814 ft) in the \u201cWestern Pool.\u201d\n 2012:  Canadian filmmaker and National Geographic Explorer-in-Residence James Cameron, in the DSV Deepsea Challenger, reached the bottom at 10,908 meters (35,787 ft) the \u201cEastern Pool.\u201d [...] The design of the 15 meter (50 ft) bathyscaphe Trieste is analogous to a zeppelin that has been redesigned to operate underwater.  On Trieste, the \u201cgondola\u201d is a 14-ton spherical steel pressure vessel for two crew members.  The weight of this \u201cgondola\u201d is carried under a large, lightweight, cylindrical float chamber filled with gasoline for buoyancy (gasoline is less dense than water).  There is no differential pressure between the float chamber and the open ocean. [...] Now, l",
+      "best_rank": 10,
+      "query": "Trieste bathyscaphe vs Deepsea Challenger"
+    },
+    {
+      "url": "https://www.nationalgeographic.com/adventure/article/120325-james-cameron-mariana-trench-challenger-deepest-returns-science-sub",
+      "title": "James Cameron Completes Record-Breaking Mariana Trench Dive | National Geographic",
+      "domain": "nationalgeographic.com",
+      "snippet": "The DEEPSEA CHALLENGER sub during a February test off Papua New Guinea. Photograph by Mark Thiessen, National Geographic\n\n# James Cameron Completes Record-Breaking Mariana Trench Dive\n\nSolo sub dive is deepest ever.\n\nByKer Than\n\nPublished March 25, 2012\n\n\u20229 min read\n\nAt noon on Monday, local time, (10 p.m. Sunday ET) James Cameron's \"vertical torpedo\" sub broke the surface of the western Pacific, carrying the National Geographic explorer and filmmaker back from the Mariana Trench's Challenger Deep\u2014Earth's deepest, and perhaps most alien, realm. [...] \"Jim came up in what must have been the best weather conditions we've seen, and it looks like there\u2019s a squall on the horizon,\" said Hand, a NASA astrobiologist and National Geographic emerging explorer.\n\nBefore surfacing about 300 miles (500 kilometers) southwest of Guam, Cameron spent hours hovering over Challenger Deep's desert-like seafl",
+      "best_rank": 10,
+      "query": "James Cameron Mariana Trench expedition 2012"
+    },
+    {
+      "url": "http://www.earthdate.org/episodes/the-deepest-dive",
+      "title": "The Deepest Dive | EarthDate",
+      "domain": "earthdate.org",
+      "snippet": "Manned exploration of Challenger Deep began in 1960 with the Trieste, a \u201cbathyscape\u201d designed for the voyage by Swiss scientist Jacques Piccard and his father Auguste.\n  + A spherical pressure vessel about 7 ft (2.16 m) in diameter served as the crew compartment, which was suspended beneath a buoyancy tank that was 60 ft (18.4 m) long with 5 in (12.7 cm) steel walls to withstand the intense pressure. [...] bathyscaphe trieste\n\nThe bathyscape Trieste ca. 1959 after its purchase by the U.S. Navy. Credit: U.S. Naval History and Heritage Command [...] The first humans to explore it were a Swiss oceanographer and U.S. Navy Lieutenant. They built a special deepwater submarine called a bathyscaphe, and in 1960, headed for the bottom.\n\nIt took them 3 hours to reach the western pool of Challenger Deep at 35,000 feet. But they stirred up so much sediment, they couldn\u2019t see anything.\n\nThat, and a w",
+      "best_rank": 11,
+      "query": "Trieste bathyscaphe vs Deepsea Challenger"
+    },
+    {
+      "url": "https://www.reddit.com/r/thalassophobia/comments/14fafir/in_2012_james_cameron_became_the_first_human_to",
+      "title": "In 2012, James Cameron became the first human to reach Earth's ...",
+      "domain": "reddit.com",
+      "snippet": "Just 11 years ago, on March 25, 2012, James Cameron became the first man to explore the Mariana Trench alone, the deepest ocean trench on the",
+      "best_rank": 11,
+      "query": "James Cameron Mariana Trench expedition 2012"
+    },
+    {
+      "url": "https://ocean.si.edu/ecosystems/deep-sea/submarines-robots-exploring-deep-ocean",
+      "title": "From Submarines to Robots: Exploring the Deep Ocean",
+      "domain": "ocean.si.edu",
+      "snippet": "Cameron piloted the one-person submersible DEEPSEA CHALLENGER to the area that is 11,000 meters, or 6.8 miles, beneath the ocean surface in 2 hours and 36",
+      "best_rank": 12,
+      "query": "Deepsea Challenger submersible specifications"
+    },
+    {
+      "url": "https://www.whoi.edu/ocean-learning-hub/multimedia/trieste-leads-the-way",
+      "title": "Trieste Leads the Way | Woods Hole Oceanographic Institution",
+      "domain": "whoi.edu",
+      "snippet": "Fifty-six years ago today, Jacques Piccard and Lt. Don Walsh made history by diving inside the U.S. Navy bathyscaphe Trieste to the deepest known spot in the ocean, the Challenger Deep in the Mariana Trench. Nearly a year after the historic dive, their accomplishments were celebrated as part of President Kennedy\u2019s Inauguration Day parade in Washington, D.C. (shown here). Piccard and Walsh are two of just three people to have ever descended to the Mariana Trench. The third is filmmaker and [...] is filmmaker and explorer James Cameron, who later donated his sub, the DEEPSEA CHALLENGER, to WHOI.(Photo courtesy of Woods Hole Oceanographic Institution Archives) [...] ## Image and Visual Licensing\n\nWHOI copyright digital assets (stills and video) on this website can be licensed for non-commercial use upon request and approval. Please submit your request via our Media Request Form.\n\nFor assist",
+      "best_rank": 12,
+      "query": "Trieste bathyscaphe vs Deepsea Challenger"
+    },
+    {
+      "url": "https://www.youtube.com/playlist?list=PLE2D663ECCE7D60B6",
+      "title": "James Cameron - DEEPSEA CHALLENGE | National Geographic",
+      "domain": "youtube.com",
+      "snippet": "James Cameron will dive to the bottom of the Mariana Trench. March 22, 2012 - \"Diving with the Sub\" | DEEPSEA CHALLENGE",
+      "best_rank": 12,
+      "query": "James Cameron Mariana Trench expedition 2012"
+    },
+    {
+      "url": "https://newscaletech.com/pr-new-scale-m3-f-focus-modules-onboard-deepsea-challenger",
+      "title": "New Scale\u2019s M3-F focus modules travel to Earth\u2019s deepest ocean trench onboard DeepSea Challenger; aid in 3D image capture - New Scale Technologies",
+      "domain": "newscaletech.com",
+      "snippet": "The submersible\u2019s tiny HD cameras were enclosed in titanium pressure housings and mounted on the outside of the submersible on a robot arm. Two cameras side-by-side enabled 3D image capture.\n\n\u201cWe needed to integrate remote focus control into the external 3D cameras, and found the M3-F through a review of available technology worldwide,\u201d explained Adam Gobi, technical project lead for cameras and imaging on the DeepSea Challenger and president of Go Beyond Consulting Inc. (gobi@gobeyond-rd.com). \u201cSize was a major constraint, as the internal volume of the custom titanium housing had to be minimized, necessitating the design of a custom HD-SDI camera not much bigger than your thumb.\u201d [...] Victor, NY \u2014 September 4, 2013\u2014 New Scale Technologies\u2019 tiny piezoelectric M3-F focus module enabled high-quality 3D image capture in miniature high-definition 3D cameras on board the DeepSea Challenger, ",
+      "best_rank": 13,
+      "query": "Deepsea Challenger submersible specifications"
+    },
+    {
+      "url": "https://www.reddit.com/r/todayilearned/comments/14h38pv/til_during_the_first_dive_to_the_bottom_of_the",
+      "title": "TIL During the first dive to the bottom of the Mariana Trench, one of ...",
+      "domain": "reddit.com",
+      "snippet": "Overview of the Trieste bathyscaphe dive. Best documentaries about the Mariana Trench. Comparison of Trieste and Deepsea Challenger. Notable",
+      "best_rank": 13,
+      "query": "Trieste bathyscaphe vs Deepsea Challenger"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=K5TFtGRjGxA",
+      "title": "James Cameron Went 7 Miles Down Alone. Here's What He Found",
+      "domain": "youtube.com",
+      "snippet": "In 2012, James Cameron climbed into a one-man submersible and dropped almost seven miles to the deepest point on Earth, completely alone.",
+      "best_rank": 13,
+      "query": "James Cameron Mariana Trench expedition 2012"
+    },
+    {
+      "url": "https://www.aaas.org/membership/scientia/back-challenger-deep",
+      "title": "Back to the Challenger Deep | American Association for the Advancement of Science (AAAS)",
+      "domain": "aaas.org",
+      "snippet": "Later on the surface, having survived the trip and now lounging in the bathyscaphe Trieste, waiting for the tender to retrieve them, they wondered how long it would be before somebody repeated their adventure. They guessed maybe two years. They were only off by half a century. On March 25, 2012, filmmaker James Cameron performed a solo dive to the Challenger Deep in the vessel Deep Sea Challenger.\n\nI was privileged to have a long phone conversation recently with Don Walsh, who was also a participant in the Cameron expedition. I asked what his role there was. \"Oh, advisor, engineer...or ceremonial object,\" he responded with a flash of humor. [...] One reason it has taken so long to return to the deep ocean is the lack of a suitable vehicle. The last bathyscaphe capable of venturing to the Challenger Deep was retired in 1977, according to Walsh. In these budget-restricted times, private in",
+      "best_rank": 14,
+      "query": "James Cameron Mariana Trench expedition 2012"
+    },
+    {
+      "url": "https://timetoblogwatches.com/2018/08/21/watch-review-trieste-deepsea",
+      "title": "Watch Review: Trieste Deepsea",
+      "domain": "timetoblogwatches.com",
+      "snippet": "Engraving of the Mariana Trench with the Trieste Bathyscaphe descending into the Challenger Deep. \u2022Functions: Automatic winding with ball",
+      "best_rank": 14,
+      "query": "Trieste bathyscaphe vs Deepsea Challenger"
+    },
+    {
+      "url": "https://tos.org/oceanography/article/implosion-in-the-challenger-deep-echo-sounding-with-the-shock-wave",
+      "title": "Implosion in the Challenger Deep: Echo Sounding with the Shock Wave | Oceanography",
+      "domain": "tos.org",
+      "snippet": "instruments indicated a depth of 11,521 m, although it was subsequently revised downward to 10,916 m. Over five decades later, on March 26, 2012, filmmaker and explorer James Cameron made the second crewed dive to the bottom of the Challenger Deep, a solo descent in his submersible DeepSea Challenger, and recorded a depth of 10,908 m ( More recently, on April 28, 2019, Victor Vescovo piloted his DSV Limiting Factor to a world record depth of 10,925 \u00b1 4 m, and then made a second trip on May 1, 2019, becoming the first person to have descended to the bottom of the Challenger Deep twice (Cassie Bongiovanni, Caladan Oceanic, pers. comm., September 24, 2020; Stokstad, 2018; Fitzherbert, 2019; Taub, 2019;). [...] Because depth computed directly from a pressure measurement is determined by integrating the water column above the pressure sensor accounting for the density, the uncertainties intro",
+      "best_rank": 14,
+      "query": "Deepsea Challenger submersible specifications"
+    },
+    {
+      "url": "https://m.imdb.com/title/tt2332883",
+      "title": "Deepsea Challenge (2014) - IMDb",
+      "domain": "m.imdb.com",
+      "snippet": "\"Deep-sea Challenge\" follows James Cameron and his quest to reach the bottom of the Mariana Trench, which is the deepest part of the ocean and the deepest location on Earth, wants to see what its about and explore whats under there. James Cameron wanted to do scientific data on the Mariana Trench. He didn't want to just touch the bottom of the ocean and float back up because he knows that possible, he wanted to do more than that, he wanted to make history. [...] \"Deep-sea Challenge\" follows James Cameron and his quest to reach the bottom of the Mariana Trench, which is the deepest part of the ocean and the deepest location on Earth, wants to see what its about and explore whats under there. James Cameron wanted to do scientific data on the Mariana Trench. He didn't want to just touch the bottom of the ocean and float back up because he knows that possible, he wanted to do more than that,",
+      "best_rank": 15,
+      "query": "James Cameron Mariana Trench expedition 2012"
+    },
+    {
+      "url": "https://xfrmwejw.elementor.cloud/pr-new-scale-m3-f-focus-modules-onboard-deepsea-challenger",
+      "title": "New Scale's M3-F focus modules travel to Earth's deepest ocean ...",
+      "domain": "xfrmwejw.elementor.cloud",
+      "snippet": "M3-F focus module enabled high-quality 3D image capture in miniature high-definition 3D cameras on board the DeepSea Challenger, 11,000-meter (",
+      "best_rank": 15,
+      "query": "Deepsea Challenger submersible specifications"
+    },
+    {
+      "url": "https://www.ingentaconnect.com/contentone/mts/mtsj/2020/00000054/00000001/art00002?crawler=true",
+      "title": "The Five Deeps Expedition and an Update of Full Ocean Depth ...",
+      "domain": "ingentaconnect.com",
+      "snippet": "Following the 1960 Trieste dive to the Challenger Deep, it was 52 years before Deepsea Challenger followed suit. Between these dives, there was also the French",
+      "best_rank": 16,
+      "query": "Trieste bathyscaphe vs Deepsea Challenger"
+    },
+    {
+      "url": "https://www.rolex.com/oyster-story/living-laboratory/deepsea-challenge",
+      "title": "Oyster Story - A Living Laboratory - <i>DEEPSEA CHALLENGE</i> | Rolex\u00ae",
+      "domain": "rolex.com",
+      "snippet": "The Rolex Deepsea challenge\n\n\u201cThe Rolex Deepsea Challenge was the reliable companion throughout the dive, it was visible on the sub\u2019s manipulator arm and working precisely at more than 10,000 metres down at the bottom of Challenger Deep,\u201d James Cameron said after his historic achievement. \u201cIt\u2019s a tremendous example of engineering know-how, and an ideal match for the DEEPSEA CHALLENGER submersible.\u201d\n\nThis expedition also paid tribute to the historic dive of the bathyscaphe Trieste, linking past, present and future. [...] Skip to accessibilitySkip to contentSkip to footer\n\n Store locator\n\nShortcuts\n\nFind your RolexConfigure Rolex watchesFrequently Asked Questions\n\nExploring the deep\n\n## DEEPSEA CHALLENGE\n\nIn 2012, Rolex participated in the DEEPSEA CHALLENGE expedition led by filmmaker (Titanic, Avatar) and explorer James Cameron, in partnership with the National Geographic Society.\n\nIn 201",
+      "best_rank": 16,
+      "query": "James Cameron Mariana Trench expedition 2012"
+    },
+    {
+      "url": "https://tritonsubs.com/subs/t36000-2",
+      "title": "Triton 36000/2: Full Ocean Depth Submersible (11,000 m)",
+      "domain": "tritonsubs.com",
+      "snippet": "Favorites Gallery\n\n\u201cPOSSIBLY THE MOST IMPRESSIVE TOOL FOR HUMAN EXPLORATION AND SCIENTIFIC ENDEAVOUR SINCE APOLLO 11\u201d\n\nRob McCallum, EYOS Expeditions\n\nTriton submersible with EYOS Expeditions\n\n### The Challenge\n\n#### The Drive\n\nIn order to protect our oceans, we must first understand them. We cannot begin to understand our oceans through observation of the relative shallows alone.\n\nThe key to understanding their global impact lies in the gathering, interrogation and interpretation of quality, scientific data.\n\n#### Previous Dives\n\nOnly two manned submersibles have previously dived to Challenger Deep \u2013 the deepest point on earth. Both vessels have since been retired having performed a single full ocean depth dive each. [...] #### Size & Weight\n\n|  |  |\n --- |\n| Length | 15 ft / 4.6 m |\n| Width | 6.2 ft / 1.9 m |\n| Height | 12.2 ft / 3.7 m |\n| Weight | 25,700 lb / 11,700 kg |\n| Pressure Hu",
+      "best_rank": 16,
+      "query": "Deepsea Challenger submersible specifications"
+    },
+    {
+      "url": "https://exhibits.library.cornell.edu/challenging-the-deep/feature/deep-dives",
+      "title": "Deep Dives | Challenging the Deep - Online Exhibitions",
+      "domain": "exhibits.library.cornell.edu",
+      "snippet": "Don Walsh descended to its floor in the bathyscaphe Trieste, simultaneously disproving the azoic theory of the ocean depths (which said no life could exist at",
+      "best_rank": 17,
+      "query": "Trieste bathyscaphe vs Deepsea Challenger"
+    },
+    {
+      "url": "https://fivedeeps.com/home/technology/sub",
+      "title": "Submersible | Five Deeps Expedition",
+      "domain": "fivedeeps.com",
+      "snippet": "#### TECHNICAL SPECIFICATION\n\n|  |  |\n---|\n| Capacity | 2 passengers |\n| Duration | 16 hrs + |\n| Dry Weight | 25700 lbs / 11.7 tonnes |\n| Depth | 11,000 meters / 36,000 ft |\n| Payload | 220kg + |\n| Speed (submerged) | 1-2kn Vertical, 2-3kn Lateral |\n| Surface Ballast | 2150 liters total |\n| Variable Ballast | Upto 500kg dive weight + 100kg variable |\n\n|  |  |\n---|\n| Length | 4600 mm / 15 feet |\n| Width | 1900mm / 9.2 feet |\n| Height | 3700mm / 12.2 feet |\n| Pressure Hull ID | 1500mm / 59 inches |\n| Hatch Inner Diameter | 450mm / 17.7 inches |\n| 24V Supply | Dual Supply + Emergency |\n| Main Battery | 65 kWh |\n\nExternal Lights10 x 20000 lumen LED\n\nLife SupportOxygen + CO2 scrubber\n\nEmergency Life Support96 hrs\n\nViewports3 x ultra-wide angle [...] ### Full Ocean Depth Submersible\n\n# LIMITING FACTOR\n\nThe Limiting Factor is a two-man vessel that is capable of diving to full ocean depth. It is",
+      "best_rank": 17,
+      "query": "Deepsea Challenger submersible specifications"
+    },
+    {
+      "url": "https://www.reddit.com/r/Damnthatsinteresting/comments/14h6z3i/on_26_march_2012_filmmaker_and_explorer_james",
+      "title": "On 26 March 2012, filmmaker and explorer James Cameron made a ...",
+      "domain": "reddit.com",
+      "snippet": "TIL that Deepsea Challenger, the submarine that successfully descended to Challenger Deep (the deepest-known point on Earth) piloted by Canadian",
+      "best_rank": 17,
+      "query": "James Cameron Mariana Trench expedition 2012"
+    },
+    {
+      "url": "https://the-talks.com/interview/james-cameron",
+      "title": "James Cameron - The Talks",
+      "domain": "the-talks.com",
+      "snippet": "It almost becomes your own science fiction movie.\n\nExactly. And the funny thing is, I\u2019m actually paying for everything by making a film about that expedition. I absolutely make Hollywood movies to pay for exploration. It\u2019s important that we actually have a goal that is greater than just the making of that film, that we shine a light into the unknown and bring back the data. It\u2019s about actually operating under the discipline of doing good science. I\u2019m not just there to bring back a film, although I do think it\u2019s important.\n\n> \u201cIt\u2019s important to not get too absorbed in the tech and to remember to actually tell a good story.\u201d\n\nWould you say your experiences as an explorer have made you a better filmmaker? [...] Well, I think working as an explorer in the real world has given me a great deal of respect for the team and the crew. Sometimes the most satisfying thing about a deep-sea expedition",
+      "best_rank": 18,
+      "query": "James Cameron Mariana Trench expedition 2012"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=AOfS-tzxZAs",
+      "title": "Rolex presents: The Trieste's Deepest Dive (Extended)",
+      "domain": "youtube.com",
+      "snippet": "# Rolex presents: The Trieste's Deepest Dive (Extended)\n## Channel: ROLEX (verified)\n2.81M subscribers\n10K likes\n\n### Description\n1,789,405 views\nPosted: 2012-03-13\nIn 1960, Lieutenant Don Walsh of the US Navy and Swiss oceanographer Jacques Piccard navigated the Trieste bathyscaphe into the Mariana Trench. They accomplished a feat so incredible that it forever raised the bar for deep-ocean exploration.\n#Rolex",
+      "best_rank": 18,
+      "query": "Trieste bathyscaphe vs Deepsea Challenger"
+    },
+    {
+      "url": "https://www.dvidshub.net/image/3789569/bathyscaphe-trieste-alumni-association-reunion",
+      "title": "Bathyscaphe Trieste Alumni Association Reunion [Image 2 of 9]",
+      "domain": "dvidshub.net",
+      "snippet": "A group of museum visitors are exploring an exhibit featuring military or naval equipment, including. MORE LIKE THIS.",
+      "best_rank": 19,
+      "query": "Trieste bathyscaphe vs Deepsea Challenger"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/James_Cameron_filmography",
+      "title": "James Cameron filmography - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "snippet": "| Year | Title | Director | Producer | Himself | Notes | Ref(s) |\n ---  ---  --- \n| 2002 | Expedition: Bismarck | Yes | Yes | No | Co-directed with Gary Johnstone |  |\n| 2005 | Last Mysteries of the Titanic | Yes | Yes | No |  |\n| Tony Robinson's Titanic Adventure | No | No | Yes |  |\n| 2006 | The Exodus Decoded | No | Executive | No |  |\n| 2007 | The Lost Tomb of Jesus | No | Executive | No |  |\n| 2010 | Avatar: Creating the World of Pandora | No | No | Yes |  |\n| 2012 | Titanic: The Final Word with James Cameron | No | No | Yes |  |\n| James Cameron: Voyage to the Bottom of the Earth | No | No | Yes |  |\n| 2013 | A New Age of Exploration: National Geographic at 125 | No | No | Yes |  |\n| 2017 | Titanic: 20 Years Later with James Cameron | No | No | Yes |  | [...] | Year | Title | Credited as | Notes | Ref(s) |\n ---  --- \n| Director | Producer | Himself |\n| 2003 | Ghosts of the Abyss | Y",
+      "best_rank": 19,
+      "query": "James Cameron Mariana Trench expedition 2012"
+    },
+    {
+      "url": "https://blog.padi.com/the-pentarius-project-deep-sub-expedition",
+      "title": "The Pentarius Project - Deep Sub Expedition - PADI Blog",
+      "domain": "blog.padi.com",
+      "snippet": "It's engineered for Challenger Deep depths of 11,000 metres/36,000 feet and sports a fused quartz dome that took three years to machine out of",
+      "best_rank": 20,
+      "query": "Trieste bathyscaphe vs Deepsea Challenger"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=inJUPoNUhVo",
+      "title": "Tiny sub used in James Cameron's deep sea dive",
+      "domain": "youtube.com",
+      "snippet": "# Tiny sub used in James Cameron's deep sea dive\n## Channel: CNN (verified)\n20.1M subscribers\n8.8K likes\n\n### Description\n1,268,354 views\nPosted: 2012-03-09\nCNN's Jason Carroll joins director James Cameron for a close-up look at his DEEPSEA CHALLENGER submarine.",
+      "best_rank": 20,
+      "query": "Deepsea Challenger submersible specifications"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=1Vjd6NmA9Hs",
+      "title": "Every James Cameron Movie, Explained by James Cameron | Vanity Fair",
+      "domain": "youtube.com",
+      "snippet": "[13:01] And then we had to have the Kirby Morgan guys figure out how to make it breathable so the actors wouldn't suffocate or get CO2, you know, too much CO2 and all that.\n[13:13] It was a technical nightmare, but it was cool.\n[13:16] So I tried to get all the technical challenges out of the way first so that when I'm working with the actors, I can be there and I can be present for them to do the dramatic work.\n[13:25] - With all that's going on up in the world. You bring a nuclear weapon in here. - This is big.\n[13:30] - Does this strike anyone as particularly psychotic or is it just me?\n[13:34] - The Abyss was a real turning point for me in my life, my greater life because to solve a lot of the technical challenges and to get it right, [...] [15:34] [ROV crashes]\n[15:40] [ROV feet plunging]\n[15:46] - [Crew Member] What the hell? We just lost all the top side feeds. - But it was all do",
+      "best_rank": 20,
+      "query": "James Cameron Mariana Trench expedition 2012"
+    }
+  ]
+}

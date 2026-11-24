@@ -1,0 +1,496 @@
+{
+  "capture": {
+    "id": 766,
+    "created_at": "2026-11-12",
+    "summary": "Software developer Gary Bernhardt parodies Kernighan's Law to critique rapid AI-assisted \"vibe coding\" and the difficulty of cleaning up generated code.",
+    "details": "In this social media post, programmer and educator Gary Bernhardt adapts a classic computing aphorism to address the era of generative AI development: \"De-slopping is twice as hard as vibing the code in the first place. Therefore, if you vibe the code as quickly as possible, you are, by definition, not smart enough to de-slop it.\"  The statement directly parodies Kernighan's Law, famously coined by computer scientist Brian Kernighan in *The Elements of Programming Style* (1974): \"Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it.\"  Bernhardt's modern adaptation skewers \"vibe coding\"\u2014the practice of rapidly generating software using large language models without fully understanding the underlying logic\u2014and the resulting \"slop\" or technical debt left behind. The aphorism highlights a fundamental software engineering reality: while AI tools can dramatically accelerate initial code creation, inspecting, refining, and fixing errors in unvetted automated output requires far deeper comprehension than was needed to prompt it.",
+    "suggested_searches": [
+      "Kernighan's Law debugging quote",
+      "vibe coding software development trend",
+      "Gary Bernhardt Destroy All Software",
+      "AI generated code technical debt"
+    ]
+  },
+  "candidates": [
+    {
+      "url": "https://www.ibm.com/think/topics/vibe-coding",
+      "title": "What is Vibe Coding? | IBM",
+      "domain": "ibm.com",
+      "snippet": "Reduce risk, maximize impact: Vibe coding will enable businesses to quickly progress with a minimum viable product (MVP), cheaply experiment with ideas and adopt and adapt based on the feedback. This speed lowers sunk costs, increases the spread of risk and allows for pivoting because resources are only committed to validated concepts.\n Multimodal switch: Vibe coding is evolving into multimodal programming with voice, visual and text-based coding to enhance productivity. Some of the most fascinating trends include voice-driven coding, visual programming interfaces, AI-enabled code generation and hybrid development environments. These trends improve coding\u2019s usability, flexibility and intuitiveness, reshaping the landscape of software development. [...] In software engineering, development is reshaping from strict, manual coding and becoming more flexible, AI-assisted and AI-powered throu",
+      "best_rank": 1,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://www.laws-of-software.com/laws/kernighan",
+      "title": "Kernighan's Law - Laws of Software",
+      "domain": "laws-of-software.com",
+      "snippet": "# Kernighan's Law\n\n> Everyone knows that debugging is twice as hard as writing a program in the first place. So if you\u2019re as clever as you can be when you write it, how will you ever debug it?\n>\n> -- Brian Kernighan, 1974\n\nIt\u2019s commonplace to conclude that debugging is harder than writing a program; empirical studies have actually shown that \u201ctwice as hard\u201d might be an underestimate. Kernighan looks at this phenomenon from the opposite angle, arguing that it\u2019s better to write simple code with an eye towards long-term maintainability. Compare to Knuth\u2019s optimization principle.\n\nPermalink LinkedIn Facebook",
+      "best_rank": 1,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://www.thestrangeloop.com/2015/ideology.html",
+      "title": "Ideology - Strange Loop",
+      "domain": "thestrangeloop.com",
+      "snippet": "### Gary Bernhardt\n\nGary Bernhardt\n\n#### Destroy All Software LLC\n\nGary Bernhardt is a creator and destroyer of software compelled to understand both sides of heated software debates: Vim and Emacs; Python and Ruby; Git and Mercurial. He runs Destroy All Software, which publishes advanced screencasts for serious developers covering Unix, software design, TDD, and dynamic languages.\n\n## Video\n\nCheck out our YouTube channel for all the conference videos.\n\n## Merch\n\nOld conference designs are available in our merch shop.\n\n## Contact\n\n\u00a9 2009-2023 Strange Loop | Privacy Policy [...] # Strange Loop\n\n### 2009 - 2023\n\n### St. Louis, MO\n\n## Ideology\n\nSome claim that unit tests make type systems unnecessary: \"types are just simple unit tests written for you, and simple unit tests aren't the important ones\". Others claim that type systems make unit tests unnecessary: \"dynamic languages only need un",
+      "best_rank": 1,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://cloud.google.com/discover/what-is-vibe-coding",
+      "title": "Vibe Coding Explained: Tools and Guides | Google Cloud",
+      "domain": "cloud.google.com",
+      "snippet": "Last updated: 10/13/2026\n\nVibe coding is a software development practice making app building more accessible, especially for those with limited programming experience. It marks the end of an era where software development required years of technical training, turning millions of non-coders into creators who can build and launch applications in seconds.\n\nThe term, coined by AI researcher Andrej Karpathy in early 2025, describes a workflow where the primary role shifts from writing code line-by-line to guiding an AI assistant to generate, refine, and debug an application through a more conversational process. This frees you up to think about the big picture, or the main goal of your app, while the AI handles writing the actual code. [...] |  |  |  |\n---\n| Feature | Traditional programming | Vibe coding |\n| Code creation | Manual coding line by line | AI-generated from natural language prom",
+      "best_rank": 2,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://www.linusakesson.net/programming/kernighans-lever/index.php",
+      "title": "Kernighan's lever",
+      "domain": "linusakesson.net",
+      "snippet": "# Kernighan's lever\n\nBrian Kernighan famously wrote:\n\nEveryone knows that debugging is twice as hard as writing a program in the first place. So if you're as clever as you can be when you write it, how will you ever debug it?\n\n\u2014 The Elements of Programming Style, 2nd edition, chapter 2\n\nThe following version also circulates on the net:\n\nDebugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it.\n\nThis second quote may or may not be by Kernighan \u2014 the questionable use of \"by definition\" makes me uncertain \u2014 but it is useful as a provocative sound bite conveying the same essential idea. [...] In conclusion, the answer to Kernighan's rhetorical question \u2014 \"how will you ever debug it?\" \u2014 is straight-forward: By tackling the problem, thereby gaining valuable experience and be",
+      "best_rank": 2,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=XfPQIJZNMJc",
+      "title": "Destroy All Software With Gary Bernhardt",
+      "domain": "youtube.com",
+      "snippet": "[2:03] called destroy all software that publishes uh screencasts so videos where you see my screen demonstrating programming stuff and uh my goal there\n[2:12] is always to sort of demystify the parts of programming that a lot of programmers find scary or off-putting or they don't want to dig into it because I don't know\n[2:21] because it's scary so I also run a conference called deconstruct here in Seattle um but that's a little bit less related to the direct Act of programming\n[2:29] which is kind of why were're here um so yeah that's me and a nutshell and I know that you spend time working in a lot of different languages but one of the ones [...] # Destroy All Software With Gary Bernhardt\n## Channel: Tobias Macey\n2.31K subscribers\n7 likes\n\n### Description\n1,316 views\nPosted: 2023-12-05\nSummary\n\nMany developers enter the market from backgrounds that don\u2019t involve a computer science degr",
+      "best_rank": 2,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://archive.oredev.org/oredev2014/2014/speakers/gary-bernhardt",
+      "title": "Gary Bernhardt at \u00d8redev 2014",
+      "domain": "archive.oredev.org",
+      "snippet": "# 4-7 November 2014 Malm\u00f6 Sweden\n\n# Gary Bernhardt\n\nGary Bernhardt\n\n## Gary Bernhardt\n\nGary Bernhardt is a creator and destroyer of software compelled to understand both sides of heated software debates: Vim and Emacs; Python and Ruby; Git and Mercurial. He runs Destroy All Software, which publishes advanced screencasts for serious developers covering Unix, OO design, TDD, and dynamic languages.\n\n## Session\n\n# Partners\n\n# Best companies\n\n# Founded by\n\nJayway\n\n\u00d8REDEV was founded in 2005 by Jayway, a company comprised of and focused on specialists within IT. \u00d8redev inherited this company's vision and philosophy.",
+      "best_rank": 3,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://www.blackduck.com/blog/vibe-coding-and-its-implications.html",
+      "title": "Navigating the Future of Software Development: Understanding Vibe Coding and Its Implications | Black Duck Blog",
+      "domain": "blackduck.com",
+      "snippet": "\u201cVibe coding\u201d means using natural language and AI tools to generate and refine code. This approach lowers barriers to entry for coding, but it also removes safeguards that help prevent insecure code from being deployed to production.\n\nFrom a software engineering perspective, vibe coding marks a fundamental shift in how code is created, and it enables ideas to move from prototype to production at unprecedented speed. However, it also challenges core principles such as intentional design, modularity, and readability, and it raises concerns about long-term maintainability, stability, and quality. [...] Code is more than syntax; it serves as a communication medium between developers and it preserves the reasoning behind design decisions through comments and documentation. Vibe coding replaces disciplined practices with \u201cgood enough\u201d code that may pass initial tests but often lacks durability",
+      "best_rank": 3,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://uzhackersw.uz/hacker-laws/kernighans-law.html",
+      "title": "Kernighan's Law",
+      "domain": "uzhackersw.uz",
+      "snippet": "Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it. (Brian Kernighan). Kernighan's Law is named for",
+      "best_rank": 3,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://www.coursera.org/articles/vibe-coding",
+      "title": "Vibe Coding Explained: How AI Is Changing the Way You Build Software | Coursera",
+      "domain": "coursera.org",
+      "snippet": "## Why is vibe coding becoming popular?\n\nVibe coding has generated significant buzz as an emerging technology trend. It is a relatively new term, first introduced in early 2025 by computer scientist Andrej Karpathy, and it has become a hot topic ever since. Before, you needed serious programming skills and a lot of time, not to mention a great idea, to create an app. Now, you can do it with little more than an idea, an internet connection, and an AI tool. Instead of painstakingly writing each line of code, you can chat with AI, tell it about the 'vibe' of the project, and let it handle the rest. [...] Refine your ability to interact with AI by enrolling in Vanderbilt University\u2019s Prompt Engineering Specialization. It's a beginner-friendly program that can help you develop skills like AI-powered creativity, verification and validation, ideation, and AI literacy.\n\n## What is vibe coding?\n\n",
+      "best_rank": 4,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=22348386",
+      "title": "Kernighan's Law: You are not smart enough to debug it",
+      "domain": "news.ycombinator.com",
+      "snippet": "Kernighan's Law means that you're continually forcing yourself to level-up in order to debug your own code. It prevents stagnation. Use caution",
+      "best_rank": 4,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=25136449",
+      "title": "Destroy All Software screencasts by Gary Bernhardt has some great content. Besid... | Hacker News",
+      "domain": "news.ycombinator.com",
+      "snippet": "| |  |  |  |  ---  |  |  | semicolonandson on Nov 18, 2020  | prev | next (javascript:void(0))   I was so disappointed when Gary stopped filming these videos that I started making my own screencasts in that style (non-beginner concepts, fast-paced, language agnostic, and terminal-first). They are on my site here:  I'm not Gary, so the focus is shifted towards areas I have special interests in \u2014 namely: the day-to-day of running a software product business as an indie hacker/solopreneur. | | [...] Some of my personal favorites. \\  \\  \\  Also, if podcasts are more your thing, we just had Gary as a guest on the Bike Shed podcast this week: . | | | |  |  |  |  ---  |  |  | semicolonandson on Nov 18, 2020  | prev | next (javascript:void(0))   I was so disappointed when Gary stopped filming these videos that I started making my own screencasts in that style (non-beginner concepts, fast-paced, ",
+      "best_rank": 4,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vibe_coding",
+      "title": "Vibe coding - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "snippet": "AI-dependent computer programming\n\n\") via voice to text\n\nVibe coding is the software development practice assisted by artificial intelligence (AI) where the software developer describes a project or task in natural languages to a large language model (LLM), which generates source code automatically. Vibe coding may involve accepting AI-generated code without thorough review of the output, instead relying on results and follow-up prompts to guide changes.\n\nThe term was coined in February 2025 by computer scientist Andrej Karpathy, a co-founder of OpenAI and former AI leader at Tesla. In March 2025, Merriam-Webster listed the term as a \"slang & trending\" expression. It was also named the Collins English Dictionary Word of the Year for 2025. [...] > \"Vibe coding raises productivity by lowering the cost of using and building on existing code, but it also weakens the user engagement through w",
+      "best_rank": 5,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/insitecms_gary-bernhardt-is-a-creator-and-destroyer-activity-7330177915285876738-0FLN",
+      "title": "Gary Bernhardt is a creator and destroyer of software compelled to understand both sides of heated software debates and believes developers will still be needed to code software, even with the AI era\u2026 | Julien Seux",
+      "domain": "linkedin.com",
+      "snippet": "Agree & Join LinkedIn\n\nBy clicking Continue to join or sign in, you agree to LinkedIn\u2019s User Agreement, Privacy Policy, and Cookie Policy.\n\n# Julien Seux\u2019s Post\n\nView profile for Julien Seux\n\nCCO @ YUNGO \u27a1\ufe0f Network Design | FTTH | Energy | BIM\n\nGary Bernhardt is a creator and destroyer of software compelled to understand both sides of heated software debates and believes developers will still be needed to code software, even with the AI era \ud83d\udca1\n\ud835\udde9\ud835\uddf6\ud835\uddfa \ud835\uddee\ud835\uddfb\ud835\uddf1 \ud835\uddd8\ud835\uddfa\ud835\uddee\ud835\uddf0\ud835\ude00; Python and Ruby; Git and Mercurial. He runs Destroy All Software, which publishes advanced screen casts for serious developers covering Unix, Ruby, OO design, and TDD.\n\ntext\n\nTo view or add a comment, sign in\n\n8,608 followers\n\n## More from this author\n\n### Network Design by YUNGO s.r.o [...] ### Network Design by YUNGO s.r.o\n\n### How to use Augmented Reality to boost your print and marketing campaigns ?\n\n### Crisis is a time of opport",
+      "best_rank": 5,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=29672108",
+      "title": "Kernighan's law is fun. *Debugging is twice as hard as writing the code in the f... | Hacker News",
+      "domain": "news.ycombinator.com",
+      "snippet": "|  |  |  |\n --- \n|  | Hacker Newsnew | past | comments | <ask> | <show> | <jobs> | <submit> | login |\n\n|  |  |  |\n --- \n|  |  | onion2k on Dec 24, 2021  | parent | context | favorite | on: Best practices for writing code comments   Kernighan's law is fun. Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it. If effort is linear then, by definition, you should never put more than 50% brainpower in to your code. I'm not sure I want to increase the effort I put in though. |\n\nDebugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it. [...] | |  |  |  |  ---  |  |  | onion2k on Dec 24, 2021  | parent | context | favorite | on: Best practices for writin",
+      "best_rank": 5,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://www.destroyallsoftware.com",
+      "title": "Destroy All Software",
+      "domain": "destroyallsoftware.com",
+      "snippet": "I'm Gary Bernhardt. You know me from Wat and, with luck, from Boundaries or The Birth & Death of JavaScript.\n\nThese screencasts are the ones that I wish I'd had for myself: dense, brief, concrete demonstrations of topics that we usually only talk about in the abstract.",
+      "best_rank": 6,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://keyholesoftware.com/vibe-coding-trends-2026",
+      "title": "Vibe Coding Trends 2026: Adoption, Productivity, and Code Quality Data | Keyhole Software",
+      "domain": "keyholesoftware.com",
+      "snippet": "### In Practice\n\nWhat we see consistently is this: vibe coding is not inherently the problem. It is highly effective for rapid prototyping, greenfield development, and accelerating well-defined tasks.\n\nThe breakdown happens when those same patterns are applied directly to enterprise systems without the architectural context, review processes, and governance required for production environments.\n\nAcross our client engagements, we see this gap play out in a consistent way. Teams adopt vibe coding tools, productivity goes up on isolated tasks, and leadership assumes the gains are universal. Then defect rates climb, security reviews surface patterns that were not there before, and sprint capacity starts going to bug fixes instead of new features. [...] | AI Category | Description |\n --- |\n| Vibe Coding | Prompt-driven, minimally governed, best for prototyping. |\n| AI-Accelerated Development ",
+      "best_rank": 6,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://www.s11a.com/articles/llms-have-to-deal-with-kernighans",
+      "title": "Even LLMs have to Deal With Kernighan's Law | Sai Nimmagadda - Full-Stack Engineer",
+      "domain": "s11a.com",
+      "snippet": "# Even LLMs have to Deal With Kernighan's Law\n\nKernighan's Law has a new victim: frontier models.\n\nEveryone knows that debugging is twice as hard as writing a program in the first place. So if you\u2019re as clever as you can be when you write it, how will you ever debug it?\n\nBrian Kernighan, 1974\n\nThis quote popped up in my feed recently, and it made me think about my latest hot take on frontier models:\n\nNo matter how smart a model is, it will eventually build systems it can no longer understand or maintain if you let it.\n\nI've been exploring autonomous delivery systems in a few side projects. This past month, Fable 5 finally outbuilt itself and flailed for a week. Fable 5.1 seems like it will fix the immediate problem, but who knows how long it will be able to maintain the system it inherits. [...] The rate of complexity creation is outpacing the rate at which models improve at understandin",
+      "best_rank": 6,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://ieeexplore.ieee.org/document/11430768",
+      "title": "Vibe Coding: An AI-Augmented Flow Paradigm for Software Development | IEEE Conference Publication | IEEE Xplore",
+      "domain": "ieeexplore.ieee.org",
+      "snippet": "### I. Background and Motivation\n\nOver the past decade, low-code and no-code platforms\u2014what we call Vibe Coding\u2014have grown rapidly as enterprises look for faster ways to build digital solutions. These tools make it possible for \"citizen developers\"\u2014business experts with little or no programming experience\u2014to create applications using visual interfaces and pre-built components. Platforms such as Microsoft PowerApps, Mendix, OutSystems, Bubble, and Salesforce Lightning have been adopted widely across industries ranging from banking to healthcare \\.",
+      "best_rank": 7,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://medium.com/modern-business/kernighans-law-and-product-design-d14a6c2c4a98",
+      "title": "Kernighan's Law and Product Design | by David C. Wyld | Modern Business",
+      "domain": "medium.com",
+      "snippet": "Kernighan's Law states that debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as",
+      "best_rank": 7,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://podcasts.apple.com/us/podcast/269-things-are-knowable-gary-bernhardt/id935763119?i=1000498947187",
+      "title": "269: Things are Knowable (Gary\u2026 - The Bike Shed - Apple Podcasts",
+      "domain": "podcasts.apple.com",
+      "snippet": "# 269: Things are Knowable (Gary Bernhardt)\n\nSteph's taking a quick break this week, but while she's away, Chris is joined by special guest Gary Bernhardt. Gary is the creator of Destroy All Software screencasts as well as his more recent venture, Execute Program. Between Execute Program, his screencasts, conference talks, and more Gary has consistently provided some of the highest quality and most impactful educational content around building great software and has been a huge inspiration to the hosts of this show. [...] In the episode, Chris and Gary discuss Gary's recent work with TypeScript and how it compares with Gary's focus on testing, they revisit some of Gary's ideas around software architecture and how they map to his current work, Gary's thoughts around the value of knowing our tools deeply, and the trade-offs between careful upfront design and shipping early and often.\n\nThis",
+      "best_rank": 7,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://www.reddit.com/r/programming/comments/f5adfa/kernighans_law_debugging_is_twice_as_hard_as",
+      "title": "Kernighan's Law - Debugging is twice as hard as writing the code in the first ...",
+      "domain": "reddit.com",
+      "snippet": "Kernighan's Law makes the argument that simple code is to be preferred over complex code, because debugging any issues that arise in complex",
+      "best_rank": 8,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://www.trendmicro.com/en_us/research/26/c/the-real-risk-of-vibecoding.html",
+      "title": "The Real Risk of Vibecoding | Trend Micro (US)",
+      "domain": "trendmicro.com",
+      "snippet": "But here\u2019s the uncomfortable truth:\n\nVibecoding doesn\u2019t just accelerate development, it accelerates risk.\n\nNot because AI is \u201cbad at coding\u201d or is the villain here, but because vibe coding changes how software gets built, reviewed, and owned. By vibecoding, I mean workflows where developers, or AI agents acting on their behalf, generate meaningful, production\u2011bound code from natural\u2011language prompts, often with limited line\u2011by\u2011line scrutiny. This is different from simple autocomplete or standard IDE assistance. And that shift has real security consequences.\n\nSpeed without understanding\n\nTraditional development has built-in friction. You write code. You review it. Someone else reviews it. You test it. You argue about it. Only then does it ship.\n\nVibecoding collapses that process. [...] Artificial Intelligence (AI)\n\n# The Real Risk of Vibecoding\n\nThis blog looks at how AI\u2011driven vibecoding",
+      "best_rank": 8,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://x.com/garybernhardt",
+      "title": "Gary Bernhardt (@garybernhardt) / X",
+      "domain": "x.com",
+      "snippet": "Execute Program (learn programming tools quickly); Destroy All Software (dense programming screencasts); formerly Deconstruct conference.",
+      "best_rank": 8,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://in.pinterest.com/pin/kernighans-law--670121619556684636",
+      "title": "Kernighan's law | Javascript code for morgan's law, Programmer facts quotes, Coding terms explained",
+      "domain": "in.pinterest.com",
+      "snippet": "a tweet with the caption that reads,'kennighans law debugging is twice as hard as writing the code in the first place\n\n# Kernighan's law\n\nshunyak_\n\n## Comments\n\n## More about this Pin\n\n### Board containing this Pin\n\nSelected board cover image\n\n### Related interests",
+      "best_rank": 9,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://medium.com/@addyosmani/vibe-coding-is-not-the-same-as-ai-assisted-engineering-3f81088d5b98",
+      "title": "Vibe coding is not the same as AI-Assisted engineering.",
+      "domain": "medium.com",
+      "snippet": "Several CTOs in the FinalRound survey acknowledged that they don\u2019t \u201ccondemn vibe coding entirely\u201d. Instead, they compartmentalize its use to get the best of both worlds. Matt Cumming, founder at LittleHelp, shared that he can _\u201ccreate and deploy a functional micro-SaaS web app in a day with no issues, which is insane.\u201d_ Over a weekend, he took an idea from thought to a live product by leveraging AI for the heavy lifting. This kind of speed is unprecedented \u2014 essentially compressing what might be a 2\u20133 week MVP build into 48 hours. For hackathons, demos, internal tools, and validating product-market fit quickly, vibe coding can be a game-changer. It allows small teams (or even solo devs) to punch far above their weight in terms of feature output. [...] Sitemap\n\nOpen in app\n\nSign up\n\nSign in\n\n, essentially forgetting the code exists. It involves accepting AI suggestions without deep review",
+      "best_rank": 9,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://vinitkumar.me/coding-from-scratch",
+      "title": "Leveling Up With Gary Bernhardt's Destroyallsoftware Series | Vinit Kumar",
+      "domain": "vinitkumar.me",
+      "snippet": "Vinit Kumar\n\n# Leveling Up With Gary Bernhardt's Destroyallsoftware Series\n\nThis blog recounts the author's immersive learning experience with Gary Bernhardt's destroyallsoftware series, focusing on the malloc-from-scratch project. The author established a weekly routine to delve into various projects from the from-scratch repository, highlighting key insights gained such as a deepened understanding of memory allocation, improved debugging skills, and appreciation for software design principles. The post emphasizes the transformative impact of the series on the author's coding confidence and recommends Gary's resource for learners at all levels. The conclusion expresses the author's enthusiasm to continue exploring diverse programming concepts through this educational series. [...] ### Gary Bernhardt and His destroyallsoftware Series:\n\nGary Bernhardt is a renowned programmer and educator",
+      "best_rank": 9,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://deprogrammaticaipsum.com/gary-bernhardt",
+      "title": "Gary Bernhardt - De Programmatica Ipsum",
+      "domain": "deprogrammaticaipsum.com",
+      "snippet": "Let us start by some quick pointers: his website is literally titled \u201cDestroy All Software.\u201d But I would not say that he is destroying it, but",
+      "best_rank": 10,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://en.wikiquote.org/wiki/Brian_Kernighan",
+      "title": "Brian Kernighan - Wikiquote",
+      "domain": "en.wikiquote.org",
+      "snippet": "Everyone knows that debugging is twice as hard as writing a program in the first place. So if you're as clever as you can be when you write it, how will you ever debug it?\n  + \"The Elements of Programming Style\", 2nd edition, chapter 2.\n\n Do what you think is interesting, do something that you think is fun and worthwhile, because otherwise you won't do it well anyway.\n  + An Interview with Brian Kernighan from the PC Report Romania. [...] Appearance\n\nFrom Wikiquote, the free quote compendium\n\n is a computer scientist who worked at the Bell Labs and contributed to the design of the pioneering AWK and AMPL programming languages. He is most well-known for his co-authorship, with Dennis Ritchie, of the first book on the C programming language.\n\n## Quotes\n\n[edit]\n\n Controlling complexity is the essence of computer programming.\n  + Software Tools (1976), p. 319 (with P. J. Plauger).\n\n The most",
+      "best_rank": 10,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://newsletter.pragmaticengineer.com/p/vibe-coding-as-a-software-engineer",
+      "title": "Vibe Coding as a software engineer",
+      "domain": "newsletter.pragmaticengineer.com",
+      "snippet": "1. What is vibe coding? There\u2019s a blurry line between \u201cletting the AI rip\u201d (vibe coding), versus paying attention and correcting it, which could be called AI-assisted coding. This is because as engineers, we can understand outputted code \u2013 if we choose.\n2. Vibe coding tools. A collection of tools frequently mentioned by developers. GitHub Copilot is often cited, while Claude Code is getting lots of love, and ChatGPT is still used a lot.\n3. Use cases. Prototyping is the most common, but brainstorming, and building better dev tools are also useful.\n4. Vibe coding examples. An experienced iOS dev \u201cvibe coding\u201d an app in 3 hours, and a product manager who got stuck on vibe coding, and became more hands-on in order to ship a neat app. [...] > \u201cThere's a new kind of coding I call \"vibe coding\", where you fully give in to the vibes, embrace exponentials, and forget that the code even exists. It",
+      "best_rank": 10,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://www.goodreads.com/author/quotes/153350.Brian_W_Kernighan",
+      "title": "Brian W. Kernighan Quotes (Author of The C Programming Language)",
+      "domain": "goodreads.com",
+      "snippet": ",\n\n Sign In\n Join\n\nSign up\n\nView profile\n\n Profile\n Friends\n Groups\n Discussions\n Comments\n Reading Challenge\n Kindle Notes & Highlights\n Quotes\n Favorite genres\n Friends\u2019 recommendations\n Account settings\n Help\n Sign out\n\nGoodreads helps you follow your favorite authors. Be the first to learn about new releases!\n\nStart by following Brian W. Kernighan.\n\nFollow Author\n\n# Brian W. Kernighan Brian W. Kernighan > Quotes\n\n  (?)\n\nQuotes are added by the Goodreads community and are not verified by Goodreads. (Learn more)\n\nShowing 1-11 of 11 \n\n\u201cEveryone knows that debugging is twice as hard as writing a program in the first place. So if you're as clever as you can be when you write it, how will you ever debug it?\u201d   \n \u2015  Brian Kernighan\n\n66 likes\n\nLike [...] 66 likes\n\nLike\n\n\u201cDon\u2019t comment bad code\u2014rewrite it.\u201d   \n \u2015  Brian W. Kernighan,   The Elements of Programming Style\n\ntags: software-craftma",
+      "best_rank": 11,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://www.reddit.com/r/programming/comments/4wlew8/gary_bernhardt_is_coming_back_to_destroy_all",
+      "title": "Gary Bernhardt is coming back to Destroy All Software after 3 years ...",
+      "domain": "reddit.com",
+      "snippet": "Gary Bernhardt is coming back to Destroy All Software after 3 years with an all-new series on computation! destroyallsoftware.com. Open. Upvote",
+      "best_rank": 11,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://zapier.com/blog/best-vibe-coding-tools",
+      "title": "The 6 Best Vibe Coding Tools in 2026 | Zapier",
+      "domain": "zapier.com",
+      "snippet": "Additionally, be sure to check out these vibe coding best practices: this will save you a lot of time if you're serious about vibing an app out to the market. And if you don't believe you can actually build apps and tools with vibe coding, check out Maddy Osman's portfolio or this list of real vibe coding examples for some proof and inspiration.\n\n## What's next for vibe coding tools?\n\nNo-code was the first movement to lower the entry bar for building software, collapsing at least six months of coding into a month of visual development. Vibe coding collapsed it even further: you can get a simple prototype ready in a day and, depending on complexity and your experience, launch it at the end of the week. Speed is the name of the game. [...] That's what vibe coding is all about: as coined by Andrej Karpathy, you build an app using natural language, and forget that the code is even there. Whi",
+      "best_rank": 11,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://lobste.rs/domains/destroyallsoftware.com",
+      "title": "destroyallsoftware.com | Lobsters",
+      "domain": "lobste.rs",
+      "snippet": "# Lobsters\")\n\ndestroyallsoftware.com:\n30 stories from\n20 submitters\n\n## Network protocols for anyone who knows a programming language\n\n## How and Why to Avoid Nil\n\n## The Birth & Death of JavaScript\n\n## The Birth & Death of JavaScript\n\n## The Wat talk (2012)\n\n## Ideology (2015)\n\n## Destroy All Software offers free subscription to those who can't afford one\n\n## Functional Core, Imperative Shell (2012)\n\n## A Case Study in Not Being A Jerk in Open Source\n\n## Destroy All Software Free Until April 10\n\n## Ideology - A talk by Gary Bernhardt from Strange Loop 2015\n\n## Malloc From Scratch (Gary Bernhardt)\n\n## HTTP Server From Scratch by Gary Bernhardt\n\n## Shell From Scratch by Gary Bernhardt\n\n## Wat?\n\n## Text Editor From Scratch by Gary Bernhardt\n\n## Data Compressor From Scratch by Gary Bernhardt [...] ## Data Compressor From Scratch by Gary Bernhardt\n\n## Software Structure\n\n## Network protocols",
+      "best_rank": 12,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://motleybytes.com/w/Brian_Kernighan_quotes",
+      "title": "Brian Kernighan quotes - Motley Bytes Wiki",
+      "domain": "motleybytes.com",
+      "snippet": "# Brian Kernighan quotes\n\nBrian Wilson Kernighan. (1942 - ). Canadian computer scientist and C expert.\n\n## Contents\n\n## Debugging Harder\n\n## Navigation menu\n\n### Personal tools\n\n### Namespaces\n\n### Variants\n\n### Views\n\n### More\n\n### Search\n\n### Navigation\n\n### Motley Bytes\n\n### System\n\n### Tools\n\nPowered by MediaWiki\nPowered by Semantic MediaWiki",
+      "best_rank": 12,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://www.quora.com/What-exactly-is-Vibe-Coding-and-is-it-actually-a-viable-way-to-build-software-in-2026-or-just-a-buzzword",
+      "title": "What exactly is 'Vibe Coding,' and is it actually a viable way to build ...",
+      "domain": "quora.com",
+      "snippet": "Vibe Coding is a way of using AI to write code. In 2026, it's a good way to build \u201cdemo-quality\u201d software, but \u201cproduction ready\u201d code. In",
+      "best_rank": 12,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://davepeck.org/2012/02/23/destroy-all-software-screencasts",
+      "title": "Destroy All Software Screencasts | Dave Peck",
+      "domain": "davepeck.org",
+      "snippet": "Enter Gary Bernhardt's excellent Destroy All Software Screencasts. For $9/month, I get a wealth of deep thinking about the art of software development",
+      "best_rank": 13,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Brian_Kernighan",
+      "title": "Brian Kernighan - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "snippet": "He has said that if stranded on an island with only one programming language it would have to be C.\n\nKernighan coined the term \"Unix\" and helped popularize Thompson's Unix philosophy. Kernighan is also known for coining the expression \"What You See Is All You Get\" (WYSIAYG), which is a sarcastic variant of the original \"What You See Is What You Get\" (WYSIWYG). Kernighan's term is used to indicate that WYSIWYG systems might throw away information in a document that could be useful in other contexts. [...] In collaboration with Shen Lin\") he devised well-known heuristics for two NP-complete optimization problems: graph partitioning and the travelling salesman problem. In a display of authorial equity, the former is usually called the Kernighan\u2013Lin algorithm, while the latter is known as the Lin\u2013Kernighan heuristic.\n\nKernighan has been a professor of computer science at Princeton University",
+      "best_rank": 13,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://www.reddit.com/r/vibecoding/comments/1rrqsxr/is_vibe_coding_actually_going_to_change_software",
+      "title": "Is \u201cvibe coding\u201d actually going to change software development?",
+      "domain": "reddit.com",
+      "snippet": "Vibe coding is real, It is not the death of coding. It is a shift from manually writing every line to steering, constraining, and validating",
+      "best_rank": 13,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://github.com/garybernhardt/destroy-all-software-extras",
+      "title": "GitHub - garybernhardt/destroy-all-software-extras: Extra material for Destroy All Software Screencasts \u00b7 GitHub",
+      "domain": "github.com",
+      "snippet": "## Latest commit\n\n## History\n\n## Folders and files\n\n| Name | | Name | Last commit message | Last commit date |\n ---  --- \n| das-0010-fast-tests-with-and-without-rails | | das-0010-fast-tests-with-and-without-rails |  |  |\n| das-0026-controller-refactoring-demo-part-2 | | das-0026-controller-refactoring-demo-part-2 |  |  |\n| das-0030-some-vim-tips | | das-0030-some-vim-tips |  |  |\n| das-0070-time-to-first-request | | das-0070-time-to-first-request |  |  |\n| das-0094-computing-by-constructing | | das-0094-computing-by-constructing |  |  |\n| das-0095-power-of-lambda-calculus | | das-0095-power-of-lambda-calculus |  |  |\n| das-0102-data-compressor-from-scratch | | das-0102-data-compressor-from-scratch |  |  |\n| View all files | | |\n\n## About [...] ## Navigation Menu\n\n## Repository navigation\n\ngarybernhardt\n\n## About\n\nExtra material for Destroy All Software Screencasts\n\n### Stars\n\n### Watche",
+      "best_rank": 14,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://www.quora.com/Is-vibe-coding-the-future-Would-it-dominate-after-2026",
+      "title": "Is vibe coding the future? Would it dominate after 2026? - Quora",
+      "domain": "quora.com",
+      "snippet": "Vibe coding isn't programming, it's verbal software development based on probability. By mathematics, you never get 100% correct solutions for",
+      "best_rank": 14,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=sMllOlxVgD0",
+      "title": "Brian Kernighan: Inside Bell Labs, The Best Programmer, Why C Won",
+      "domain": "youtube.com",
+      "snippet": "[36:09] if you have any advice on how to communicate technical work but in such a clear way.\n[36:17] Part of it is probably just putting yourself to some extent into the other person's shoes. They don't know anything about what you're talking about. So how\n[36:24] can you explain it with the right combination of metaphors and examples and everything else that gets it across to them?\n[36:34] And part of that, of course, it's nice to have feedback. So it's easier to do that if you're in a teaching kind of setting where you can see whether they're getting you or not. And if\n[36:42] they're not, you can adapt. It's harder when you're doing a film because you you know the audience is later if at all. Uh [...] [1:16:43] And uh I don't think anywhere does.\n[1:16:47] In the world you describe, which is today's world, the models are not perfect. There's a lot of subtleties where they get things w",
+      "best_rank": 14,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://www.developing.dev/p/e072-brian-kernighan",
+      "title": "Brian Kernighan: Inside Bell Labs, The Best Programmer, Why C Won",
+      "domain": "developing.dev",
+      "snippet": "[37:47] The idea of pipes, where I can take the output of this program into the input of this program and maybe string several together. And I had a standard demo of that, which was looking for spelling mistakes in a document. Because what you could do is, here\u2019s a document. So what we did, collect the words in the document, get \u2018em into lowercase, whatever, sort them neatly, and then compare them to another document, which is a dictionary. [...] Brian:\n\n[36:17] Part of it is probably just putting yourself, to some extent, into the other person\u2019s shoes. They don\u2019t know anything about what you\u2019re talking about, so how can you explain it with the right combination of metaphors and examples and everything else that gets it across to them? And part of that, of course, it\u2019s nice to have feedback. So it\u2019s easier to do that if you\u2019re in a teaching kind of setting where you can see whether they\u2019",
+      "best_rank": 15,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://kevinlondon.com/2018/05/02/programmer-resources",
+      "title": "Programmer Resources | Kevin London",
+      "domain": "kevinlondon.com",
+      "snippet": "Destroy All Software: Gary Bernhardt's screencast series for working professionals. When I watched through the first season, it changed how I",
+      "best_rank": 15,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://www.zite.com/blog/best-vibe-coding-tools",
+      "title": "8 Best Vibe Coding Tools in 2026: Tested and Ranked",
+      "domain": "zite.com",
+      "snippet": "Yes, non-technical people can build real apps using vibe coding tools. Platforms like Zite, Lovable, and Replit let you create apps by describing your needs in plain English.\n\n### Do vibe coding tools work for production apps or just prototypes?\n\nSome vibe coding tools, such as Zite, Base44, and FlutterFlow, are built for production apps with strong security and infrastructure. Others, like Lovable and Bolt focus on prototypes and may require additional work before they are ready for real business use.\n\n### How much do vibe coding tools cost compared to hiring developers?\n\nVibe coding tools cost much less than hiring developers, with plans starting from $19 to $50 per month, while hiring a skilled developer often costs $75\u2013$150 per hour or more, depending on expertise and location. [...] If your priority is launching a working prototype fast and validating an idea in hours, Lovable or Bo",
+      "best_rank": 15,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://www.amacad.org/person/brian-w-kernighan",
+      "title": "Brian W. Kernighan",
+      "domain": "amacad.org",
+      "snippet": "Members\n   News\n\n, taught millions of people worldwide how to write elegant, efficient C programs. It played a major role in making C the world's dominant systems programming language. His little languages, _ampl, awk, eqn, pic_, and _ratfor_, are widely used for optimization, text processing, typesetting, and scientific computing. The Lin-Kernighan algorithm is the best-known heuristic for solving the traveling salesman problem.\n\nLast Updated\n\nNov 2026\n\nTo member directory\n\n[](\n\n136 Irving Street  \n Cambridge, MA 02138\n\n617-576-5000\n\n#### VEHICLE ENTRANCE\n\n200 Beacon Street  \n Somerville, MA 02143\n\n## Main navigation\n\n   Our Work\n   Members\n   News\n   Events\n   Get Involved\n   About\n\n## Footer\n\n   Daedalus\n   Login\n   Archives\n   Give\n   Careers\n   Contact\n   Private Events [...] Skip to main content\n\n## Utility navigation\n\n   D\u00e6dalus\n   Archives\n   Amacad Podcast\n   Give\n   Login\n\n## M",
+      "best_rank": 16,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=26850630",
+      "title": "Wat (2012) [video] | Hacker News",
+      "domain": "news.ycombinator.com",
+      "snippet": "| |  |  |  |  ---  |  |  | [Wat (2012) [video]]( (destroyallsoftware.com) | |  | | 147 points by mikasjp on April 18, 2021  | hide | past | favorite | 28 comments | |  | |  |     |  |  |  |  |  ---  --- | | |  |  |  |  ---  |  |  | sph on April 18, 2021  | next (javascript:void(0))   WAT is classic and very funny, but I recommend all software engineers to watch all of Gary Bernhardt's talks on his website:  His talk about \"Boundaries\" taught me one of the most illuminating concepts I've learned in my career, about separation of concerns, functional core & imperative shell, unit testing, etc., and radically changed the way I write code - the talk uses Ruby as an example, but can be applicable to any language under the sun. In fact, watch all five of them, they all reach this outstanding [...] Discussed back then:  (98 comments)\n\n|  |  |  |\n --- \n|  |  | ksec on April 18, 2021  | prev | ne",
+      "best_rank": 16,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5469367",
+      "title": "Vibe Coding and AI-Led Conversational Programming - SSRN",
+      "domain": "papers.ssrn.com",
+      "snippet": "Findings reveal that vibe coding improves efficiency by up to 27% compared with traditional coding but raises concerns regarding maintainability",
+      "best_rank": 16,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://www.cs.princeton.edu/~bwk",
+      "title": "Brian Kernighan's Home Page",
+      "domain": "cs.princeton.edu",
+      "snippet": "|  | Millions, Billions, Zillions: Defending Yourself in a World of Too Many Numbers. With examples drawn from a rich variety of sources, including journalism, advertising, and politics, the book demonstrates how numbers can mislead and misrepresent. In chapters covering big numbers, units, dimensions, and more, it lays bare everything from deceptive graphs to speciously precise numbers, and shows how anyone -- using a few basic ideas and lots of shortcuts -- can easily learn to recognize common mistakes, determine whether numbers are credible, and make their own sensible estimates when needed. An essential survival guide for a world drowning in big -- and often bad -- data. Published by Princeton University Press in November, 2018. Available at Amazon. Italian translation by Giuseppe [...] |  | Understanding the Digital World: What You Need to Know about Computers, the Internet, Privacy",
+      "best_rank": 17,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://www.reddit.com/r/cscareerquestions/comments/1mgnkbx/trends_in_the_industry_part_1_the_pushback_on",
+      "title": "Trends in the industry - part 1: The pushback on vibe coding - Reddit",
+      "domain": "reddit.com",
+      "snippet": "Analysis of trends in software development. Best practices for coding ... Is vibe coding actually the future of development, or just the new NFT",
+      "best_rank": 17,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://tommcfarlin.com/gary-bernhardt-wat",
+      "title": "Gary Bernhardt Wat - Tom McFarlin | Tom McFarlin",
+      "domain": "tommcfarlin.com",
+      "snippet": "Anyway, to make sure credit is given where credit is due:\n\nThe sarcasm in this talk does not represent anyone\u2019s actual opinion. For more serious talks on developing software, be sure to check out Destroy All Software Talks.\n\nEnjoy!\n\nResources\n\n##### Previous post\n\n##### Next post\n\n### Leave a Reply Cancel reply\n\nYou must be logged in to post a comment.\n\nThis site uses Akismet to reduce spam. Learn how your comment data is processed.\n\n[](\n\nKinsta offers premium managed WordPress hosting for everyone, small or large. Powered by Google Platform and strengthened by Cloudflare, they take performance to the next level. All hosting plans include 24/7/365 support from their team of WordPress engineers. Get started with a free migration today.\n\n### Current Projects\n\nApps\n\nExtensions\n\nPlugins [...] Software Engineering in Web Development, Backend Services, and More\n\n# \u201cWat\u201d By @GaryBernhardt\n\nI us",
+      "best_rank": 17,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://www.cs.princeton.edu/people/profile/bwk",
+      "title": "Brian Kernighan",
+      "domain": "cs.princeton.edu",
+      "snippet": "CS GUIDE\n\n# Brian Kernighan\n\nWilliam O. Baker \\39 Professor in Computer Science\n\n##### Contact\n\n311 Computer Science\n\nbwk@cs.princeton.edu\n\n(609) 258-2089\n\nPh.D., Princeton University, 1969\n\nBrian Kernighan\n\nHomepage\n\n### Research Areas\n\n Programming Languages & Compilers\n Security & Privacy\n Law & Public Policy\n\n### Short Bio [...] ### Short Bio\n\nBrian W. Kernighan is the the William O. Baker \\39 Professor in Computer Science. He earned his doctoral degree in electrical engineering from Princeton in 1969 and joined the department in 2000. Before returning to Princeton, he worked for 30 years at the Computing Science Research Center of Bell Laboratories, where he was head of the Computing Structures Research Department from 1981 to 2000.  Professor Kernighan was a member of the editorial board for Software\u2015Practice & Experience, 1990-2009, and has been the adviser for the Addison-Wesley ",
+      "best_rank": 18,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://www.executeprogram.com/why-ep",
+      "title": "Why EP? - Execute Program",
+      "domain": "executeprogram.com",
+      "snippet": "I've shipped commercial software systems since 2003 using JavaScript, TypeScript, C, C++, Python, and Ruby. Watch me program in this Destroy All Software",
+      "best_rank": 18,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://www.reddit.com/r/OutOfTheLoop/comments/1jfwxxw/whats_up_with_vibe_coding",
+      "title": "What's up with \"vibe coding\"? : r/OutOfTheLoop",
+      "domain": "reddit.com",
+      "snippet": "I work professionally in software development and as a hobbyist developer, and have heard the term \"vibe coding\" being used, sometimes in a joke-y context",
+      "best_rank": 18,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://dogankurt.com/quotes.html",
+      "title": "Programming Quotes - Dogan Kurt",
+      "domain": "dogankurt.com",
+      "snippet": "Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not",
+      "best_rank": 19,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://jordaneldredge.com/birth-death-of-javascript",
+      "title": "Search",
+      "domain": "jordaneldredge.com",
+      "snippet": "From Gary\u2019s own description:\n\nThis science fiction / comedy / completely serious talk traces the history of JavaScript, and programming in general, from 1995 until 2035. It's not pro- or anti-JavaScript; the language's flaws are discussed frankly, but its ultimate impact on the industry is tremendously positive.\n\nYou may recognize Gary Bernhardt from his famous, and even more hilarious talk Wat. On a more technical note, I\u2019d also highly recommend his talk Boundaries. [...] # Jordan Eldredge\n\n# The Birth & Death of JavaScript\n\nthe-birth-and-death-of-javascript.poster-1ba16f04a5f465924efa59e8d8c223d90c529fd79151503ff52e38cf2ca8d6d1.png\n\nthe-birth-and-death-of-javascript.poster-1ba16f04a5f465924efa59e8d8c223d90c529fd79151503ff52e38cf2ca8d6d1.png\n\nThe Birth and Death of JavaScript is perhaps one of my favorite talks. It is equal parts hilarious and (increasingly) prophetic. In my mind it\u2019s t",
+      "best_rank": 19,
+      "query": "Gary Bernhardt Destroy All Software"
+    },
+    {
+      "url": "https://tavily.com/knowledge/company/d496zZkRXooc",
+      "title": "Vibe Group",
+      "domain": "tavily.com",
+      "snippet": "# Vibe Group\nID: d496zZkRXooc\nWebsite: www.vibegroup.com\nHeadquarters: Amsterdam, Noord-Holland, Netherlands\nLinkedIn: www.linkedin.com/company/vibe-group-global \u00b7 34,679 followers\nIndustry: Staffing and Recruiting\nCompany type: Privately Held\nFounded: 2011\nBusiness model: B2B\nSaaS: no\nSocial profiles: www.facebook.com/vibegroupnl, www.crunchbase.com/organization/vibe-1b13, www.instagram.com/vibegroupnederland, www.youtube.com/@vibegroup-global/videos\nEmail: info@vibegroup.nl, info@vibegroup.com, info@vibegroup.be\nPhone: +31 20 369 0538, +494087708032, +4921154691797\nDescription: Vibe Group is a tech staffing and consulting partner that connects highly skilled professionals to organizations. They create the future by creating specialized Tech staffing brands. [...] ## Headcount\n- Now: 494 \u00b7 +30 yearly (6.5%) \u00b7 +18 quarterly \u00b7 +12 monthly\n  - Western Europe: 374\n  - Northern Europe: 5\n  -",
+      "best_rank": 19,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://www.reddit.com/r/rust/comments/1n5h3gi/brian_kernighan_on_rust",
+      "title": "Brian Kernighan on Rust - Reddit",
+      "domain": "reddit.com",
+      "snippet": "Kernighan shared his thoughts on what he thinks of the world today \u2014 with its push away from C to more memory-safe programming languages, its",
+      "best_rank": 20,
+      "query": "Kernighan's Law debugging quote"
+    },
+    {
+      "url": "https://tavily.com/knowledge/company/n6VmnJKLkIJN",
+      "title": "Vibe.co",
+      "domain": "tavily.com",
+      "snippet": "# Vibe.co\nID: n6VmnJKLkIJN\nWebsite: www.vibe.co\nLegal name: Vibe Advertising Inc.\nHeadquarters: NYC, New York, United States\nLinkedIn: www.linkedin.com/company/vibedotco \u00b7 29,495 followers\nIndustry: Advertising Services\nIndustry codes: SIC 73, 738, NAICS 56, 561\nCompany type: Privately Held\nFounded: 2022\nBusiness model: B2B\nSaaS: yes\nSocial profiles: www.facebook.com/p/vibeco-100087504983744, www.twitter.com/vibedotco, www.crunchbase.com/organization/vibe-970b, www.youtube.com/channel/ucjwspagorvtysalm_mysk7g\nEmail: arthur@vibe.co\nDescription: Vibe is a streaming and connected TV advertising platform that offers audience targeting, audience optimization, measurement & reporting, integrations & API, and account-based marketing. [...] ## Products and services\nBusiness areas: Connected TV Advertising, Performance Marketing Software, Streaming Media Advertising\nProducts: Connected TV Adverti",
+      "best_rank": 20,
+      "query": "vibe coding software development trend"
+    },
+    {
+      "url": "https://us.pycon.org/2014/speaker/profile/441",
+      "title": "Gary Bernhardt | PyCon 2014 in Montr\u00e9al",
+      "domain": "us.pycon.org",
+      "snippet": "# \n\nGary Bernhardt\n\n# Gary Bernhardt\n\n## Presentations\n\n### The Birth & Death of JavaScript\n\nFriday\n1:55 p.m.\u20132:25 p.m.\nin\nRoom 517AB\n\n## SPONSORS\n\n### Diamond\n\nHeroku\nGoogle\nRackspace \nLinkedIn\n\n### Platinum\n\nCaktus Consulting Group\nFacebook\nNew Relic\nSurveyMonkey\nMicrosoft\nNewCars.com / Cars.com\nEventbrite\nHewlett Packard\nMedia Temple\n\n### Gold [...] ### Gold\n\nDisney Animation Studios\nedX\nBasho Technologies\nStratasan\nPythonAnywhere\nLex Machina\nAmerican Greetings\nPlaidCloud\nWingware\nExcella Consulting\nContinuum Analytics, Inc.\nWargaming.net\nSavoir-Faire Linux\nEnthought\nDow Jones\nLeapfrog Online\nStormpath\neNovance\nTwilio\niWeb\nOutbox\nRed Hat\nOpenShift\nCox Media Group\nLinode\nPyCon Australia\nFusionbox\nBox\nActiveState Software Inc\nGuidebook\nJetBrains\nDemonWare\nSauce Labs\nLincoln Loop\nAldryn\nMongoDB\nTwitter\nEsri\nSimple Energy\nHearsay Social\nOpenStack\nTind Technologies\nLightSpeed \nHulu\nStripe\n",
+      "best_rank": 20,
+      "query": "Gary Bernhardt Destroy All Software"
+    }
+  ]
+}
