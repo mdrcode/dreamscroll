@@ -424,6 +424,10 @@ and closer to the exact cover.
 letter, Lapham, Monticello libraries, and Encyclopedia Virginia; Tavily had the NH Center letter,
 Constitution Center, and YouTube. Parallel was better on the primary source and reading life.
 
+**Capture 798 — *The Hunt for Red October*: Parallel basic.** Parallel added USNI, National Interest,
+and FlickFilosopher; Tavily kept Rolling Stone and the trailer. Parallel was stronger on film
+criticism/naval context; Tavily on cast memory and primary footage.
+
 ---
 
 ## 5. Tool contracts
