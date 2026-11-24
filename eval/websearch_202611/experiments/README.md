@@ -107,6 +107,45 @@ Compare pairwise against `synthesis2` on the 19 audited captures, but label it a
 metric. Compare against `synthesis1` and the quality review on all 50. Freeze the prompt before any
 new-capture test.
 
+## Pending experiment — biography tie-breaker (v3.5)
+
+**Status:** proposed, not run. Motivated by capture **276** (Richard I. Cook), where Parallel's
+stack leaned into systems literature while Tavily kept Cook's career memoir. The tempting prompt
+change is to emphasize biography for lesser-known subjects; the risk is capture **169**, where a
+generic Tapiovaara biography must not displace the exact **Maija 30** lamp.
+
+**Hypothesis:** a biography rule helps lesser-known-person captures without reducing exact-object
+or primary-source preservation.
+
+Candidate rule, placed after the “Favor specificity…” bullet:
+
+> **Biographical context is a tie-breaker, not an override.** If the capture centers on a less
+> well-known person or creator, prefer a substantive profile, interview, obituary, or career
+> retrospective over a generic overview of the broader topic. Never let it displace the exact
+> object, primary work, or central paper. Skip it for widely known figures and incidental people.
+
+Candidate self-check line:
+
+> If the capture centers on a less well-known person, include one substantive biographical/context
+> card when available — unless it would displace the exact object.
+
+Wording notes:
+
+- Say “person or creator **featured in** the capture,” not “creator of the capture” (which reads as
+  the photographer/uploader).
+- “Less well-known” means the person is the main subject, not a passing mention.
+- This is subordinate to the existing exact-object, primary-source, one-overview, one-domain, and
+  no-opaque-cards rules.
+
+**A/B protocol:** copy the current prompt to a v3.5 candidate, change only this rule, and run N=3
+consensus at temperature 0 over the existing `inputs-basic/` pools. No new retrieval calls. Check
+276 (should gain a substantive Cook context card without dropping the canonical paper), 169 (must
+keep the Maija 30 lamp), 100, and 138, then the full 50. Compare against
+`runs/prompt-basic-v3-final/` on exact-object preservation and subjective usefulness.
+
+**Kill criteria:** any exact-object regression on 169 or comparable captures, no improvement on 276,
+or biography cards crowding out primary material. Record results here; do not tune on new captures.
+
 ## Hill-climb
 
 Change one rule at a time. Keep a changelog. Do not tune on new test captures. Results on the 50 are
