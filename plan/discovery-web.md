@@ -166,6 +166,20 @@ The 50-capture eval supports **basic as the default**:
 
 Evidence: [eval/websearch_202611/README.md](../eval/websearch_202611/README.md).
 
+### 4.5 Parallel measured (2026-11-23)
+
+Full 50-capture runs exist for Parallel `basic` and `advanced`:
+
+- 100 requests, 2,000 results, 0 search errors.
+- One request per capture: 3 illumination queries, 20 results, `max_chars_total=50000`,
+  `client_model=gemini-3.8-flash`.
+- Search cost: **$0.015/capture** for `basic`/`advanced`, vs **$0.024** for Tavily basic.
+- Pilot: `basic` preserved exact objects best; `advanced` won on research depth; `fast` was rejected
+  as the default because it collapsed the two-topic 538 capture to one facet.
+- Full subjective synthesis audit is still pending, so this is evidence, not a provider switch.
+
+Runs: [eval/websearch_202611/parallel/README.md](../eval/websearch_202611/parallel/README.md).
+
 ---
 
 ## 5. Tool contracts

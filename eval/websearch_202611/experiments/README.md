@@ -68,6 +68,17 @@ No writes to the capture folders.
 Use this directory for Parallel comparisons. `runs/` is gitignored, so the path and manifest are
 local; this section is the tracked pointer.
 
+## Canonical Parallel sets
+
+| mode | run directory | validation |
+| --- | --- | --- |
+| `basic` | `runs/prompt-parallel-basic-final/` | 50/50; `769` is pool-limited to 4 domains |
+| `advanced` | `runs/prompt-parallel-advanced-final/` | 50/50; five distinct domains |
+
+Both use one Parallel request per capture with the three illumination queries, `max_results=20`,
+`max_chars_total=50000`, `client_model=gemini-3.8-flash`, and the same synthesis prompt. Each
+directory has a `manifest.json` and 50 `capture-<id>.json` files. Raw runs are gitignored.
+
 ## Review pages
 
 Render v1→v2 pages with:
