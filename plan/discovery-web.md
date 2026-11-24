@@ -411,6 +411,10 @@ is the better card. Neutral overall, but the format issue is queued.
 Adrian Martin, Senses, AV Club); Tavily had Metrograph and Ferrara's own interview. Tavily was better
 on the director/primary voice; Parallel was better on criticism. Neither stack clearly wins.
 
+**Capture 795 — *The Umbrellas of Cherbourg*: Parallel basic.** Parallel got Film Comment,
+Rosenbaum, Reelstreets, and Criterion; Tavily had the exact Vimeo clip and Criterion. Parallel was
+better on Demy/colour/locations; Tavily was better on the exact scene.
+
 ---
 
 ## 5. Tool contracts
