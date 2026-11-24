@@ -419,6 +419,41 @@ better results for $0.05.
 
 ---
 
+## 10. Open idea — YouTube-specific search verb
+
+**Status:** Proposed; not designed, approved, or scheduled.
+
+Evidence from capture **100** (Cousteau / Conshelf II): the query set included
+`Jacques Cousteau World Without Sun documentary`. Tavily found the YouTube documentary. Parallel
+`basic` returned only the Film at Lincoln Center Blu-ray purchase page at rank 20; Parallel
+`advanced` returned neither the video nor a film page. That is a retrieval/ranking gap, not a prompt
+or query gap.
+
+Idea: when a capture clearly concerns a film, performance, demo, music video, lecture, or other
+audiovisual artifact, have the planner emit a dedicated video query and execute a
+**YouTube-specific search verb** instead of hoping a general web search ranks YouTube.
+
+Possible shapes:
+
+| shape | description | tradeoff |
+| --- | --- | --- |
+| `discovery_youtube_search(query, max_results)` | dedicated tool using the YouTube Data API or another video index | strongest video intent; new dependency, quota, auth |
+| source-filtered search | Tavily/Parallel with `include_domains: ["youtube.com"]` | no new provider; still inherits the provider's video ranking |
+| general search + video verifier | run normal search, then verify/select video results | cheapest; current approach just missed the video |
+
+Open questions:
+
+- Is YouTube search worth a separate tool, or is a domain-filtered provider call enough?
+- YouTube Data API quota/cost vs Tavily/Parallel domain filtering.
+- Do we need transcripts? If yes, that is a separate Extract/transcript step.
+- How does the planner decide audiovisual intent without over-triggering on every capture?
+- Verification: reject reaction videos, SEO aggregators, trailers when the capture is about the film
+  itself, and region-locked/unavailable videos.
+
+Do not add a YouTube API dependency or key without explicit approval.
+
+---
+
 ## Sources
 
 - Tavily, *Search API* and *Extract API*, accessed 2026-11-21.
