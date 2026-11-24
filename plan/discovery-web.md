@@ -349,10 +349,14 @@ AWM/Anzac archives but duplicated nma.gov.au and only had four domains; it warne
 was broader and more accessible. Parallel was better on archival depth; Tavily was better UX.
 Neither stack clearly wins.
 
-**Capture 770 — Gödel and empiricism: neutral.** Parallel had the stronger philosophical frame:
-Chaitin interview transcript, Edge, Prospect, and SEP. Tavily kept NDPR, arXiv, Marginalian, and
-Wikipedia. Only Tavily warned that Lev Dusseljee's cited paper was absent; Parallel did not. Source
-quality favored Parallel, honesty favored Tavily.
+**Capture 770 — Gödel and empiricism: Parallel basic, lean.** Parallel had the stronger philosophical
+frame: Chaitin interview transcript, Edge, Prospect, and SEP. Tavily kept NDPR, arXiv, Marginalian,
+and Wikipedia. Only Tavily warned that Lev Dusseljee's cited paper was absent; Parallel did not, but
+its Chaitin transcript supplies the primary anecdote. Source quality carries the lean to Parallel.
+
+**Capture 774 — *Rom* #48 cover: Parallel basic.** Parallel had GCD's exact #48 record, Bucky's issue
+review, ComicsAlliance history, and a reading order. Tavily was mostly fan blogs and Wikipedia.
+Parallel clearly won on the specific issue.
 
 ---
 
