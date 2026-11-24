@@ -331,8 +331,9 @@ advice and dropped Saveur/Wikipedia; Tavily kept the official guide and a video.
 better balanced no-dig stack, with creator, overview, and institutional context.
 
 **Capture 766 — Gary Bernhardt, Kernighan's Law / vibe coding: Tavily basic.** Both missed
-Bernhardt's specific post. Tavily warned and kept Destroy All Software; Parallel silently returned
-generic vibe-coding commentary and lost the author entirely. Clear Parallel model failure.
+Bernhardt's specific post. Tavily warned and selected Destroy All Software; Parallel returned
+Destroy All Software at candidate rank 20 but did not select it or warn. That is a selection/warning
+failure, not a retrieval miss; Tavily still wins on author context.
 
 ---
 
