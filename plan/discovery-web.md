@@ -318,9 +318,13 @@ Parallel had a playable ClassicReload copy plus Giant Bomb and a VCF forum threa
 card is a fan/developer blog about the game, **not** Kenneth Morse's own account — the post
 explicitly asks how to contact Morse. With that correction, neither stack has a clear edge.
 
-**Capture 758 — Schridde Motorola “House of the Future”: Tavily basic.** Parallel lost Flashbak's
-campaign image set and the Smithsonian/Googie context, replacing them with broader mid-century
-essays. That was a specificity failure on a specific illustration. Tavily was clearly better.
+**Capture 758 — Schridde Motorola “House of the Future”: neutral.** Tavily kept Flashbak's campaign
+image set and the Smithsonian/Googie context. Parallel substituted broader mid-century essays but
+still covered the visual culture. Tavily is more specific; Parallel is broader. No clear edge.
+
+**Capture 762 — Klossowski, *The Baphomet*: Parallel basic, slight.** Parallel traded Tavily's
+Artforum/Minerva art-theology frame for Publishers Weekly, Dalkey, and PhilPapers. That was a better
+literary/philosophical stack; Tavily was better on art. Parallel was slightly stronger for the novel.
 
 ---
 
