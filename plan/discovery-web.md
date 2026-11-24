@@ -270,6 +270,12 @@ shadedrelief 3D map; Tavily's primary was a maps.com product page. Both kept the
 Patterson/cartographic-method context, but Tavily lacked the actual map. Clear Parallel win on the
 object.
 
+**Capture 538 — Nietzsche / New Objectivity graphic: Tavily basic, narrow.** Both warned that the
+exact painting was unidentified. Tavily was more varied: a focused chapter of the primary text,
+Artforum's exhibition review, LACMA, a New Objectivity definition, and a Nietzsche overview.
+Parallel had the full text plus three art-context sources, but wasted a slot on a second copy of
+*Beyond Good and Evil* (Gutenberg + Neocities). Tavily was the cleaner stack.
+
 ---
 
 ## 5. Tool contracts
