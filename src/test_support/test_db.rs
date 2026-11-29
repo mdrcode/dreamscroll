@@ -53,6 +53,7 @@
 //! See `plan/testing.md` for why this beats `MockDatabase`, `sqlx::test`, and transaction-rollback.
 
 use std::sync::{LazyLock, Mutex};
+use std::time::Duration;
 
 use sea_orm::{
     ConnectOptions, ConnectionTrait, Database, DatabaseBackend, DatabaseConnection, Statement,
@@ -247,8 +248,23 @@ async fn reset(conn: &DatabaseConnection, slot: &Slot) -> anyhow::Result<()> {
     Ok(())
 }
 
+const TEST_DB_TIMEOUT: Duration = Duration::from_secs(2);
+
+fn test_connect_options(url: String) -> ConnectOptions {
+    let mut options = ConnectOptions::new(url);
+    options
+        .connect_timeout(TEST_DB_TIMEOUT)
+        .acquire_timeout(TEST_DB_TIMEOUT);
+    options
+}
+
 async fn connect_base(cfg: &config::Config) -> anyhow::Result<DatabaseConnection> {
-    Ok(Database::connect(database::make_url_from_config(cfg, None, false)).await?)
+    Ok(
+        Database::connect(test_connect_options(database::make_url_from_config(
+            cfg, None, false,
+        )))
+        .await?,
+    )
 }
 
 /// The version this schema was synced to, for [`reset`] to put back after a truncate.
@@ -296,10 +312,8 @@ async fn connect_with_schema(
     let url = database::make_url_from_config(cfg, Some(schema), false);
     // A pooled schema outlives the test that holds it, so keep its pool small: one connection is
     // what these tests use, and letting a hundred accumulate per schema would exhaust the server.
-    let options = ConnectOptions::new(url)
-        .max_connections(4)
-        .min_connections(1)
-        .to_owned();
+    let mut options = test_connect_options(url);
+    options.max_connections(4).min_connections(1);
     Ok(Database::connect(options).await?)
 }
 
