@@ -85,6 +85,9 @@ struct Slot {
 /// The schemas currently free for reuse. Grows to the peak number of concurrent tests.
 static POOLED: LazyLock<Mutex<Vec<Slot>>> = LazyLock::new(|| Mutex::new(Vec::new()));
 
+/// The result of the one database reachability check per test process.
+static DB_AVAILABLE: tokio::sync::OnceCell<bool> = tokio::sync::OnceCell::const_new();
+
 impl TestDb {
     /// A handle on the schema. The `TestDb` owns it: keep it alive for the whole test. Dropping it
     /// returns the schema to the pool, where another test may check it out and truncate it while
@@ -131,6 +134,10 @@ pub async fn test_db() -> Option<TestDb> {
         }
     };
 
+    if !database_available(&cfg).await {
+        return None;
+    }
+
     sweep_stale_schemas(&cfg).await;
 
     let reused = match POOLED.lock() {
@@ -167,7 +174,7 @@ pub async fn test_db() -> Option<TestDb> {
     let base = match connect_base(&cfg).await {
         Ok(base) => base,
         Err(err) => {
-            eprintln!("test_support::test_db: skipping DB test, no database: {err}");
+            report_no_database(&cfg, &err);
             return None;
         }
     };
@@ -249,6 +256,28 @@ async fn reset(conn: &DatabaseConnection, slot: &Slot) -> anyhow::Result<()> {
 }
 
 const TEST_DB_TIMEOUT: Duration = Duration::from_secs(2);
+
+fn report_no_database(cfg: &config::Config, err: &anyhow::Error) {
+    eprintln!(
+        "test_support::test_db: skipping DB tests, no database at {}: {err}\n\
+         hint: is Postgres running? try `docker compose up -d db`.",
+        database::make_url_from_config(cfg, None, true)
+    );
+}
+
+async fn database_available(cfg: &config::Config) -> bool {
+    *DB_AVAILABLE
+        .get_or_init(|| async {
+            match connect_base(cfg).await {
+                Ok(_) => true,
+                Err(err) => {
+                    report_no_database(cfg, &err);
+                    false
+                }
+            }
+        })
+        .await
+}
 
 fn test_connect_options(url: String) -> ConnectOptions {
     let mut options = ConnectOptions::new(url);
