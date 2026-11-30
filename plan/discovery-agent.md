@@ -72,6 +72,12 @@ more autonomy and more scope only after the ledger shows it deserves them.
   `BOMB.TXT`/archive, 199-advanced's listicle dedupe, 811-advanced's Zelda Wiki, and 790-advanced's
   Guardian gallery. Keep v4 canonical; test these follow-ups one at a time, starting with the
   substantive-stub guard on top of v5_min.
+- **Stub guard alone is not safe.** `v5_min` + the substantive-stub guard was 20/20 valid and
+  fixed 747's thin Giant Bomb/DOSGames cards, but the model then over-trusted Wikipedia: it reverted
+  811-advanced's Zelda Wiki to Wikipedia, lost 790-advanced's Guardian gallery, lost 306-basic's
+  Dartmouth text, and dropped 402-advanced's Evergreen/publishing context. Do not add the guard as
+  written; `v5_min` remains the best candidate. A reliable fix needs source-substance metadata or a
+  narrower, object-specific rule.
 - **v2 combined remains the evaluated reference for combined pools; the synthesis prompt is the
   canonical basic-only candidate.** It was validated on a 50-capture run with the old harness; that
   run set was local-only and was removed in the harness reset. Regenerate the baseline with
