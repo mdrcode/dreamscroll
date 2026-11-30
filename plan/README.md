@@ -52,9 +52,6 @@ rather than rewriting it; history is the point.
 
 | Doc | Scope |
 | --- | --- |
-| [discovery-runtime.md](archive/discovery-runtime.md) | Cloud Run/tasks vs Jobs vs Agent Runtime; archived after the runtime decision. |
-| [discovery-harness.md](archive/discovery-harness.md) | Rig vs ADK/Claude SDK/OpenAI SDK/PydanticAI/LangGraph; archived after the harness decision. |
-| [discovery-models.md](archive/discovery-models.md) | Stale 2026-11-21 model landscape; current routing lives in `discovery-agent.md`. |
 | [sse.md](archive/sse.md) | Authenticated SSE delivery: one stream per page, heartbeat, reconnect, catch-up. |
 | [task-status.md](archive/task-status.md) | Task framework: identity, queues, retry/exhaustion policy, run dimension, query API. |
 | [task-status-timing-progress-bar.md](archive/task-status-timing-progress-bar.md) | Persisted timing facts, update-in-place aggregates, estimated progress. |
