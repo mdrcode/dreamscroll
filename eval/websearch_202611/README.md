@@ -30,7 +30,7 @@ python3 eval/websearch_202611/run.py --out runs/baseline
 
 # Run a candidate prompt over the same pool.
 python3 eval/websearch_202611/run.py \
-  --prompt prompts/discovery_synthesis.md \
+  --prompt prompts/discovery_synthesis_v3.md \
   --pool eval/websearch_202611/inputs/tavily-basic \
   --out runs/candidate
 
@@ -38,7 +38,7 @@ python3 eval/websearch_202611/run.py \
 python3 eval/websearch_202611/compare.py runs/baseline runs/candidate --out review/candidate
 ```
 
-Defaults: `prompts/discovery_synthesis.md`, `inputs/tavily-basic`, `gemini-3.8-flash`, temperature
+Defaults: `prompts/discovery_synthesis_v3.md`, `inputs/tavily-basic`, `gemini-3.8-flash`, temperature
 `0`. `--capture-ids 276,169` targets a subset. `run.py --help` lists the rest.
 
 ## Contract

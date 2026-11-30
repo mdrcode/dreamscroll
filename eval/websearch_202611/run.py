@@ -20,7 +20,7 @@ from datetime import datetime, timezone
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-DEFAULT_PROMPT = ROOT / "prompts/discovery_synthesis.md"
+DEFAULT_PROMPT = ROOT / "prompts/discovery_synthesis_v3.md"
 DEFAULT_POOL = HERE / "inputs/tavily-basic"
 DEFAULT_MODEL = "gemini-3.8-flash"
 DEFAULT_PROJECT = "mdrcode"
