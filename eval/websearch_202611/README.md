@@ -46,8 +46,8 @@ python3 eval/websearch_202611/compare.py runs/baseline runs/candidate --out revi
 ```
 
 Defaults: `prompts/discovery_synthesis_v4.md`, `gemini-3.8-flash`, temperature `0`,
-`max-output-tokens 32768`. `--pool` is required. `--capture-ids 276,169` targets a subset.
-`run.py --help` lists the rest.
+`max-output-tokens 32768`, `--cards 5`. `--pool` is required. `--capture-ids 276,169` targets a
+subset. `--cards 10` pairs with `prompts/discovery_synthesis_v4_top10.md`.
 
 ## Contract
 
@@ -60,8 +60,8 @@ Defaults: `prompts/discovery_synthesis_v4.md`, `gemini-3.8-flash`, temperature `
 - **Model output is selection-only.** The model returns `link_id`, role, `why_this`, paywall flag,
   synthesis, and warnings. URL, title, and snippet are hydrated from the selected link. `capture_id`
   identifies the capture; `link_id` identifies a candidate within it.
-- **Structural validation only.** `run.py` checks exactly five cards, distinct domains, `link_id`s
-  from the pool, and paywall flags. Editorial rules remain a human review.
+- **Structural validation only.** `run.py` checks exactly `--cards` cards, distinct domains,
+  `link_id`s from the pool, and paywall flags. Editorial rules remain a human review.
 - **Every run is self-describing.** `manifest.json` records the prompt/pool hashes, git commit,
   model, temperature, requested/valid/invalid/failed captures, and timestamp.
 - **Outputs are disposable.** `runs/` and `review/` are gitignored; re-run instead of editing results.

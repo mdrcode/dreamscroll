@@ -85,11 +85,12 @@ def canonicalize_cards(result, payload):
     return result
 
 
-def validate(result, pool):
+def validate(result, pool, expected_cards):
     errors = []
     cards = result.get("cards")
-    if not isinstance(cards, list) or len(cards) != 5:
-        return [f"expected 5 cards, got {len(cards) if isinstance(cards, list) else type(cards)}"]
+    if not isinstance(cards, list) or len(cards) != expected_cards:
+        got = len(cards) if isinstance(cards, list) else type(cards)
+        return [f"expected {expected_cards} cards, got {got}"]
     by_id = {candidate["link_id"]: candidate for candidate in pool["candidates"]}
     domains = []
     paywalled = []
@@ -193,7 +194,7 @@ def run_one(input_path, prompt, out_dir, args, token):
         (out_dir / f"{input_path.stem}.raw.txt").write_text(raw)
         return input_path.stem, None, [f"invalid JSON: {error}"]
     result = canonicalize_cards(result, payload)
-    errors = validate(result, payload)
+    errors = validate(result, payload, args.cards)
     if errors:
         (out_dir / f"{input_path.stem}.raw.txt").write_text(raw)
         return input_path.stem, None, errors
@@ -211,6 +212,7 @@ def main():
     parser.add_argument("--location", default=DEFAULT_LOCATION)
     parser.add_argument("--temperature", type=float, default=0.0)
     parser.add_argument("--max-output-tokens", type=int, default=32768)
+    parser.add_argument("--cards", type=int, default=5)
     parser.add_argument("--concurrency", type=int, default=4)
     parser.add_argument("--capture-ids", default="", help="comma-separated ids; default all")
     parser.add_argument("--dry-run", action="store_true", help="write the manifest without calling the model")
@@ -234,6 +236,7 @@ def main():
         "model": args.model,
         "temperature": args.temperature,
         "max_output_tokens": args.max_output_tokens,
+        "cards_per_capture": args.cards,
         "input_cleanup": ["soft-hyphen", "zero-width"],
         "link_ids": "1-based per capture",
         "samples_per_capture": 1,

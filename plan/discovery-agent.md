@@ -49,6 +49,12 @@ more autonomy and more scope only after the ledger shows it deserves them.
 - **Use the synthesis prompt** — [prompts/discovery_synthesis_v4.md](../prompts/discovery_synthesis_v4.md) —
   with exact-object and primary-text preservation. Role balancing was tested and rejected; it moved
   role counts without reliably improving subjective quality.
+- **Top-10 variant is exploratory, not a replacement.** On 10 captures × 2 Parallel pools, the
+  ten-card variant was 20/20 valid and preserved the top-5 stack in 19/20 captures, appending five
+  cards. But the extras often duplicate the same object/claim (Lynch favorite-film listicles, Tank
+  Wars abandonware pages, Chopin score pages) rather than add new value. Keep top-5 as the default
+  curated stack; use [prompts/discovery_synthesis_v4_top10.md](../prompts/discovery_synthesis_v4_top10.md)
+  only for an explicit "more to explore" expansion.
 - **v2 combined remains the evaluated reference for combined pools; the synthesis prompt is the
   canonical basic-only candidate.** It was validated on a 50-capture run with the old harness; that
   run set was local-only and was removed in the harness reset. Regenerate the baseline with
