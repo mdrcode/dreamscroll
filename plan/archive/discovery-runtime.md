@@ -1,6 +1,7 @@
 # Discovery runtime on Google Cloud
 
-**Status:** Research — active (2026-11-21). Input to [discovery-agent.md](discovery-agent.md).
+**Status:** Archived (2026-11-21 research; archived 2026-11-30). Decisions summarized in
+[discovery-agent.md](../discovery-agent.md).
 
 **Question:** where should a per-user discovery run execute on GCP — Vertex/Gemini Enterprise Agent
 Runtime, Cloud Run, Cloud Run Jobs, Cloud Tasks, GKE, or something else?

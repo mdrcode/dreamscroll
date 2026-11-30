@@ -1,6 +1,7 @@
 # Models and providers for discovery
 
-**Status:** Research — active (2026-11-21). Input to [discovery-agent.md](discovery-agent.md).
+**Status:** Archived (2026-11-21 research; archived 2026-11-30). Model landscape is stale; current
+routing is summarized in [discovery-agent.md](../discovery-agent.md).
 
 **Question:** which model(s) and provider(s) should plan, investigate, synthesize, and verify
 discoveries?

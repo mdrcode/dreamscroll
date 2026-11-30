@@ -36,9 +36,6 @@ rather than rewriting it; history is the point.
 | [knowledge-agent-curation.md](knowledge-agent-curation.md) | Research — active | Agentic curation: proposal ledger, reversible identity, deterministic verifier, evaluation, and why the agent is the last piece. |
 | [discovery-agent.md](discovery-agent.md) | Research — active; first eval decisions 2026-11-23 | **Umbrella**: agentic discovery of new links/entities from a user's recent content and activity. Architecture, control plane, economics, sequencing. |
 | [../prompts/discovery_synthesis_v4.md](../prompts/discovery_synthesis_v4.md) | Canonical synthesis prompt — v4 candidate, not wired | Model ranks stable `link_id`s; URL/title/snippet hydrate from the selected link. v3 was 50/50 validated. |
-| [discovery-runtime.md](discovery-runtime.md) | Research — active | Where the discovery run executes: Cloud Run + tasks vs Jobs vs Agent Runtime; pricing, timeouts, identity, egress. |
-| [discovery-harness.md](discovery-harness.md) | Research — active | Harness choice: Rig on Vertex vs ADK, Claude Agent SDK, OpenAI Agents SDK, PydanticAI, LangGraph, custom loop; spike criteria. |
-| [discovery-models.md](discovery-models.md) | Research — active | Model landscape, pricing, benchmarks, and a stage-based routing plan (Flash-Lite → Hydrogen → Carbon). |
 | [discovery-web.md](discovery-web.md) | Research — active | Search, similarity, reading, and browsing APIs; costs, verification, SSRF/prompt-injection posture. |
 | [discovery-eval.md](discovery-eval.md) | Research — active | Offline case set, human rubric, calibrated LLM judge, trajectory and online metrics, shadow mode. |
 | [../eval/websearch_202611/README.md](../eval/websearch_202611/README.md) | Prompt eval harness | Frozen Tavily/Parallel candidate pools, one-sample runner, manifest, and neutral comparison. |
@@ -55,6 +52,9 @@ rather than rewriting it; history is the point.
 
 | Doc | Scope |
 | --- | --- |
+| [discovery-runtime.md](archive/discovery-runtime.md) | Cloud Run/tasks vs Jobs vs Agent Runtime; archived after the runtime decision. |
+| [discovery-harness.md](archive/discovery-harness.md) | Rig vs ADK/Claude SDK/OpenAI SDK/PydanticAI/LangGraph; archived after the harness decision. |
+| [discovery-models.md](archive/discovery-models.md) | Stale 2026-11-21 model landscape; current routing lives in `discovery-agent.md`. |
 | [sse.md](archive/sse.md) | Authenticated SSE delivery: one stream per page, heartbeat, reconnect, catch-up. |
 | [task-status.md](archive/task-status.md) | Task framework: identity, queues, retry/exhaustion policy, run dimension, query API. |
 | [task-status-timing-progress-bar.md](archive/task-status-timing-progress-bar.md) | Persisted timing facts, update-in-place aggregates, estimated progress. |

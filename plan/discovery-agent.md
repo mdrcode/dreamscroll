@@ -1,14 +1,14 @@
 # Agentic discovery — the long-term plan
 
 **Status:** Research — active (2026-11-21). No code. This is the umbrella document for the
-discovery initiative; the supporting research lives in the five sibling docs linked below.
+discovery initiative; two active siblings remain, with older research archived.
 
 > **Research set**
-> - [discovery-runtime.md](discovery-runtime.md) — where the agent runs on GCP, and why.
-> - [discovery-harness.md](discovery-harness.md) — Rig, ADK, Claude Agent SDK, and the alternatives.
-> - [discovery-models.md](discovery-models.md) — model landscape, prices, benchmarks, routing.
 > - [discovery-web.md](discovery-web.md) — search, similarity, extraction, and browsing APIs.
 > - [discovery-eval.md](discovery-eval.md) — how to know whether any of this is good.
+>
+> Archived evidence (inert, not active reading): [runtime](archive/discovery-runtime.md),
+> [harness](archive/discovery-harness.md), [models](archive/discovery-models.md).
 >
 > **Related:** [knowledge-agent-curation.md](knowledge-agent-curation.md) is the same control
 > philosophy applied to the graph. Discovery is a sibling domain: propose, verify, decide, measure.
@@ -237,7 +237,7 @@ choice, and the provider should be swappable behind a small interface.
 
 ### 3.4 The model is a routing decision
 
-The model landscape ([discovery-models.md](discovery-models.md)) is unusually fast-moving: Gemini 4
+The model landscape ([discovery-models.md](archive/discovery-models.md)) is unusually fast-moving: Gemini 4
 Carbon/Hydrogen/Neon, Claude Opus/Sonnet/Haiku 5.5, GPT-6, and strong open-weight challengers. The
 right answer is not one model. It is a routing table:
 
@@ -546,7 +546,7 @@ Cloud Run request timeout, move that class of run to a Cloud Run Job.
 
 **Revisit when:** we build the standing curator (interactive, multi-turn), need managed sandbox/code
 execution, or need Agent Platform's eval/example store. See
-[discovery-runtime.md](discovery-runtime.md) for the full comparison and triggers.
+[discovery-runtime.md](archive/discovery-runtime.md) for the full comparison and triggers.
 
 ### 7.2 Harness: Rig on Vertex, with a thin fallback
 
@@ -568,7 +568,7 @@ spans. Keep a thin `DiscoveryAgent` trait so the loop can be replaced without to
   wire cannot do what we need. It is a few hundred lines, not a platform.
 
 Rig is a new dependency; per `AGENTS.md`, confirm before adding. The plan includes a one-day spike
-with explicit acceptance criteria. See [discovery-harness.md](discovery-harness.md).
+with explicit acceptance criteria. See [discovery-harness.md](archive/discovery-harness.md).
 
 ### 7.3 Model: Gemini 4 Hydrogen default, Carbon for hard runs, Flash-Lite for the bulk
 
@@ -582,7 +582,7 @@ with explicit acceptance criteria. See [discovery-harness.md](discovery-harness.
 | escalation / bake-off | Claude Sonnet 5.5, GPT-6 Luna, Kimi K3.1 Pro | compare on our own eval set, not leaderboards |
 
 Keep the provider seam. The model is a routing decision, not a commitment. See
-[discovery-models.md](discovery-models.md).
+[discovery-models.md](archive/discovery-models.md).
 
 ### 7.4 Web access: Tavily and Parallel via MCP
 
@@ -840,7 +840,7 @@ decision attached, so the result changes what we build.
 | --- | --- | --- | --- |
 | 1 | **Retrieval bake-off** | 30 threads × Tavily Basic/Advanced and Parallel Fast/Advanced via MCP; fixed model/prompt/verifier; human-rate 10 results per thread | routing between the two providers; whether both stay |
 | 2 | **Model bake-off** | same 30 threads × Hydrogen, Carbon, Claude Sonnet 5.5, GPT-6 Luna, Kimi K3.1 Pro; fixed tools; measure quality, URL validity, cost, latency | the routing table; whether Vertex-only is enough |
-| 3 | **Harness spike** | Rig + Vertex: auth, 5 tools, structured output, `AgentRun` resume, budgets, OTel | Rig vs thin custom loop (see [discovery-harness.md](discovery-harness.md)) |
+| 3 | **Harness spike** | Rig + Vertex: auth, 5 tools, structured output, `AgentRun` resume, budgets, OTel | Rig vs thin custom loop (see [discovery-harness.md](archive/discovery-harness.md)) |
 | 4 | **Context ablation** | full snapshot vs recent-captures-only vs entities-only vs random baseline; same agent | how much the taste snapshot is worth; what to store |
 | 5 | **Verification study** | sample 200 candidate URLs; measure soft-404 rate, redirect-to-homepage rate, quote-grounding failure, domain quality | thresholds and rules for the verifier |
 | 6 | **Feedback signal study** | instrument save/dismiss/open/more-like-this on a small panel; correlate with later captures/retention | which online metric is primary; how much feedback is enough |

@@ -1,6 +1,7 @@
 # Agent harness for discovery
 
-**Status:** Research — active (2026-11-21). Input to [discovery-agent.md](discovery-agent.md).
+**Status:** Archived (2026-11-21 research; archived 2026-11-30). Decisions summarized in
+[discovery-agent.md](../discovery-agent.md).
 
 **Question:** what should run the agent loop — Google ADK, Claude Agent SDK, OpenAI Agents SDK,
 PydanticAI, LangGraph, Rig, or a hand-written loop?
