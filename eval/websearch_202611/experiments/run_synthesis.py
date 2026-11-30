@@ -123,9 +123,7 @@ def run_one(prompt, input_path, out_dir, token, max_output_tokens, temperature):
                 )
                 break
         if not text_out:
-            last_error = RuntimeError(f"no model output: {json.dumps(raw)[:1000]}")
-            time.sleep(2**attempt)
-            continue
+            raise RuntimeError(f"no model output: {json.dumps(raw)[:1000]}")
 
         candidate = strip_fences(text_out)
         start = candidate.find("{")
@@ -135,17 +133,12 @@ def run_one(prompt, input_path, out_dir, token, max_output_tokens, temperature):
         try:
             result = json.loads(candidate)
         except json.JSONDecodeError as error:
-            last_error = error
             (out_dir / f"{input_path.stem}.raw.txt").write_text(text_out)
-            time.sleep(2**attempt)
-            continue
+            raise RuntimeError(f"invalid JSON: {error}") from error
 
         errors = validate(result, payload)
-        if errors and attempt < 5:
-            last_error = RuntimeError("; ".join(errors))
+        if errors:
             (out_dir / f"{input_path.stem}.raw.txt").write_text(text_out)
-            time.sleep(2**attempt)
-            continue
         break
     else:
         raise last_error

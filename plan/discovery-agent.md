@@ -59,8 +59,10 @@ more autonomy and more scope only after the ledger shows it deserves them.
   biography tie-breaker is proposed in `eval/websearch_202611/experiments/README.md`; v3.6 language
   preference is planned in [discovery-web.md](discovery-web.md) §11. Do not treat v3.4 as the
   current baseline.
-- **Treat prompt comparisons as multi-sample.** v2 at default temperature matched only 1/8 repeated
-  samples; even temperature 0 matched 6/10. Use N=3 consensus and subjective review, not one draw.
+- **Prompt comparisons are single-sample per capture.** The 50 captures are the replication; use
+  aggregate win rates and objective regression checks, not per-capture significance claims. Keep
+  temperature at 0 and re-run only a targeted capture when a result is ambiguous. Do not build N=3
+  prompt sets.
 
 Evidence and run mechanics: [eval/websearch_202611/README.md](../eval/websearch_202611/README.md)
 and [experiments/README.md](../eval/websearch_202611/experiments/README.md).

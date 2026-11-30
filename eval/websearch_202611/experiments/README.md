@@ -22,8 +22,9 @@ This file records experiment mechanics and evidence.
 - **A full 50-capture basic-only set exists** at `runs/prompt-basic-v3-final/` (one sample per
   capture, 50/50 valid). The 10-capture pilot preceded it; a subjective audit of the full set is
   still the next gate.
-- **Single-run comparisons are noise.** v2 at default temperature matched only 1/8 repeated samples;
-  even temperature 0 matched 6/10. Use N=3 consensus and subjective review, not one draw.
+- **One sample per capture.** The 50-capture set is the replication; do not claim per-capture
+  significance. Use temperature 0, aggregate win rates, and objective regression checks. Re-run only
+  a targeted capture when a result is ambiguous; do not build N=3 prompt sets.
 
 ## Prompt lineage
 
@@ -62,6 +63,12 @@ eval/websearch_202611/experiments/runs/<prompt-version>/capture-<id>.json
 ```
 
 No writes to the capture folders.
+
+### Sampling and retries
+
+One sample per capture. Do not retry validation or JSON-parse failures as if they were fresh samples;
+record the raw output, mark the capture invalid, and fail the run. Retry only transient HTTP/network
+failures.
 
 ## Canonical basic-only set
 
@@ -149,11 +156,12 @@ Wording notes:
 - This is subordinate to the existing exact-object, primary-source, one-overview, one-domain, and
   no-opaque-cards rules.
 
-**A/B protocol:** copy the current prompt to a v3.5 candidate, change only this rule, and run N=3
-consensus at temperature 0 over the existing `inputs-basic/` pools. No new retrieval calls. Check
-276 (should gain a substantive Cook context card without dropping the canonical paper), 169 (must
-keep the Maija 30 lamp), 100, and 138, then the full 50. Compare against
-`runs/prompt-basic-v3-final/` on exact-object preservation and subjective usefulness.
+**A/B protocol:** copy the current prompt to a v3.5 candidate, change only this rule, and run one
+sample per capture at temperature 0 over the existing `inputs-basic/` pools. No new retrieval calls.
+Check 276 (should gain a substantive Cook context card without dropping the canonical paper), 169
+(must keep the Maija 30 lamp), 100, and 138, then the full 50. Re-run only a targeted capture if a
+result is ambiguous. Compare against `runs/prompt-basic-v3-final/` on exact-object preservation and
+subjective usefulness.
 
 **Kill criteria:** any exact-object regression on 169 or comparable captures, no improvement on 276,
 or biography cards crowding out primary material. Record results here; do not tune on new captures.
