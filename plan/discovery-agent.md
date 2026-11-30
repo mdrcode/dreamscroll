@@ -49,48 +49,12 @@ more autonomy and more scope only after the ledger shows it deserves them.
 - **Use the synthesis prompt** — [prompts/discovery_synthesis_v4.md](../prompts/discovery_synthesis_v4.md) —
   with exact-object and primary-text preservation. Role balancing was tested and rejected; it moved
   role counts without reliably improving subjective quality.
-- **Top-10 variant is exploratory, not a replacement.** On 10 captures × 2 Parallel pools, the
-  ten-card variant was 20/20 valid and preserved the top-5 stack in 17/20 captures, appending five
-  cards. But the extras often duplicate the same object/claim (Lynch favorite-film listicles, Tank
-  Wars abandonware pages, Chopin score pages) rather than add new value. Keep top-5 as the default
-  curated stack; use [prompts/discovery_synthesis_v4_top10.md](../prompts/discovery_synthesis_v4_top10.md)
-  only for an explicit "more to explore" expansion.
-- **v5 iteration is promising but not promoted.** Neon tested two 5-card candidates on the same
-  10 captures × 2 pools: [v5_min](../prompts/discovery_synthesis_v5_min.md) went 10 wins / 7 ties /
-  3 regressions vs v4, fixing the targeted 784 warning, 402 edition context, 811 subject wiki, 199
-  listicle duplication, and 790 visual gallery; [v5_rewrite](../prompts/discovery_synthesis_v5_rewrite.md)
-  went 7 / 8 / 5 and admitted opaque raw-filename titles after dropping the explicit no-opaque rule.
-  Both were 20/20 valid. Keep v4 canonical; add a substantive-source guard to `v5_min` (the 747
-  regressions picked thin `giantbomb.com`/`dosgames.com` stubs over substantive Wikipedia), then run
-  the 50-capture sample before promotion. Report:
-  `eval/websearch_202611/review/neon-v5/REPORT.md`.
-  Reviewer correction: the 306-advanced and 747-advanced swaps are ties, not losses — Thales is a
-  substantive Esolen essay behind a bad title, and 747 keeps both primary artifacts. Advanced-only:
-  **6W / 4T / 0L**.
-- **Fresh-10 advanced replication is mixed.** On a disjoint set
-  (`276,374,498,538,766,768,769,780,795,798`), v5_min was **1W / 6T / 3L** vs v4. The clear win was
-  374 (Linda McCartney's official archive); the losses were 276 (Cook's own presentation replaced by
-  Uptime commentary), 538 (New Objectivity art context replaced by another Nietzsche notes page), and
-  795 (the exact railway-scene clip replaced by a review). Combined advanced sample: **7W / 10T / 3L**.
-  v5_min does not generalize cleanly; v4 stays canonical. Review:
-  `eval/websearch_202611/review/fresh10-v5min-vs-v4-advanced/index.md`.
-- **Run-to-run variance dominates the 10-capture comparisons.** Repeating the fresh-10 at temperature 0
-  changed cards materially: v4 kept 43/50 cards and was identical on 4/10 captures (mean Jaccard
-  0.776); v5_min kept 39/50 and was identical on 2/10 (0.662). Cross-version overlap on the second
-  run was 40–44/50 — the same range as rerun overlap. Do not treat 10-capture single-sample win/loss
-  counts as stable. Use the 50-capture set or multiple samples per capture before making a version
-  decision.
-- **Third-10 advanced, two runs each.** On `169,460,490,504,541,788,794,797,800,815`, v4 and
-  v5_min both kept 45/50 cards across runs (7/10 and 5/10 identical captures). Cross-version overlap
-  was also 45/50. Six captures were identical; v5_min scored **1W / 8T / 1L**: win on 541 (medieval
-  manuscript-meme sources), loss on 460 (raw `.docx` replaced a readable essay), ties on 490/815.
-  v5_min remains the best candidate but is not validated; the raw-source failure is the v5_min2
-  rendered-HTML rule resurfacing. Review:
-  `eval/websearch_202611/review/third10-v5min-vs-v4-advanced/index.md`.
-- **Stub guard is also provisional.** `v5_min` + the substantive-stub guard was 20/20 valid; one
-  10-capture sample suggested it over-trusted Wikipedia (811-advanced Zelda Wiki, 790-advanced
-  Guardian gallery, 306-basic Dartmouth, 402-advanced Evergreen context) after fixing 747's stubs.
-  That is not a stable verdict either. Do not promote; re-test at 50 captures.
+- **Prompt frozen at v4.** The top-10, v5_min, v5_rewrite, v5_min_stub, and v5_min2 experiments are
+  dropped. Repeated 10-capture runs showed run-to-run variance comparable to cross-version
+  differences, and none produced a stable win over v4. Keep only
+  [prompts/discovery_synthesis_v4.md](../prompts/discovery_synthesis_v4.md); do not run more prompt
+  iterations without a 50-capture or repeated-sample design.
+
 - **v2 combined remains the evaluated reference for combined pools; the synthesis prompt is the
   canonical basic-only candidate.** It was validated on a 50-capture run with the old harness; that
   run set was local-only and was removed in the harness reset. Regenerate the baseline with

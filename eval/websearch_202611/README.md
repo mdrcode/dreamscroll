@@ -47,7 +47,7 @@ python3 eval/websearch_202611/compare.py runs/baseline runs/candidate --out revi
 
 Defaults: `prompts/discovery_synthesis_v4.md`, `gemini-3.8-flash`, temperature `0`,
 `max-output-tokens 32768`, `--cards 5`. `--pool` is required. `--capture-ids 276,169` targets a
-subset. `--cards 10` pairs with `prompts/discovery_synthesis_v4_top10.md`.
+subset.
 
 ## Contract
 
