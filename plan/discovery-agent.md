@@ -50,7 +50,7 @@ more autonomy and more scope only after the ledger shows it deserves them.
   with exact-object and primary-text preservation. Role balancing was tested and rejected; it moved
   role counts without reliably improving subjective quality.
 - **Top-10 variant is exploratory, not a replacement.** On 10 captures × 2 Parallel pools, the
-  ten-card variant was 20/20 valid and preserved the top-5 stack in 19/20 captures, appending five
+  ten-card variant was 20/20 valid and preserved the top-5 stack in 17/20 captures, appending five
   cards. But the extras often duplicate the same object/claim (Lynch favorite-film listicles, Tank
   Wars abandonware pages, Chopin score pages) rather than add new value. Keep top-5 as the default
   curated stack; use [prompts/discovery_synthesis_v4_top10.md](../prompts/discovery_synthesis_v4_top10.md)
