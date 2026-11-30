@@ -80,6 +80,13 @@ more autonomy and more scope only after the ledger shows it deserves them.
   run was 40–44/50 — the same range as rerun overlap. Do not treat 10-capture single-sample win/loss
   counts as stable. Use the 50-capture set or multiple samples per capture before making a version
   decision.
+- **Third-10 advanced, two runs each.** On `169,460,490,504,541,788,794,797,800,815`, v4 and
+  v5_min both kept 45/50 cards across runs (7/10 and 5/10 identical captures). Cross-version overlap
+  was also 45/50. Six captures were identical; v5_min scored **1W / 8T / 1L**: win on 541 (medieval
+  manuscript-meme sources), loss on 460 (raw `.docx` replaced a readable essay), ties on 490/815.
+  v5_min remains the best candidate but is not validated; the raw-source failure is the v5_min2
+  rendered-HTML rule resurfacing. Review:
+  `eval/websearch_202611/review/third10-v5min-vs-v4-advanced/index.md`.
 - **Stub guard is also provisional.** `v5_min` + the substantive-stub guard was 20/20 valid; one
   10-capture sample suggested it over-trusted Wikipedia (811-advanced Zelda Wiki, 790-advanced
   Guardian gallery, 306-basic Dartmouth, 402-advanced Evergreen context) after fixing 747's stubs.
