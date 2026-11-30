@@ -67,6 +67,13 @@ more autonomy and more scope only after the ledger shows it deserves them.
   Reviewer correction: the 306-advanced and 747-advanced swaps are ties, not losses — Thales is a
   substantive Esolen essay behind a bad title, and 747 keeps both primary artifacts. Advanced-only:
   **6W / 4T / 0L**.
+- **Fresh-10 advanced replication is mixed.** On a disjoint set
+  (`276,374,498,538,766,768,769,780,795,798`), v5_min was **1W / 6T / 3L** vs v4. The clear win was
+  374 (Linda McCartney's official archive); the losses were 276 (Cook's own presentation replaced by
+  Uptime commentary), 538 (New Objectivity art context replaced by another Nietzsche notes page), and
+  795 (the exact railway-scene clip replaced by a review). Combined advanced sample: **7W / 10T / 3L**.
+  v5_min does not generalize cleanly; v4 stays canonical. Review:
+  `eval/websearch_202611/review/fresh10-v5min-vs-v4-advanced/index.md`.
 - **v5_min2 follow-ups are rejected as a bundle.** Neon authored
   [v5_min2](../prompts/discovery_synthesis_v5_min2.md) with the remaining prompt follow-ups
   (language preference, named-source absence, free-copy preference, candidate-set wording,
