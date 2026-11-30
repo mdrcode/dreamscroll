@@ -12,7 +12,7 @@ You receive:
 
 - capture `id`, `summary`, `details`, `suggested_searches`
 - `candidates`: a list of results, each with:
-  - `url`, `title`, `domain`, `snippet`, `best_rank`, `query`
+  - `id` (stable within this input), `url`, `title`, `domain`, `snippet`, `best_rank`, `query`
 
 Candidates may include duplicates by domain, paper, entity, or claim. Deduplicate them yourself.
 
@@ -84,26 +84,22 @@ explore their curiosity with high quality, relevant, and interesting content.
    the primary detail; the first-party blog should carry the accessible explanation.
 10. **No forced match.** If no candidate strongly matches the capture, say so in `warnings`; use the
     closest art-historical/contextual sources instead of pretending.
-11. **Verbatim evidence.** `snippet` must be a contiguous substring of the candidate's supplied
-    snippet, at most 400 characters. Do not invent or paraphrase it.
-12. **Freshness and conflicts.** For a recent event, prefer current reporting. If several independent
+11. **Freshness and conflicts.** For a recent event, prefer current reporting. If several independent
     current sources contradict the capture summary, follow the sources and record the conflict in
     `warnings`; do not repeat a “mock” or “fabricated” framing when the pool reports a real event.
 
 ## Output
 
-Return JSON only:
+Return JSON only. Choose only `candidate_id` values present in the input. Do **not** include
+`capture_id`, `url`, `title`, or `snippet`; those are derived from the selected candidate.
 
 ```json
 {
-  "capture_id": 123,
   "cards": [
     {
-      "url": "https://...",
-      "title": "...",
+      "candidate_id": 12,
       "role": "overview|review|primary|archive|listen|watch|context",
       "why_this": "one sentence explaining why this belongs in the stack",
-      "snippet": "verbatim substring from the candidate",
       "paywalled": false
     }
   ],
@@ -115,7 +111,8 @@ Return JSON only:
 ## Self-check before returning
 
 - Exactly five cards.
-- Five distinct domains.
+- Five distinct candidate IDs.
+- Every `candidate_id` appears in the input.
 - At most one official/institutional record.
 - At most one overview/reference card.
 - An original/canonical source is included when available; a Wikipedia page or homepage does not replace the exact object.
@@ -127,5 +124,4 @@ Return JSON only:
 - No metadata record, catalog/portfolio index, marketplace, event listing, or publisher product page.
 - At most one paywalled card, not first.
 - For artwork/photography, at least one original visual source if available.
-- Every card is immediately legible from its title/snippet.
-- Every snippet is verbatim from the input.
+- Every card is immediately legible from its supplied title/snippet.

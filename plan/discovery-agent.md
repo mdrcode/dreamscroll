@@ -46,7 +46,7 @@ more autonomy and more scope only after the ledger shows it deserves them.
 - **Basic-only synthesis is the quality-per-cost candidate.** It is roughly **59% cheaper per
   capture** than advanced+basic; the remaining gap is secondary research/essay depth, not primary
   objects.
-- **Use the synthesis prompt** — [prompts/discovery_synthesis_v3.md](../prompts/discovery_synthesis_v3.md) —
+- **Use the synthesis prompt** — [prompts/discovery_synthesis_v4.md](../prompts/discovery_synthesis_v4.md) —
   with exact-object and primary-text preservation. Role balancing was tested and rejected; it moved
   role counts without reliably improving subjective quality.
 - **v2 combined remains the evaluated reference for combined pools; the synthesis prompt is the
@@ -55,7 +55,8 @@ more autonomy and more scope only after the ledger shows it deserves them.
   `python3 eval/websearch_202611/run.py --pool eval/websearch_202611/inputs/tavily-basic
   --out runs/baseline`. It is not wired into production; promotion is now a product decision, not a
   missing experiment.
-- **Prompt lineage:** `prompts/discovery_synthesis_v3.md` is the latest evaluated prompt. The latest
+- **Prompt lineage:** `prompts/discovery_synthesis_v4.md` is the current candidate; v3 was the last
+  50/50 validated prompt. The latest
   numbered experiment was v3.4, but it had no final run and its prompt was removed. The v3.5
   biography tie-breaker is proposed in `eval/websearch_202611/README.md`; v3.6 language preference
   is planned in [discovery-web.md](discovery-web.md) §11. Do not treat v3.4 as the current baseline.

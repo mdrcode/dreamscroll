@@ -14,13 +14,12 @@ import subprocess
 import sys
 import time
 import urllib.error
-import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-DEFAULT_PROMPT = ROOT / "prompts/discovery_synthesis_v3.md"
+DEFAULT_PROMPT = ROOT / "prompts/discovery_synthesis_v4.md"
 DEFAULT_MODEL = "gemini-3.8-flash"
 DEFAULT_PROJECT = "mdrcode"
 DEFAULT_LOCATION = "global"
@@ -54,11 +53,32 @@ def git_commit():
         return None
 
 
-def normalize(url):
-    parsed = urllib.parse.urlparse(url)
-    host = parsed.netloc.lower().removeprefix("www.")
-    path = parsed.path.rstrip("/") or "/"
-    return host + path
+def clean_snippet(text):
+    return (
+        text.replace("\u00ad", "")
+        .replace("\u200b", "")
+        .replace("\u200c", "")
+        .replace("\u200d", "")
+        .replace("\ufeff", "")
+    )
+
+
+def prepare_payload(payload):
+    for index, candidate in enumerate(payload["candidates"], 1):
+        candidate["id"] = index
+        candidate["snippet"] = clean_snippet(candidate["snippet"])
+    return payload
+
+
+def canonicalize_cards(result, payload):
+    by_id = {candidate["id"]: candidate for candidate in payload["candidates"]}
+    for card in result.get("cards", []):
+        candidate = by_id.get(card.get("candidate_id"))
+        if candidate:
+            card["url"] = candidate["url"]
+            card["title"] = candidate["title"]
+            card["snippet"] = candidate["snippet"][:400]
+    return result
 
 
 def validate(result, pool):
@@ -66,18 +86,15 @@ def validate(result, pool):
     cards = result.get("cards")
     if not isinstance(cards, list) or len(cards) != 5:
         return [f"expected 5 cards, got {len(cards) if isinstance(cards, list) else type(cards)}"]
-    by_url = {candidate["url"]: candidate for candidate in pool["candidates"]}
+    by_id = {candidate["id"]: candidate for candidate in pool["candidates"]}
     domains = []
     paywalled = []
     for index, card in enumerate(cards, 1):
-        candidate = by_url.get(card.get("url"))
+        candidate = by_id.get(card.get("candidate_id"))
         if candidate is None:
-            errors.append(f"card {index}: URL not in pool: {card.get('url')}")
+            errors.append(f"card {index}: candidate_id not in pool: {card.get('candidate_id')}")
             continue
         domains.append(candidate["domain"])
-        snippet = card.get("snippet", "")
-        if snippet not in candidate["snippet"]:
-            errors.append(f"card {index}: snippet is not verbatim")
         if card.get("paywalled"):
             paywalled.append(index)
     if len(set(domains)) != len(domains):
@@ -163,7 +180,7 @@ def call_model(text, args, token):
 
 
 def run_one(input_path, prompt, out_dir, args, token):
-    payload = json.loads(input_path.read_text())
+    payload = prepare_payload(json.loads(input_path.read_text()))
     text = prompt + "\n\n## Input\n\n" + json.dumps(payload, ensure_ascii=False, indent=2)
     raw = call_model(text, args, token)
     try:
@@ -171,6 +188,7 @@ def run_one(input_path, prompt, out_dir, args, token):
     except json.JSONDecodeError as error:
         (out_dir / f"{input_path.stem}.raw.txt").write_text(raw)
         return input_path.stem, None, [f"invalid JSON: {error}"]
+    result = canonicalize_cards(result, payload)
     errors = validate(result, payload)
     if errors:
         (out_dir / f"{input_path.stem}.raw.txt").write_text(raw)
@@ -212,6 +230,8 @@ def main():
         "model": args.model,
         "temperature": args.temperature,
         "max_output_tokens": args.max_output_tokens,
+        "input_cleanup": ["soft-hyphen", "zero-width"],
+        "candidate_ids": "1-based per capture",
         "samples_per_capture": 1,
         "captures": {
             "requested": [int(path.stem.split("-")[1]) for path in inputs],
