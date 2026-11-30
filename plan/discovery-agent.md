@@ -50,22 +50,20 @@ more autonomy and more scope only after the ledger shows it deserves them.
   with exact-object and primary-text preservation. Role balancing was tested and rejected; it moved
   role counts without reliably improving subjective quality.
 - **v2 combined remains the evaluated reference for combined pools; the synthesis prompt is the
-  canonical basic-only candidate.** It has a full 50-capture run at `runs/prompt-basic-v3-final/`,
-  50/50 validated, and its subjective walkthrough is in
-  [discovery-web.md](discovery-web.md) §4.6. It is not wired into production; promotion is now a
-  product decision, not a missing experiment.
+  canonical basic-only candidate.** It was validated on a 50-capture run with the old harness; that
+  run set was local-only and was removed in the harness reset. Regenerate the baseline with
+  `python3 eval/websearch_202611/run.py --out runs/baseline`. It is not wired into production;
+  promotion is now a product decision, not a missing experiment.
 - **Prompt lineage:** `prompts/discovery_synthesis.md` is the latest evaluated prompt. The latest
   numbered experiment was v3.4, but it had no final run and its prompt was removed. The v3.5
-  biography tie-breaker is proposed in `eval/websearch_202611/experiments/README.md`; v3.6 language
-  preference is planned in [discovery-web.md](discovery-web.md) §11. Do not treat v3.4 as the
-  current baseline.
+  biography tie-breaker is proposed in `eval/websearch_202611/README.md`; v3.6 language preference
+  is planned in [discovery-web.md](discovery-web.md) §11. Do not treat v3.4 as the current baseline.
 - **Prompt comparisons are single-sample per capture.** The 50 captures are the replication; use
   aggregate win rates and objective regression checks, not per-capture significance claims. Keep
   temperature at 0 and re-run only a targeted capture when a result is ambiguous. Do not build N=3
   prompt sets.
 
-Evidence and run mechanics: [eval/websearch_202611/README.md](../eval/websearch_202611/README.md)
-and [experiments/README.md](../eval/websearch_202611/experiments/README.md).
+Evidence and run mechanics: [eval/websearch_202611/README.md](../eval/websearch_202611/README.md).
 
 ---
 

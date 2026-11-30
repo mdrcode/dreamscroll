@@ -41,7 +41,7 @@ rather than rewriting it; history is the point.
 | [discovery-models.md](discovery-models.md) | Research — active | Model landscape, pricing, benchmarks, and a stage-based routing plan (Flash-Lite → Hydrogen → Carbon). |
 | [discovery-web.md](discovery-web.md) | Research — active | Search, similarity, reading, and browsing APIs; costs, verification, SSRF/prompt-injection posture. |
 | [discovery-eval.md](discovery-eval.md) | Research — active | Offline case set, human rubric, calibrated LLM judge, trajectory and online metrics, shadow mode. |
-| [../eval/websearch_202611/README.md](../eval/websearch_202611/README.md) | Measured 2026-11-23 | Tavily search-quality eval: 50 captures; basic-depth decision, three-query requirement, basic-only synthesis findings. |
+| [../eval/websearch_202611/README.md](../eval/websearch_202611/README.md) | Prompt eval harness | Frozen Tavily/Parallel candidate pools, one-sample runner, manifest, and neutral comparison. |
 | [media-serving.md](media-serving.md) | Partly implemented | Immutable-object cache policy shipped; private URL delivery waits on load-balancer/CDN work. |
 | [prod-deploy.md](prod-deploy.md) | Implemented; drift-clean — approved | **The runbook**: build/push, checked-in Cloud Run manifests, `prod-apply.sh` drift/apply/lint, `dreamscroll-db-sync` schema job, operator one-off job, rollback. Every rule about production lives here. |
 | [prod-ops.md](prod-ops.md) | Research — active | **Input to that runbook**: friction log from the 2026-11-18 cutover and the read-only tooling it lacked (`status` + dry-run sync, one status command, release preflight, env single-source, error codes). Ships into `prod-deploy.md`, then archives. |

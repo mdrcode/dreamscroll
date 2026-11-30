@@ -1,7 +1,3 @@
-# Generated from local dev captures; contains personal content.
-tavily/runs/
-tavily/index.md
-tavily/capture-*/
-parallel/runs/
-parallel/index.md
-parallel/capture-*/
+runs/
+review/
+providers/

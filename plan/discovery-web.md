@@ -177,7 +177,8 @@ Full 50-capture runs exist for Parallel `basic` and `advanced`:
 - Pilot: `basic` preserved exact objects best; `advanced` won on research depth; `fast` was rejected
   as the default because it collapsed the two-topic 538 capture to one facet.
 
-Runs: [eval/websearch_202611/parallel/README.md](../eval/websearch_202611/parallel/README.md).
+Runs: raw provider JSONL is local under `eval/websearch_202611/providers/`; frozen inputs are under
+`eval/websearch_202611/inputs/parallel-basic/` and `.../parallel-advanced/`.
 
 ### 4.6 Capture-level walkthrough notes
 
