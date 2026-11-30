@@ -80,15 +80,12 @@ more autonomy and more scope only after the ledger shows it deserves them.
   on 3/10 (0.743). Cross-version overlap on the second run was 40–44/50 — the same range as
   rerun overlap. Do not treat 10-capture single-sample win/loss counts as stable. Use the 50-capture
   set or multiple samples per capture before making a version decision.
-- **v5_min2 is provisional, not rejected.** Neon authored
-  [v5_min2](../prompts/discovery_synthesis_v5_min2.md) with the remaining prompt follow-ups
+- **v5_min2 is parked, not a live candidate.** Neon authored
+  [v5_min2](../prompts/discovery_synthesis_v5_min2.md) as a six-change bundle from the §11 follow-up
   (language preference, named-source absence, free-copy preference, candidate-set wording,
-  rendered HTML, substantive-stub guard). It was 20/20 valid on the first 10 and kept 42/50 cards
-  on a fresh-10 rerun (3/10 identical), but the 10-capture quality comparison is within rerun noise.
-  The apparent fixes (730 free copy, 306 opaque title, 747-basic) and losses (747-advanced primary
-  artifacts, 199-advanced listicles, 811-advanced Zelda Wiki, 790-advanced Guardian gallery) are not
-  stable conclusions. Keep v4 canonical and do not promote from 10-capture data; test the bundle on
-  the 50-capture set before deciding.
+  rendered HTML, substantive-stub guard). It was 20/20 valid and kept 42/50 cards on a fresh-10
+  rerun (3/10 identical), but the six-change bundle was abandoned in favor of one-change arms. The
+  file stays for provenance; do not include it in the next comparison.
 - **Stub guard is also provisional.** `v5_min` + the substantive-stub guard was 20/20 valid; one
   10-capture sample suggested it over-trusted Wikipedia (811-advanced Zelda Wiki, 790-advanced
   Guardian gallery, 306-basic Dartmouth, 402-advanced Evergreen context) after fixing 747's stubs.
