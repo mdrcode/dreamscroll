@@ -74,6 +74,12 @@ more autonomy and more scope only after the ledger shows it deserves them.
   795 (the exact railway-scene clip replaced by a review). Combined advanced sample: **7W / 10T / 3L**.
   v5_min does not generalize cleanly; v4 stays canonical. Review:
   `eval/websearch_202611/review/fresh10-v5min-vs-v4-advanced/index.md`.
+- **Run-to-run variance dominates the 10-capture comparisons.** Repeating the fresh-10 at temperature 0
+  changed cards materially: v4 kept 43/50 cards and was identical on 4/10 captures (mean Jaccard
+  0.776); v5_min kept 39/50 and was identical on 2/10 (0.662); v5_min2 kept 42/50 and was identical
+  on 3/10 (0.743). Cross-version overlap on the second run was 40–44/50 — the same range as
+  rerun overlap. Do not treat 10-capture single-sample win/loss counts as stable. Use the 50-capture
+  set or multiple samples per capture before making a version decision.
 - **v5_min2 follow-ups are rejected as a bundle.** Neon authored
   [v5_min2](../prompts/discovery_synthesis_v5_min2.md) with the remaining prompt follow-ups
   (language preference, named-source absence, free-copy preference, candidate-set wording,
