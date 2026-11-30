@@ -64,6 +64,9 @@ more autonomy and more scope only after the ledger shows it deserves them.
   regressions picked thin `giantbomb.com`/`dosgames.com` stubs over substantive Wikipedia), then run
   the 50-capture sample before promotion. Report:
   `eval/websearch_202611/review/neon-v5/REPORT.md`.
+  Reviewer correction: the 306-advanced and 747-advanced swaps are ties, not losses — Thales is a
+  substantive Esolen essay behind a bad title, and 747 keeps both primary artifacts. Advanced-only:
+  **6W / 4T / 0L**.
 - **v5_min2 follow-ups are rejected as a bundle.** Neon authored
   [v5_min2](../prompts/discovery_synthesis_v5_min2.md) with the remaining prompt follow-ups
   (language preference, named-source absence, free-copy preference, candidate-set wording,
