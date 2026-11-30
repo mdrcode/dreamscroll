@@ -46,18 +46,18 @@ more autonomy and more scope only after the ledger shows it deserves them.
 - **Basic-only synthesis is the quality-per-cost candidate.** It is roughly **59% cheaper per
   capture** than advanced+basic; the remaining gap is secondary research/essay depth, not primary
   objects.
-- **Use the basic-v3 prompt** — [prompts/discovery_synthesis_tavily_basic.md](../prompts/discovery_synthesis_tavily_basic.md) —
+- **Use the synthesis prompt** — [prompts/discovery_synthesis.md](../prompts/discovery_synthesis.md) —
   with exact-object and primary-text preservation. Role balancing was tested and rejected; it moved
   role counts without reliably improving subjective quality.
-- **v2 combined remains the evaluated reference for combined pools; basic-v3 is the canonical
-  basic-only candidate.** It has a full 50-capture run at `runs/prompt-basic-v3-final/`, 50/50
-  validated, and its subjective walkthrough is in
+- **v2 combined remains the evaluated reference for combined pools; the synthesis prompt is the
+  canonical basic-only candidate.** It has a full 50-capture run at `runs/prompt-basic-v3-final/`,
+  50/50 validated, and its subjective walkthrough is in
   [discovery-web.md](discovery-web.md) §4.6. It is not wired into production; promotion is now a
   product decision, not a missing experiment.
-- **Prompt lineage:** canonical basic-v3 is the latest evaluated prompt. The latest numbered
-  experiment is `synthesis_prompt_v3_4.md`, but it has no final run. The v3.5 biography tie-breaker
-  is proposed in `eval/websearch_202611/experiments/README.md`; v3.6 language preference is planned
-  in [discovery-web.md](discovery-web.md) §11. Do not treat v3.4 as the current baseline.
+- **Prompt lineage:** `prompts/discovery_synthesis.md` is the latest evaluated prompt. The latest
+  numbered experiment is `synthesis_prompt_v3_4.md`, but it has no final run. The v3.5 biography
+  tie-breaker is proposed in `eval/websearch_202611/experiments/README.md`; v3.6 language preference
+  is planned in [discovery-web.md](discovery-web.md) §11. Do not treat v3.4 as the current baseline.
 - **Treat prompt comparisons as multi-sample.** v2 at default temperature matched only 1/8 repeated
   samples; even temperature 0 matched 6/10. Use N=3 consensus and subjective review, not one draw.
 

@@ -11,8 +11,8 @@ This file records experiment mechanics and evidence.
 
 - **v2 is the evaluated reference** on the combined advanced+basic pool. All 50 captures have been
   reviewed.
-- **The basic-v3 prompt is the best basic-only candidate.** It lives at
-  [`prompts/discovery_synthesis_tavily_basic.md`](../../../prompts/discovery_synthesis_tavily_basic.md). It adds exact-object
+- **The promoted synthesis prompt is the best basic-only candidate.** It lives at
+  [`prompts/discovery_synthesis.md`](../../../prompts/discovery_synthesis.md). It adds exact-object
   and primary-text preservation to the role-free v2 structure; the pilot recovered the ROM cover
   gallery, the Myspace Tom profile, and the Gutenberg text without observed regressions.
 - **Role balancing was tested and rejected.** Role quotas moved the role mix but did not reliably
@@ -31,7 +31,7 @@ This file records experiment mechanics and evidence.
 | --- | --- |
 | `synthesis_prompt_v2.md` combined | Evaluated reference for combined advanced+basic pools |
 | `synthesis_prompt_v3_4.md` | Latest numbered experiment; no final run |
-| [`prompts/discovery_synthesis_tavily_basic.md`](../../../prompts/discovery_synthesis_tavily_basic.md) | Canonical basic-only candidate; used by all three final 50-capture runs; 50/50 validated |
+| [`prompts/discovery_synthesis.md`](../../../prompts/discovery_synthesis.md) | Canonical synthesis prompt; used by all three final 50-capture runs; 50/50 validated |
 | v3.5 biography tie-breaker | Proposed below; not run |
 | v3.6 language preference | Planned in [`plan/discovery-web.md` §11](../../../plan/discovery-web.md) |
 
@@ -69,7 +69,7 @@ No writes to the capture folders.
 
 | field | value |
 | --- | --- |
-| prompt | [`prompts/discovery_synthesis_tavily_basic.md`](../../../prompts/discovery_synthesis_tavily_basic.md) |
+| prompt | [`prompts/discovery_synthesis.md`](../../../prompts/discovery_synthesis.md) |
 | pool | `experiments/inputs-basic/` |
 | model | `gemini-3.8-flash` |
 | temperature | 0 |
