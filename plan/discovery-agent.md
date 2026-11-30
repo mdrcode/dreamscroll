@@ -80,20 +80,19 @@ more autonomy and more scope only after the ledger shows it deserves them.
   on 3/10 (0.743). Cross-version overlap on the second run was 40–44/50 — the same range as
   rerun overlap. Do not treat 10-capture single-sample win/loss counts as stable. Use the 50-capture
   set or multiple samples per capture before making a version decision.
-- **v5_min2 follow-ups are rejected as a bundle.** Neon authored
+- **v5_min2 is provisional, not rejected.** Neon authored
   [v5_min2](../prompts/discovery_synthesis_v5_min2.md) with the remaining prompt follow-ups
   (language preference, named-source absence, free-copy preference, candidate-set wording,
-  rendered HTML, substantive-stub guard). It was 20/20 valid, but the six changes moved too much:
-  it fixed 730's free paper copy, 306's opaque title, and 747-basic, while losing 747-advanced's
-  `BOMB.TXT`/archive, 199-advanced's listicle dedupe, 811-advanced's Zelda Wiki, and 790-advanced's
-  Guardian gallery. Keep v4 canonical; test these follow-ups one at a time, starting with the
-  substantive-stub guard on top of v5_min.
-- **Stub guard alone is not safe.** `v5_min` + the substantive-stub guard was 20/20 valid and
-  fixed 747's thin Giant Bomb/DOSGames cards, but the model then over-trusted Wikipedia: it reverted
-  811-advanced's Zelda Wiki to Wikipedia, lost 790-advanced's Guardian gallery, lost 306-basic's
-  Dartmouth text, and dropped 402-advanced's Evergreen/publishing context. Do not add the guard as
-  written; `v5_min` remains the best candidate. A reliable fix needs source-substance metadata or a
-  narrower, object-specific rule.
+  rendered HTML, substantive-stub guard). It was 20/20 valid on the first 10 and kept 42/50 cards
+  on a fresh-10 rerun (3/10 identical), but the 10-capture quality comparison is within rerun noise.
+  The apparent fixes (730 free copy, 306 opaque title, 747-basic) and losses (747-advanced primary
+  artifacts, 199-advanced listicles, 811-advanced Zelda Wiki, 790-advanced Guardian gallery) are not
+  stable conclusions. Keep v4 canonical and do not promote from 10-capture data; test the bundle on
+  the 50-capture set before deciding.
+- **Stub guard is also provisional.** `v5_min` + the substantive-stub guard was 20/20 valid; one
+  10-capture sample suggested it over-trusted Wikipedia (811-advanced Zelda Wiki, 790-advanced
+  Guardian gallery, 306-basic Dartmouth, 402-advanced Evergreen context) after fixing 747's stubs.
+  That is not a stable verdict either. Do not promote; re-test at 50 captures.
 - **v2 combined remains the evaluated reference for combined pools; the synthesis prompt is the
   canonical basic-only candidate.** It was validated on a 50-capture run with the old harness; that
   run set was local-only and was removed in the harness reset. Regenerate the baseline with
