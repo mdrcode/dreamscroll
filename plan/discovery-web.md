@@ -187,6 +187,12 @@ Table notation: `[P1]`–`[P5]` / `[T1]`–`[T5]` is the link's rank in the othe
 Canonicalize duplicate variants (`/comments`, trailing slash, tracking params) before matching;
 otherwise a rank-1 comments page can hide behind a rank-4 article URL.
 
+### Walkthrough tally
+
+Across the 50 captures below: **29 Parallel, 13 neutral, 8 Tavily**. Counts come from the first
+provider named in each verdict; `neutral` means no clear edge. This is a subjective synthesis audit
+over frozen pools, not a retrieval benchmark or a provider decision.
+
 **Capture 100 — Cousteau / Conshelf II: Tavily basic.** Tavily preserved the YouTube documentary
 and a film-specific page. Parallel basic's only film result was a Film at Lincoln Center Blu-ray
 purchase page at rank 20; Parallel advanced returned no film/video page despite the query
