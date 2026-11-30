@@ -29,8 +29,8 @@ This file records experiment mechanics and evidence.
 
 | Prompt | Status |
 | --- | --- |
-| `synthesis_prompt_v2.md` combined | Evaluated reference for combined advanced+basic pools |
-| `synthesis_prompt_v3_4.md` | Latest numbered experiment; no final run |
+| v2 combined (historical) | Evaluated reference for combined advanced+basic pools; prompt file removed |
+| v3.1–v3.4 (historical) | Numbered experiments; v3.4 was latest but had no final run; prompt files removed |
 | [`prompts/discovery_synthesis.md`](../../../prompts/discovery_synthesis.md) | Canonical synthesis prompt; used by all three final 50-capture runs; 50/50 validated |
 | v3.5 biography tie-breaker | Proposed below; not run |
 | v3.6 language preference | Planned in [`plan/discovery-web.md` §11](../../../plan/discovery-web.md) |

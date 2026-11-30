@@ -55,9 +55,10 @@ more autonomy and more scope only after the ledger shows it deserves them.
   [discovery-web.md](discovery-web.md) §4.6. It is not wired into production; promotion is now a
   product decision, not a missing experiment.
 - **Prompt lineage:** `prompts/discovery_synthesis.md` is the latest evaluated prompt. The latest
-  numbered experiment is `synthesis_prompt_v3_4.md`, but it has no final run. The v3.5 biography
-  tie-breaker is proposed in `eval/websearch_202611/experiments/README.md`; v3.6 language preference
-  is planned in [discovery-web.md](discovery-web.md) §11. Do not treat v3.4 as the current baseline.
+  numbered experiment was v3.4, but it had no final run and its prompt was removed. The v3.5
+  biography tie-breaker is proposed in `eval/websearch_202611/experiments/README.md`; v3.6 language
+  preference is planned in [discovery-web.md](discovery-web.md) §11. Do not treat v3.4 as the
+  current baseline.
 - **Treat prompt comparisons as multi-sample.** v2 at default temperature matched only 1/8 repeated
   samples; even temperature 0 matched 6/10. Use N=3 consensus and subjective review, not one draw.
 
