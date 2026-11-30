@@ -25,6 +25,18 @@ This file records experiment mechanics and evidence.
 - **Single-run comparisons are noise.** v2 at default temperature matched only 1/8 repeated samples;
   even temperature 0 matched 6/10. Use N=3 consensus and subjective review, not one draw.
 
+## Prompt lineage
+
+| Prompt | Status |
+| --- | --- |
+| `synthesis_prompt_v2.md` combined | Evaluated reference for combined advanced+basic pools |
+| `synthesis_prompt_v3_4.md` | Latest numbered experiment; no final run |
+| [`prompts/discovery_synthesis_tavily_basic.md`](../../../prompts/discovery_synthesis_tavily_basic.md) | Canonical basic-only candidate; used by all three final 50-capture runs; 50/50 validated |
+| v3.5 biography tie-breaker | Proposed below; not run |
+| v3.6 language preference | Planned in [`plan/discovery-web.md` §11](../../../plan/discovery-web.md) |
+
+Do not use v3.4 as the comparison baseline unless you are explicitly testing that branch.
+
 ## Evaluation set
 
 All 50 captures are **development**. All were reviewed, and the prompt rules were derived from that
