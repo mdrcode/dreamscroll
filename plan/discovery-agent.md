@@ -55,6 +55,15 @@ more autonomy and more scope only after the ledger shows it deserves them.
   Wars abandonware pages, Chopin score pages) rather than add new value. Keep top-5 as the default
   curated stack; use [prompts/discovery_synthesis_v4_top10.md](../prompts/discovery_synthesis_v4_top10.md)
   only for an explicit "more to explore" expansion.
+- **v5 iteration is promising but not promoted.** Neon tested two 5-card candidates on the same
+  10 captures × 2 pools: [v5_min](../prompts/discovery_synthesis_v5_min.md) went 10 wins / 7 ties /
+  3 regressions vs v4, fixing the targeted 784 warning, 402 edition context, 811 subject wiki, 199
+  listicle duplication, and 790 visual gallery; [v5_rewrite](../prompts/discovery_synthesis_v5_rewrite.md)
+  went 7 / 8 / 5 and admitted opaque raw-filename titles after dropping the explicit no-opaque rule.
+  Both were 20/20 valid. Keep v4 canonical; add a substantive-source guard to `v5_min` (the 747
+  regressions picked thin `giantbomb.com`/`dosgames.com` stubs over substantive Wikipedia), then run
+  the 50-capture sample before promotion. Report:
+  `eval/websearch_202611/review/neon-v5/REPORT.md`.
 - **v2 combined remains the evaluated reference for combined pools; the synthesis prompt is the
   canonical basic-only candidate.** It was validated on a 50-capture run with the old harness; that
   run set was local-only and was removed in the harness reset. Regenerate the baseline with
