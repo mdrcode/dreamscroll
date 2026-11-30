@@ -188,7 +188,7 @@ def main():
     parser.add_argument("--project", default=DEFAULT_PROJECT)
     parser.add_argument("--location", default=DEFAULT_LOCATION)
     parser.add_argument("--temperature", type=float, default=0.0)
-    parser.add_argument("--max-output-tokens", type=int, default=8192)
+    parser.add_argument("--max-output-tokens", type=int, default=32768)
     parser.add_argument("--concurrency", type=int, default=4)
     parser.add_argument("--capture-ids", default="", help="comma-separated ids; default all")
     parser.add_argument("--dry-run", action="store_true", help="write the manifest without calling the model")
@@ -211,6 +211,7 @@ def main():
         "pool": {"path": display_path(args.pool), "sha256": sha256_pool(args.pool)},
         "model": args.model,
         "temperature": args.temperature,
+        "max_output_tokens": args.max_output_tokens,
         "samples_per_capture": 1,
         "captures": {
             "requested": [int(path.stem.split("-")[1]) for path in inputs],

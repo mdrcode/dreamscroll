@@ -45,8 +45,9 @@ python3 eval/websearch_202611/run.py \
 python3 eval/websearch_202611/compare.py runs/baseline runs/candidate --out review/candidate
 ```
 
-Defaults: `prompts/discovery_synthesis_v3.md`, `gemini-3.8-flash`, temperature `0`. `--pool` is
-required. `--capture-ids 276,169` targets a subset. `run.py --help` lists the rest.
+Defaults: `prompts/discovery_synthesis_v3.md`, `gemini-3.8-flash`, temperature `0`,
+`max-output-tokens 32768`. `--pool` is required. `--capture-ids 276,169` targets a subset.
+`run.py --help` lists the rest.
 
 ## Contract
 
