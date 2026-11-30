@@ -52,8 +52,9 @@ more autonomy and more scope only after the ledger shows it deserves them.
 - **v2 combined remains the evaluated reference for combined pools; the synthesis prompt is the
   canonical basic-only candidate.** It was validated on a 50-capture run with the old harness; that
   run set was local-only and was removed in the harness reset. Regenerate the baseline with
-  `python3 eval/websearch_202611/run.py --out runs/baseline`. It is not wired into production;
-  promotion is now a product decision, not a missing experiment.
+  `python3 eval/websearch_202611/run.py --pool eval/websearch_202611/inputs/tavily-basic
+  --out runs/baseline`. It is not wired into production; promotion is now a product decision, not a
+  missing experiment.
 - **Prompt lineage:** `prompts/discovery_synthesis_v3.md` is the latest evaluated prompt. The latest
   numbered experiment was v3.4, but it had no final run and its prompt was removed. The v3.5
   biography tie-breaker is proposed in `eval/websearch_202611/README.md`; v3.6 language preference

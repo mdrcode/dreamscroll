@@ -21,7 +21,6 @@ from datetime import datetime, timezone
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 DEFAULT_PROMPT = ROOT / "prompts/discovery_synthesis_v3.md"
-DEFAULT_POOL = HERE / "inputs/tavily-basic"
 DEFAULT_MODEL = "gemini-3.8-flash"
 DEFAULT_PROJECT = "mdrcode"
 DEFAULT_LOCATION = "global"
@@ -183,7 +182,7 @@ def run_one(input_path, prompt, out_dir, args, token):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--prompt", type=pathlib.Path, default=DEFAULT_PROMPT)
-    parser.add_argument("--pool", type=pathlib.Path, default=DEFAULT_POOL)
+    parser.add_argument("--pool", type=pathlib.Path, required=True)
     parser.add_argument("--out", type=pathlib.Path, required=True)
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--project", default=DEFAULT_PROJECT)
