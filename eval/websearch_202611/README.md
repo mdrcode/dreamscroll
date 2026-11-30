@@ -55,11 +55,13 @@ Defaults: `prompts/discovery_synthesis_v4.md`, `gemini-3.8-flash`, temperature `
 - **No validation retries.** Invalid JSON or invalid cards are recorded and fail the run; only
   transient HTTP/network errors retry.
 - **Input cleanup is explicit.** Soft hyphens and zero-width characters are stripped from candidate
-  snippets before prompting; candidates get stable 1-based IDs. `manifest.json` records the cleanup.
-- **Model output is selection-only.** The model returns `candidate_id`, role, `why_this`, paywall
-  flag, synthesis, and warnings. URL, title, and snippet are hydrated from the selected candidate.
-- **Structural validation only.** `run.py` checks exactly five cards, distinct domains, candidate
-  IDs from the pool, and paywall flags. Editorial rules remain a human review.
+  snippets before prompting; candidates get stable 1-based `link_id`s. `manifest.json` records the
+  cleanup.
+- **Model output is selection-only.** The model returns `link_id`, role, `why_this`, paywall flag,
+  synthesis, and warnings. URL, title, and snippet are hydrated from the selected link. `capture_id`
+  identifies the capture; `link_id` identifies a candidate within it.
+- **Structural validation only.** `run.py` checks exactly five cards, distinct domains, `link_id`s
+  from the pool, and paywall flags. Editorial rules remain a human review.
 - **Every run is self-describing.** `manifest.json` records the prompt/pool hashes, git commit,
   model, temperature, requested/valid/invalid/failed captures, and timestamp.
 - **Outputs are disposable.** `runs/` and `review/` are gitignored; re-run instead of editing results.

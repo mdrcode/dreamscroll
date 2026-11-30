@@ -10,9 +10,9 @@ interesting, and of high quality.
 
 You receive:
 
-- capture `id`, `summary`, `details`, `suggested_searches`
+- capture `capture_id`, `summary`, `details`, `suggested_searches`
 - `candidates`: a list of results, each with:
-  - `id` (stable within this input), `url`, `title`, `domain`, `snippet`, `best_rank`, `query`
+  - `link_id` (stable within this input), `url`, `title`, `domain`, `snippet`, `best_rank`, `query`
 
 Candidates may include duplicates by domain, paper, entity, or claim. Deduplicate them yourself.
 
@@ -90,14 +90,14 @@ explore their curiosity with high quality, relevant, and interesting content.
 
 ## Output
 
-Return JSON only. Choose only `candidate_id` values present in the input. Do **not** include
+Return JSON only. Choose only `link_id` values present in the input. Do **not** include
 `capture_id`, `url`, `title`, or `snippet`; those are derived from the selected candidate.
 
 ```json
 {
   "cards": [
     {
-      "candidate_id": 12,
+      "link_id": 12,
       "role": "overview|review|primary|archive|listen|watch|context",
       "why_this": "one sentence explaining why this belongs in the stack",
       "paywalled": false
@@ -111,8 +111,8 @@ Return JSON only. Choose only `candidate_id` values present in the input. Do **n
 ## Self-check before returning
 
 - Exactly five cards.
-- Five distinct candidate IDs.
-- Every `candidate_id` appears in the input.
+- Five distinct link IDs.
+- Every `link_id` appears in the input.
 - At most one official/institutional record.
 - At most one overview/reference card.
 - An original/canonical source is included when available; a Wikipedia page or homepage does not replace the exact object.

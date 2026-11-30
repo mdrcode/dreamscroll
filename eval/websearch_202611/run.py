@@ -64,16 +64,20 @@ def clean_snippet(text):
 
 
 def prepare_payload(payload):
+    capture = payload.get("capture", {})
+    if "id" in capture:
+        capture["capture_id"] = capture.pop("id")
     for index, candidate in enumerate(payload["candidates"], 1):
-        candidate["id"] = index
+        candidate.pop("id", None)
+        candidate["link_id"] = index
         candidate["snippet"] = clean_snippet(candidate["snippet"])
     return payload
 
 
 def canonicalize_cards(result, payload):
-    by_id = {candidate["id"]: candidate for candidate in payload["candidates"]}
+    by_id = {candidate["link_id"]: candidate for candidate in payload["candidates"]}
     for card in result.get("cards", []):
-        candidate = by_id.get(card.get("candidate_id"))
+        candidate = by_id.get(card.get("link_id"))
         if candidate:
             card["url"] = candidate["url"]
             card["title"] = candidate["title"]
@@ -86,13 +90,13 @@ def validate(result, pool):
     cards = result.get("cards")
     if not isinstance(cards, list) or len(cards) != 5:
         return [f"expected 5 cards, got {len(cards) if isinstance(cards, list) else type(cards)}"]
-    by_id = {candidate["id"]: candidate for candidate in pool["candidates"]}
+    by_id = {candidate["link_id"]: candidate for candidate in pool["candidates"]}
     domains = []
     paywalled = []
     for index, card in enumerate(cards, 1):
-        candidate = by_id.get(card.get("candidate_id"))
+        candidate = by_id.get(card.get("link_id"))
         if candidate is None:
-            errors.append(f"card {index}: candidate_id not in pool: {card.get('candidate_id')}")
+            errors.append(f"card {index}: link_id not in pool: {card.get('link_id')}")
             continue
         domains.append(candidate["domain"])
         if card.get("paywalled"):
@@ -231,7 +235,7 @@ def main():
         "temperature": args.temperature,
         "max_output_tokens": args.max_output_tokens,
         "input_cleanup": ["soft-hyphen", "zero-width"],
-        "candidate_ids": "1-based per capture",
+        "link_ids": "1-based per capture",
         "samples_per_capture": 1,
         "captures": {
             "requested": [int(path.stem.split("-")[1]) for path in inputs],
