@@ -585,6 +585,16 @@ most of the unique coverage, but `basic` at 20 results returns nearly the same t
 `advanced` (mean Jaccard 0.853, 112/150 identical sets). Default to **Tavily basic at 20**; escalate
 to advanced only for ambiguous/hard queries or when the snippet itself must support `why_this`.
 
+**Parallel basic vs advanced (10-capture spot check, 2026-11-30).** 20/20 captures valid, no
+truncation/link/snippet failures under v4 + 32K. `advanced` is not a rerank of `basic`: mean
+candidate-set Jaccard was **0.51**, and half the final cards changed. Quality was mixed: `advanced`
+won on original-source depth (Tank Wars `BOMB.TXT`, Chopin Hyperion notes) but lost exact-object or
+edition context in other captures (Myspace Tom profile was absent from the advanced pool; Pierre's
+Evergreen/publishing history and Terada's dedicated Zelda sources were dropped). Keep **Parallel
+basic as the default**; use advanced only when source depth is the point. Runs:
+`eval/websearch_202611/runs/compare-basic-10-v4` and `compare-advanced-10-v4`; review:
+`eval/websearch_202611/review/compare-basic-vs-advanced-v4/index.md`.
+
 **Do not build a browser agent in v1.** A headless browser is expensive, slow, and increases the
 attack surface. Add browser tooling only for pages that are genuinely JS-gated and valuable, behind
 a domain allowlist.
