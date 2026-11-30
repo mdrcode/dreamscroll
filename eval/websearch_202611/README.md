@@ -13,7 +13,10 @@ eval/websearch_202611/
     tavily-basic/              # 50 captures, Tavily basic
     parallel-basic/            # 50 captures, Parallel basic
     parallel-advanced/         # 50 captures, Parallel advanced
-  providers/                   # raw provider JSONL; local, gitignored
+  providers/
+    tavily-basic.jsonl
+    parallel-basic.jsonl
+    parallel-advanced.jsonl
 ```
 
 Each `inputs/<pool>/capture-<id>.json` is the frozen model input. The source provider result sets are
