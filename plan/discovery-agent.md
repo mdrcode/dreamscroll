@@ -64,6 +64,14 @@ more autonomy and more scope only after the ledger shows it deserves them.
   regressions picked thin `giantbomb.com`/`dosgames.com` stubs over substantive Wikipedia), then run
   the 50-capture sample before promotion. Report:
   `eval/websearch_202611/review/neon-v5/REPORT.md`.
+- **v5_min2 follow-ups are rejected as a bundle.** Neon authored
+  [v5_min2](../prompts/discovery_synthesis_v5_min2.md) with the remaining prompt follow-ups
+  (language preference, named-source absence, free-copy preference, candidate-set wording,
+  rendered HTML, substantive-stub guard). It was 20/20 valid, but the six changes moved too much:
+  it fixed 730's free paper copy, 306's opaque title, and 747-basic, while losing 747-advanced's
+  `BOMB.TXT`/archive, 199-advanced's listicle dedupe, 811-advanced's Zelda Wiki, and 790-advanced's
+  Guardian gallery. Keep v4 canonical; test these follow-ups one at a time, starting with the
+  substantive-stub guard on top of v5_min.
 - **v2 combined remains the evaluated reference for combined pools; the synthesis prompt is the
   canonical basic-only candidate.** It was validated on a 50-capture run with the old harness; that
   run set was local-only and was removed in the harness reset. Regenerate the baseline with
