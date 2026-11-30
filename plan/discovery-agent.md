@@ -76,16 +76,10 @@ more autonomy and more scope only after the ledger shows it deserves them.
   `eval/websearch_202611/review/fresh10-v5min-vs-v4-advanced/index.md`.
 - **Run-to-run variance dominates the 10-capture comparisons.** Repeating the fresh-10 at temperature 0
   changed cards materially: v4 kept 43/50 cards and was identical on 4/10 captures (mean Jaccard
-  0.776); v5_min kept 39/50 and was identical on 2/10 (0.662); v5_min2 kept 42/50 and was identical
-  on 3/10 (0.743). Cross-version overlap on the second run was 40–44/50 — the same range as
-  rerun overlap. Do not treat 10-capture single-sample win/loss counts as stable. Use the 50-capture
-  set or multiple samples per capture before making a version decision.
-- **v5_min2 is parked, not a live candidate.** Neon authored
-  [v5_min2](../prompts/discovery_synthesis_v5_min2.md) as a six-change bundle from the §11 follow-up
-  (language preference, named-source absence, free-copy preference, candidate-set wording,
-  rendered HTML, substantive-stub guard). It was 20/20 valid and kept 42/50 cards on a fresh-10
-  rerun (3/10 identical), but the six-change bundle was abandoned in favor of one-change arms. The
-  file stays for provenance; do not include it in the next comparison.
+  0.776); v5_min kept 39/50 and was identical on 2/10 (0.662). Cross-version overlap on the second
+  run was 40–44/50 — the same range as rerun overlap. Do not treat 10-capture single-sample win/loss
+  counts as stable. Use the 50-capture set or multiple samples per capture before making a version
+  decision.
 - **Stub guard is also provisional.** `v5_min` + the substantive-stub guard was 20/20 valid; one
   10-capture sample suggested it over-trusted Wikipedia (811-advanced Zelda Wiki, 790-advanced
   Guardian gallery, 306-basic Dartmouth, 402-advanced Evergreen context) after fixing 747's stubs.
