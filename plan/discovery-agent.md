@@ -54,6 +54,12 @@ more autonomy and more scope only after the ledger shows it deserves them.
   differences, and none produced a stable win over v4. Keep only
   [prompts/discovery_synthesis_v4.md](../prompts/discovery_synthesis_v4.md); do not run more prompt
   iterations without a 50-capture or repeated-sample design.
+- **Targeted v4.1 test failed on rendered source.** With only the language and raw-source rules
+  appended, 12/12 calls were valid across two runs each on 350, 460, and 792. The language rule fired:
+  it dropped 350's opaque Spanish YACHANA PDF and 460's French À bâbord review. The raw-source rule
+  fired on 792 but replaced the actual thesis `.md` with the **GitHub repo landing page**, not a
+  rendered thesis copy. Do not add the rendered-source rule as written. A language-only rule is the
+  only remaining candidate, but it is not worth promoting without a targeted judgment on 350/460.
 
 - **v2 combined remains the evaluated reference for combined pools; the synthesis prompt is the
   canonical basic-only candidate.** It was validated on a 50-capture run with the old harness; that
