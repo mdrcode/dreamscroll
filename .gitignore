@@ -17,4 +17,4 @@ src/rest/.env
 smoke.env
 
 # generated eval dataset (2 MB); regenerate with util/export-illumination-readings.py
-plan/eval/illumination-readings.jsonl
+eval/archive/20261114/illumination-readings.jsonl

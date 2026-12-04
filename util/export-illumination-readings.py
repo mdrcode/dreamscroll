@@ -13,7 +13,7 @@ by joining on `capture_id`:
                    "search_query": null, "platform_link": null}]}
 
 Usage:
-    ./util/export-illumination-readings.py > plan/eval/illumination-readings.jsonl
+    ./util/export-illumination-readings.py > eval/archive/20261114/illumination-readings.jsonl
     ./util/export-illumination-readings.py --arm ungrounded-high
 
 Reads the local dev Postgres through the `dreamscroll-db-1` container, mirroring

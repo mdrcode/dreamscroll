@@ -1,0 +1,440 @@
+{
+  "capture": {
+    "id": 781,
+    "created_at": "2026-11-15",
+    "summary": "The opening page of Richard A. Posner\u2019s seminal 1972 paper \"A Theory of Negligence,\" published in The Journal of Legal Studies, proposing an economic efficiency framework to explain civil accident liability.",
+    "details": "This page marks the beginning of Richard A. Posner\u2019s landmark 1972 paper, \"A Theory of Negligence,\" published in the inaugural issue of *The Journal of Legal Studies* (Vol. 1, No. 1). In the text, Posner examines the standard of ordinary care and sets out to challenge the prevailing historical consensus that tort law moved from strict liability to fault-based negligence merely to shield emergent industrial enterprises from liability. Instead, he proposes that the fault system serves an economic function: promoting allocative efficiency by minimizing the sum of accident costs and accident prevention costs.  To test this hypothesis, Posner analyzed an empirical dataset of 1,528 appellate court opinions decided across the United States between 1875 and 1905, a period he identified as the classical flowering of negligence doctrine. The article famously interprets Judge Learned Hand's risk-utility formula (B < PL) through microeconomic theory, arguing that common-law judges intuitively applied economic principles to determine whether the burden of precautions was less than the expected harm of an accident.  The paper remains one of the founding texts of the Law and Economics movement. Those studying tort doctrine or legal theory often explore this piece alongside Guido Calabresi\u2019s *The Costs of Accidents* (1970) and subsequent scholarly critiques regarding whether private law doctrines truly evolve toward economic efficiency.",
+    "suggested_searches": [
+      "Richard Posner A Theory of Negligence 1972",
+      "Hand formula law and economics negligence",
+      "Posner economic theory of tort law",
+      "The Journal of Legal Studies Volume 1 Issue 1"
+    ]
+  },
+  "candidates": [
+    {
+      "url": "https://chicagounbound.uchicago.edu/journal_articles/9933",
+      "title": "\"A Theory of Negligence\" by Richard A. Posner",
+      "domain": "chicagounbound.uchicago.edu",
+      "snippet": "## Publication Date\n\n1972\n\n## Publication Title\n\nJournal of Legal Studies\n\n## Abstract\n\nNegligence--the failure to exercise the care of an ordinarily prudent and careful man-has been the dominant standard of civil liability for accidents for the last 150 years or so, in this as in most countries of the world; and accident cases, mainly negligence cases, constitute the largest item of business on the civil side of the nation's trial courts. Yet we lack a theory to explain the social function of the negligence concept and of the fault system of accident liability that is built upon it. This article attempts to formulate and test such a theory, primarily through a sample of 1528 American appellate court decisions from the period 1875-1905.\n\n## Recommended Citation [...] ## Recommended Citation\n\nRichard A. Posner, \"A Theory of Negligence,\" 1 Journal of Legal Studies 29 (1972).",
+      "best_rank": 1,
+      "query": "Richard Posner A Theory of Negligence 1972"
+    },
+    {
+      "url": "https://scholarcommons.sc.edu/cgi/viewcontent.cgi?article=4492&context=sclr",
+      "title": "Efficiency, Fairness, and the Externalization of Reasonable Risks: The Problem with the Learned Hand Formula",
+      "domain": "scholarcommons.sc.edu",
+      "snippet": "Judge Learned Hand famously advanced an explicit, quantitative, risk-utility test for negligence liability, holding that a defendant breaches her duty of care when she fails to take precautions that are less burdensome than the expected harm that would be prevented by such precaution. That is, breach occurs when B < PL, where B is the burden of the forgone precaution, P is the probability of injury, and L is the magnitude of the potential injury. This test, the Hand formula, is often held up as a paragon of law and economics, with its focus on rules of law that maximize efficiency. Unfortunately, the Hand formula fails to deliver the promised efficiency for three reasons. First, even perfectly accurate implementation allows the externalization of reasonable risks, leading to an excessive [...] terms, the various qualitative tests for breach can thus be thought of as crude approximations ",
+      "best_rank": 1,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://scholarship.law.stjohns.edu/faculty_publications/696",
+      "title": "\"Unsticking American Tort Theory\" by Benjamin Sundholm",
+      "domain": "scholarship.law.stjohns.edu",
+      "snippet": "Richard Posner, perhaps the most well-known proponent of the law-and-economics movement, conceives of tort law as an instrument for maximizing wealth. According to this view, tort law's primary aim is to impose liability in ways that incentivize people to take cost-justified precautions that maximize societal wealth. Viewing themselves as committed to a classic form of rationality, economic theorists recognize that they cannot do anything about sunk costs and, therefore, turn their attention toward incentivizing people to take cost-justified precautions on a forward-looking basis. As Posner put it: \"Rational people base their decisions on expectations of the future rather than on regrets about the past. They treat bygones as bygones.\" [...] The most prominent critique of economic tort theory argues that tort law is all about achieving corrective justice by providing remedies in response ",
+      "best_rank": 1,
+      "query": "Posner economic theory of tort law"
+    },
+    {
+      "url": "https://ir.law.fsu.edu/cgi/viewcontent.cgi?article=1044&context=articles",
+      "title": "The Limits of Formal Economics in Tort Law: The Puzzle of Negligence",
+      "domain": "ir.law.fsu.edu",
+      "snippet": "are applied to the schematic representation of injuries with which we have been dealing. The early economists, of course, recognized this symmetry. Posner saw it clearly as early as 1973, when he wrote: \u201cEconomic theory provides no basis, in general, for preferring strict liability to negligence, or negligence to strict liability, provided that some version of a contributory 29 negligence defense is recognized.\u201d This was true, as Posner also recognized fairly early, even after considering the effects of negligence rules and strict-liability rules on the costs of adjudication.\u00b3\u2070 Accordingly, the early economic analysis of law appears to justify the proposition that either strict-liability or negligence rules are better than rules of no liability. Of course, this proposition is [...] 32 33 Posner and others believed, and generally still believe, that this early form of economic analysis of",
+      "best_rank": 2,
+      "query": "Posner economic theory of tort law"
+    },
+    {
+      "url": "https://sclawreview.org/article/efficiency-fairness-and-the-externalization-of-reasonable-risks-the-problem-with-the-learned-hand-formula",
+      "title": "Efficiency, Fairness, and the Externalization of Reasonable Risks: The Problem with the Learned Hand Formula - South Carolina Law Review",
+      "domain": "sclawreview.org",
+      "snippet": "Judge Learned Hand famously advanced an explicit, quantitative, risk-utility test for negligence liability, holding that a defendant breaches her duty of care when she fails to take precautions that are less burdensome than the expected harm that would be prevented by such precaution. That is, breach occurs when B < P\\L, where B is the burden of the forgone precaution, P is the probability of injury, and L is the magnitude of the potential injury. This test, the Hand formula, is often held up as a paragon of law and economics, with its focus on rules of law that maximize efficiency. Unfortunately, the Hand formula fails to deliver the promised efficiency for three reasons. First, even perfectly accurate implementation allows the externalization of reasonable risks, leading to an excessive [...] Some critics argue that the Hand formula is flawed because economic efficiency should not be t",
+      "best_rank": 2,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://www.studocu.com/en-gb/document/university-of-brighton/law-of-torts/a-theory-of-negligence-academic-article/162881433",
+      "title": "A Theory of Negligence: Insights from 1972 Legal Studies - Studocu",
+      "domain": "studocu.com",
+      "snippet": "### information, please contact unbound@law.uchicago.\n\n### A THEORY OF NEGLIGENCE\n\n####### RICHARD A. POSNER\n\n##### NEGLIGENCE--the failure to exercise the care of an ordinarily prudent and\n\n##### careful man-has been the dominant standard of civil liability for accidents\n\n##### for the last 150 years or so, in this as in most countries of the world; and\n\n##### accident cases, mainly negligence cases, constitute the largest item of business\n\n##### on the civil side of the nation's trial courts. Yet we lack a theory to explain\n\n##### the social function of the negligence concept and of the fault system of acci-\n\n##### dent liability that is built upon it. This article attempts to formulate and\n\n##### test such a theory, primarily through a sample of 1528 American appellate [...] ## Preview text\n\n### University of Chicago Law SchoolUniversity of Chicago Law School\n\n## Chicago UnboundChicag",
+      "best_rank": 2,
+      "query": "Richard Posner A Theory of Negligence 1972"
+    },
+    {
+      "url": "https://doi.org/10.2139/ssrn.362800",
+      "title": "Hand, Posner, and the Myth of the 'Hand Formula' by Richard W. Wright :: SSRN",
+      "domain": "doi.org",
+      "snippet": "There is a striking incongruence between the discussions of negligence in the legal literature, including the American Law Institute's Restatement of Torts, and the understandings of ordinary people and the actual practice of the courts. The most famous judicial exposition of the aggregate-risk-utility test is the \"Hand formula,\" which was set forth by federal Second Circuit Judge Learned Hand in a series of opinions that commenced in 1938, four years after the test's adoption in the first Restatement. Hand was an active participant in the drafting of the first Restatement, and these opinions seem to have been an attempt to stimulate courts' use of the aggregate-risk-utility test. During the five decades (1909-1961) that Hand served as a federal judge, he mentioned the test in only eleven opinions, between 1938 and 1949, and in none of these opinions did he actually apply the test to res",
+      "best_rank": 3,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://freebeacon.com/culture/richard-a-posner-renegade-scholar-good-friend",
+      "title": "Richard A. Posner, Renegade Scholar, Good Friend",
+      "domain": "freebeacon.com",
+      "snippet": "Before this moment, Posner became my combatant and friend, when I arrived at the University of Chicago Law School for the December 1971 meeting of the Association of American Law Schools. Chicago dean Phil Neal had arranged for me to have a Hyde Park dinner at Dick and Charlene Posner's house because I had just accepted Neal's offer to visit Chicago in the academic year of 1972-73. In anticipation of the meal, Posner had given me an advance copy of his immensely influential article, \"A Theory of Negligence,\" scheduled to come out shortly in January 1972. First Posner dismissed all existing theories of negligence liability. No, it was not a subsidy to nascent industry; no, its core function was not the compensation of victims; and no, negligence was not a moral system. [...] rest on the negligence of the Hand formula. In some cases, strict liability could work to give clear signals to def",
+      "best_rank": 3,
+      "query": "Richard Posner A Theory of Negligence 1972"
+    },
+    {
+      "url": "https://scholarship.law.gwu.edu/context/faculty_publications/article/1567/viewcontent/Traditional_Versus_Economic_Analysis_Evidence_from_Cardozo_and_Posner_Torts_Opinions.pdf",
+      "title": "Traditional Versus Economic Analysis: Evidence from Cardozo and Posner Torts Opinions",
+      "domain": "scholarship.law.gwu.edu",
+      "snippet": "deterrence, least-cost avoidance, and lines of defense are not. Posner\u2019s own traditional techniques add evidence that this approach to law is more capacious and persuasive compared to economic analysis. So it may be unsurprising that there are reasons to believe the economic approach to tort law is declining and traditional legal analysis absorbing it.\u00b3\u00b3\u2074 First, judges do not widely use economic analysis in tort cases, especially not in negligence law.\u00b3\u00b3\u2075 Even Posner\u2019s most famous torts opinions, such as Indiana Harbor, are not widely cited by courts.\u00b3\u00b3\u2076 In contrast, Cardozo\u2019s opinions, in MacPherson, Palsgraf, and other cases, gained canonical status quickly\u00b3\u00b3\u2077 and enduringly.\u00b3\u00b3\u2078 Second, within the academy, despite impressive scholarship illuminating economic analysis of [...] tort law\u2019s preference for liability based on fault rather than strict liability.\u00b2\u2078 But, as Part IV illustrates,",
+      "best_rank": 3,
+      "query": "Posner economic theory of tort law"
+    },
+    {
+      "url": "https://chicagounbound.uchicago.edu/jls/vol1/iss1/4",
+      "title": "\"A Theory of Negligence\" by Richard A. Posner",
+      "domain": "chicagounbound.uchicago.edu",
+      "snippet": "Home &gt; Clinics, Centers, and Institutes &gt; Coase-Sandor Institute for Law and Economics &gt; JLS &gt; Vol. 1 &gt; No. 1 (1972)\n\n# A Theory of Negligence\n\n## Start Page\n\n29\n\n## Recommended Citation\n\nPosner, Richard A. (1972) \"A Theory of Negligence,\" Journal of Legal Studies: Vol. 1: No. 1, Article 4.  \nAvailable at: \n\nCOinS",
+      "best_rank": 4,
+      "query": "Richard Posner A Theory of Negligence 1972"
+    },
+    {
+      "url": "http://masonlec.org/site/rte_uploads/files/Shepherd_Posner%20Economic%20Theory.pdf",
+      "title": "An Economic Theory of the Criminal Law",
+      "domain": "masonlec.org",
+      "snippet": "On the Eco- nomzc Theory of Crzme, in Nomos XXVII: Criminal Justice, at 310, 311 U. Pennock &J. Chapman eds. 1984). This Article, like Shavell's, supra, is an effort to repair the omission. 5. See United States v. Carroll Towing Co., 159 F.2d 169 (2d Cir. 1947); see also R. Posner, Tort Law: Cases and Economic Analysis ch. 1 (1982) (discussing formula); Landes & Posner, The Positive Economic Theory of Tort Law, 15 Ga. L. Rev. 851, 884-85 (1981) (same). The Hand formula of negligence is B < PL, where B is the burden of precaution, P is the probability of an accident if B is omitted, and L is the magnitude of the loss if the accident occurs. If B < PL, then B is cost-justified, and omitting B is negligent. 6. On the \"efficiency theory\" of the common law, see, e.g., R. Posner, supra note 4, [...] the criminal law is designed primarily for the 21. See R. Posner, supra note 7, at 197. 22. An ",
+      "best_rank": 4,
+      "query": "Posner economic theory of tort law"
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=362800",
+      "title": "Hand, Posner, and the Myth of the 'Hand Formula' by Richard W. Wright :: SSRN",
+      "domain": "papers.ssrn.com",
+      "snippet": "There is a striking incongruence between the discussions of negligence in the legal literature, including the American Law Institute's Restatement of Torts, and the understandings of ordinary people and the actual practice of the courts. The most famous judicial exposition of the aggregate-risk-utility test is the \"Hand formula,\" which was set forth by federal Second Circuit Judge Learned Hand in a series of opinions that commenced in 1938, four years after the test's adoption in the first Restatement. Hand was an active participant in the drafting of the first Restatement, and these opinions seem to have been an attempt to stimulate courts' use of the aggregate-risk-utility test. During the five decades (1909-1961) that Hand served as a federal judge, he mentioned the test in only eleven opinions, between 1938 and 1949, and in none of these opinions did he actually apply the test to res",
+      "best_rank": 4,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://www.academia.edu/33264310/Use_of_the_hand_formula_and_bonus_pater_familias_in_apportioning_blame_in_negligence_cases_docx",
+      "title": "(DOC) Use of the hand formula and bonus pater familias in apportioning blame in negligence cases..docx",
+      "domain": "academia.edu",
+      "snippet": "Title: (DOC) Use of the hand formula and bonus pater familias in apportioning blame in negligence cases..docx\n# Use of the hand formula and bonus pater familias in apportioning blame in negligence cases..docx. checkSave papers to use in your research. 1. The Hand formula emphasizes economic efficiency in negligence, contrasting with the moral focus of the bonus pater familias. 2. The paper aims to elucidate differences between the Hand formula and bonus pater familias in negligence cases. 4. The Hand formula weighs probability, magnitude of loss, and burden of precautions in negligence assessments. Whereas the Restatement of Torts and leading economic and justice-based approaches to explaining the standard of reasonable care advocate symmetric measurement of reasonable care across the defendant/plaintiff distinction, this article demonstrates that, in fact, the law applies this standard ",
+      "best_rank": 5,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://www.hetwebsite.net/het/profiles/posner.htm",
+      "title": "HET: Richard Posner",
+      "domain": "hetwebsite.net",
+      "snippet": "| Major Works of Richard A. Posner    \"Taxation by Regulation\", 1971, Bell JE  \"Theory of Negligence\", 1972, J Legal Studies  Economic Analysis of Law, 1973  \"Economic Justice and the Economist\", 1973, Public Interest.  \"The Social Costs of Monopoly and Regulation\", 1975, JPE  Antitrust Law: An Economic perspective, 1976.  \"Legal Precedent: a theoretical and empirical analysis\", with W.Landes, 1976, J Law Econ [nber]  \"Salvors, Finders, Good Samaritans and Other Rescuers\", with W.Landes, 1978, J Legal Studies  \"An Approach to the Regulation of Bank Holding Companies\", with F.  Black  and M.H. Miller,1978,  J of Business  \"Utilitarianism, Economics, and Legal Theory\", 1979, J Legal Studies  \"Joint and Multiple Tortfeasors\", with W. Landes, 1980, J Legal Studies  \"Ethical and Political [...] History of Economic Thought Website logo\n\n Home\n Alphabetical Index\n Schools of Thought\n Essays & S",
+      "best_rank": 5,
+      "query": "Richard Posner A Theory of Negligence 1972"
+    },
+    {
+      "url": "https://lawreview.uchicago.edu/print-archive/richard-posner-decline-common-law-and-negligence-principle",
+      "title": "Richard Posner, the Decline of the Common Law, and the Negligence Principle | The University of Chicago Law Review",
+      "domain": "lawreview.uchicago.edu",
+      "snippet": "## I. The Choice between Negligence and Strict Liability\n\nTOP\n\nPosner\u2019s obvious contribution was to push efficiency considerations to the center of tort (and other areas of) law. Beginning with his 1973 book Economic Analysis of Law, now in its ninth edition, he argued that as a positive matter, the common law, and tort law in particular, was largely efficient.7\n\nSee Posner, Economic Analysis of Law at 31\u201333 (cited in note 4).\n\n8\n\nSee id at 205\u201309 (cited in note 4). See, for example, Steven Shavell, Strict Liability versus Negligence, 9 J Legal Stud 1, 6\u20138 (1980). Shavell and others were surely influenced by John Prather Brown, Toward an Economic Theory of Liability, 2 J Legal Stud 323, 338\u201343 (1973).\n\n9 [...] 10\n\nSee Richard A. Posner, Instrumental and Noninstrumental Theories of Tort Law, 88 Ind L J 469, 471\u201375 (2013). Civil recourse theory, as popularized by Professors John Goldberg a",
+      "best_rank": 5,
+      "query": "Posner economic theory of tort law"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Richard_Posner",
+      "title": "Richard Posner - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "snippet": "### Notable cases\n\n[edit]\n\nIn his decision in the 1997 case State Oil Co. v. Khan, Posner wrote that a ruling 1968 antitrust precedent set by the Supreme Court was \"moth-eaten\", \"wobbly\", and \"unsound\". Nevertheless, he abided by the previous decision in his ruling. The Supreme Court granted certiorari and overturned the 1968 ruling unanimously; Sandra Day O'Connor wrote the opinion and spoke positively of both Posner's criticism and his decision to abide by the ruling until the Court decided to change it.\n\n#### Tort law\n\n[edit]\n\nIn U.S. Fidelity & Guaranty Co. v. Jadranska Slobodna Plovidba, 683 F.2d 1022 (7th Cir. 1982), Posner revived Learned Hand's economic efficiency theory of negligence law. [...] In 1999, Posner applied the lex loci delicti commissi rule on choice of law rather than the Restatement of Torts, Second when rejecting a claim by an Illinois dentist who slipped and fell",
+      "best_rank": 6,
+      "query": "Richard Posner A Theory of Negligence 1972"
+    },
+    {
+      "url": "https://fedsoc.org/commentary/publications/conservative-libertarian-legal-scholarship-torts",
+      "title": "Conservative & Libertarian Legal Scholarship: Torts",
+      "domain": "fedsoc.org",
+      "snippet": "Economic Theory of Tort Law\n\nFor an overview of the law and economics literature on various aspects of tort law, consult Chapter 6 of RICHARD POSNER, ECONOMIC ANALYSIS OF LAW (see infra p. 73).\n\nWILLIAM M. LANDES & RICHARD A. POSNER, THE ECONOMIC STRUCTURE OF TORT LAW (1987); STEVEN SHAVELL, ECONOMIC ANALYSIS OF ACCIDENT LAW (1987). These two books present an extensive economic analysis of tort law. Jules L. Coleman, The Structure of Tort Law, 97 YALE L.J. 1233 (1988), is a very good review essay that discusses both these books. Coleman provides additional, interesting points of his own. [...] RICHARD POSNER, The Ethical and Political Basis of the Efficiency Norm in Common Law Adjudication, 8 HOFSTRA L. REV. 487 (1980) is a self-conscious defense of Kaldor-Hicks efficiency as a normative basis for tort adjudication. PHILOSOPHICAL FOUNDATIONS OF TORT LAW (David Owen, ed., 1995) contains s",
+      "best_rank": 6,
+      "query": "Posner economic theory of tort law"
+    },
+    {
+      "url": "https://lawle.org/wp-content/uploads/2017/10/battesini-artigo-3ceba12d32c8a98123293e4db1ac303bba712a60-arquivo.pdf",
+      "title": "[PDF] Tort Law and Economics in Legal Practice: Hand Formula, Degrees ...",
+      "domain": "lawle.org",
+      "snippet": "of negligence gradation. As a matter of fact, the use of the Hand formula as a criterion of negligence gradation is in line with the main postulates proposed by the law and economics literature regarding the allocation of damages, comparative negligence rule, and strict liability rule with defense of comparative negligence. CONCLUSION The present study has shown that the Hand formula is an algorithm which can be employed in legal practice to systematize the allocation of damages, performing, according to the degree of negligence of the injurer and of the victim, the full compensation or the decouple of the indemnity from the damages, streamlining the application of legal institutes such as comparative negligence and punitive damages. This assertion is corroborated by the following [...] developed by the injurer and of the level of care of the victim. The use of the Hand formula as a crit",
+      "best_rank": 6,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hand_formula",
+      "title": "Hand formula - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "snippet": "This relationship has been formalized by the law and economics school as such: an act is in breach of the duty of care if:\n\n:   {\\displaystyle PL>B}\n\nwhere B is the cost (burden) of taking precautions, and P is the probability of loss (L). L is the gravity of loss. The product of P x L must be a greater amount than B to create a duty of due care for the defendant.\n\n## Rationale\n\n[edit] [...] The Hand formula, also known as the Hand rule, calculus of negligence, or BPL formula, is a conceptual formula created by United States Judge Learned Hand, which describes a process for determining whether a legal duty of care has been breached (constituting negligence). The original description of the calculus was in United States v. Carroll Towing Co., in which an improperly secured barge had drifted away from a pier and caused damage to several other boats.\n\n## Articulation of the rule\n\n[edit]\n\nHa",
+      "best_rank": 7,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://www.law.uchicago.edu/faculty/posner-r",
+      "title": "Richard A. Posner | University of Chicago Law School",
+      "domain": "law.uchicago.edu",
+      "snippet": "\"An Economic Theory of Intentional Torts,\" 1 International Review of Law and Economics 127 (1981) (with William M. Landes).  cu\n \"Tribute to Mr. Justice Brennan,\" 1981 Annual Survey of American Law [xxiii] (1981).  cu\n \"Rethinking the Fourth Amendment,\" 1981 Supreme Court Review 49 (1981).  cu\n \"The Economics of Privacy,\" 71 American Economic Review 405 (1981).  cu\n \"Lawyers as Philosophers: Ackerman and Others,\" 1981 American Bar Foundation Research Journal 231 (1981).  cu\n \"The Concept of Corrective Justice in Recent Theories of Tort Law,\" 10 Journal of Legal Studies 187 (1981).  cu\n \"Joint and Multiple Tortfeasors: An Economic Analysis,\" 9 Journal of Legal Studies 517 (1980) (with William M. Landes).  cu [...] \"The Present Situation in Legal Scholarship,\" 90 Yale Law Journal 1113 (1980).  cu\n \"Introduction - The Law and Economics of Privacy,\" 9 Journal of Legal Studies 621 (1980).  cu",
+      "best_rank": 7,
+      "query": "Richard Posner A Theory of Negligence 1972"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Calculus_of_negligence",
+      "title": "Hand formula - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "snippet": "This relationship has been formalized by the law and economics school as such: an act is in breach of the duty of care if:\n\nwhere B is the cost (burden) of taking precautions, and P is the probability of loss (L). L is the gravity of loss. The product of P x L must be a greater amount than B to create a duty of due care for the defendant.\n\n## Rationale\n\n[edit] [...] The Hand formula, also known as the Hand rule, calculus of negligence, or BPL formula, is a conceptual formula created by United States Judge Learned Hand, which describes a process for determining whether a legal duty of care has been breached (constituting negligence). The original description of the calculus was in United States v. Carroll Towing Co., in which an improperly secured barge had drifted away from a pier and caused damage to several other boats.\n\n## Articulation of the rule\n\n[edit]\n\nHand stated:\n\n> [T]he owner'",
+      "best_rank": 8,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://scholar.google.com/citations?user=M3QoE2MAAAAJ&hl=en",
+      "title": "\u202aRichard A. Posner\u202c - \u202aGoogle Scholar\u202c",
+      "domain": "scholar.google.com",
+      "snippet": ", 1975 2715 1975 A theory of negligence RA Posner The Journal of Legal Studies 1 (1), 29-96 , 1972 2321 1972 Law and literature RA Posner Harvard University Press , 2009 2278 2009 Sex and reason RA Posner Harvard University Press , 1992 2183 1992 Overcoming law RA Posner Harvard University Press , 1995 2144 1995 How judges think RA Posner Harvard University Press , 2008 1977 2008 An economic approach to legal procedure and judicial administration RA Posner The Journal of Legal Studies 2 (2), 399-458 , 1973 1954 1973 The independent judiciary in an interest-group perspective WM Landes, RA Posner The Journal of Law and Economics 18 (3), 875-901 , 1975 1932 1975 Law, pragmatism, and democracy RA Posner Harvard University Press , 2009 1924 2009 The Chicago school of antitrust analysis RA [...] of law RA Posner Little Brown and company , 1986 20232 1986 Antitrust law RA Posner University of C",
+      "best_rank": 8,
+      "query": "Richard Posner A Theory of Negligence 1972"
+    },
+    {
+      "url": "https://www.californialawreview.org/print/disaggregated-hand",
+      "title": "The Disaggregated Hand Formula \u2014 California Law Review",
+      "domain": "californialawreview.org",
+      "snippet": "when and only when  $$B\\_1 + P\\_1$$ \u2026 is less than  $$P\\_1L\\_1 + P\\_2L\\_2$$ \u2026 (that is, iff$$\\sum\\_{i=1}^{n} B\\_i < \\sum\\_{i=1}^{n} P\\_i L\\_i$$). This is the standard fully aggregative generalized Hand formula. It informs case law, as we will discuss in Part III, and serves as the foundation for the economic theory of negligence. It should be clear why it is consistent with the value of utility. Choosing safety minimizes aggregate expected costs when and only when $$\\sum\\_{i=1}^{n} B\\_i < \\sum\\_{i=1}^{n} P\\_i L\\_i$$. [...] Commercial activities, like selling a car or serving hot coffee, can generate a risk of loss to which multiple individuals are exposed. Likewise, the burdens of avoiding such risks are rarely borne by a single person. When burdens and losses are distributed across multiple stakeholders, when should negligence law tolerate or condemn the risky choice? A famous answer at",
+      "best_rank": 9,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://opencasebook.org/casebooks/9130-torts/resources/2.1.8-the-economic-theory-of-negligence",
+      "title": "Torts : The Economic Theory of Negligence | H2O",
+      "domain": "opencasebook.org",
+      "snippet": "note: the question here is not whether to have a bargee at all during the day, but whether to have the additional precaution of one for the six hours between midnight and 6 a.m.  that is, is the additional precaution worth it?  we are concerned with the efficiency of marginal precaution.\n\n1. For a more detailed treatment of the economic theory of negligence see chapter 6 of Economic Analysis of Law (3rd ed.) (1986) by Richard Posner.\n\nThis book, and all H2O books, are Creative Commons licensed for sharing and re-use with the exception of certain excerpts. Any excerpts from the Restatements of the Law, Principles of the Law, and the Model Penal Code are copyright by The American Law Institute. Excerpts are reproduced with permission, not as part of a Creative Commons license. [...] Main Content\n\n# The Economic Theory of Negligence\n\nEconomic concepts such as cost, utility and risk pervade ",
+      "best_rank": 9,
+      "query": "Posner economic theory of tort law"
+    },
+    {
+      "url": "https://openyls.law.yale.edu/bitstreams/b6ac4f29-9f59-4d94-b79a-460ce7a572a3/download",
+      "title": "Negligence - Yale Law School Open Scholarship Repository",
+      "domain": "openyls.law.yale.edu",
+      "snippet": "This Article seeks to provide an alternative to the conventional theory of negligence law, set forth by John Prather Brown,5 William Landes, and Richard Posner",
+      "best_rank": 9,
+      "query": "Richard Posner A Theory of Negligence 1972"
+    },
+    {
+      "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/467478",
+      "title": "A Theory of Negligence | The Journal of Legal Studies: Vol 1, No 1",
+      "domain": "journals.uchicago.edu",
+      "snippet": "# A Theory of Negligence\n\nFirst page of PDF\n\n## Get full access to this article\n\nView all available purchase options and get full access to this article.\n\n## Information & Authors\n\n### Information\n\n#### Published In\n\nGo to The Journal of Legal Studies homepage\n\nThe University of Chicago Law School\n\n#### Copyright\n\nSign up for new issue alerts\n\n### Authors\n\n## Metrics & Citations\n\n### Metrics\n\nViews:349\n\nTotal views on this site\n\n### Citations\n\nCrossref reports the following articles citing this article: [...] - R. Richard Geddes, Yeonkyeong Gina Park, Kunqi Zhang, Strict liability and moral hazard: Evidence from New York\u2019s Scaffold law, International Review of Law and Economics, 88, (106361), (2026).\n- Sacha Bourgeois-Gironde, Structural constraints and the diffusion of responsibility, European Journal of Law and Economics, 62, 1, (35-72), (2026).\n- Alain Marciano, Posner, Richard, Encyc",
+      "best_rank": 10,
+      "query": "Richard Posner A Theory of Negligence 1972"
+    },
+    {
+      "url": "https://repository.law.umich.edu/cgi/viewcontent.cgi?article=2709&context=mlr",
+      "title": "Explaining Tort Law: The Economic Theory of Landes and Posner",
+      "domain": "repository.law.umich.edu",
+      "snippet": "In this chapter, Landes and Posner also provide an algebraic proof that com- parative negligence does not improve efficiency. In the next two chap- ters they",
+      "best_rank": 10,
+      "query": "Posner economic theory of tort law"
+    },
+    {
+      "url": "https://yalelawjournal.org/article/the-hand-formulas-unequal-inputs",
+      "title": "The Hand Formula\u2019s Unequal Inputs | Yale Law Journal",
+      "domain": "yalelawjournal.org",
+      "snippet": "Economic theorists have generally identified their reasonableness criteria more concretely than Kantians. On the leading economic view, the reasonableness of a behavior depends on aggregate cost-benefit analysis.8 People act unreasonably when their actions create risks that are not cost-justified. In the context of tort negligence cases, cost-benefit analysis is typically applied to the defendant\u2019s failure to take some specific precaution.9 The failure to take the precaution is \u201cunreasonable\u201d\u2014and the defendant may therefore be found liable for negligence\u2014if \u201cthe reduction in expected accident costs \\[due to the precaution] would have been greater than the costs of the precaution.\u201d10 This analysis is expressed through the well-known Hand Formula, which instructs that the failure to take a [...] Because the question of whether a negligence defendant acted reasonably is typically one for th",
+      "best_rank": 10,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://www.law.ac.uk/resources/blog/what-is-the-hand-formula",
+      "title": "What is the Hand Formula? | University of Law",
+      "domain": "law.ac.uk",
+      "snippet": "## What is the Hand Formula?\n\nThe Hand Formula is a theoretical formula used to assess negligence and can help determine if a legal duty of care has been breached. The formula measures the cost of preventing an accident against the likelihood and seriousness of the potential harm. Not taking the necessary precautions could be considered negligent if the cost of taking those precautions is lower than the expected level of harm which could result from a failure to act.\n\nThe formula is typically expressed in two ways: B &lt; P \u00d7 L or B &lt; P x L.\n\nThe letters correspond to:\n\n- B = Burden of taking precautions\n- P = Probability of harm occurring if precautions aren\u2019t taken\n- L = expected cost if harm arises. [...] ## The Origin of the Hand Formula\n\nThe Hand Formula was developed by Judge Learned Hand in 1947 during a case where a barge boat broke free of its moorings, drifted from the pier ",
+      "best_rank": 11,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://repository.law.umich.edu/mlr/vol86/iss6/11",
+      "title": "\"Explaining Tort Law: The Economic Theory of Landes and Posner\" by Peter C. Carstensen",
+      "domain": "repository.law.umich.edu",
+      "snippet": "Home &gt; Journals &gt; Michigan Law Review &gt; MLR &gt; Volume 86 &gt; Issue 6 (1988)\n\n## Abstract\n\nA Review of The Economic Structure of Tort Law by William M. Landes and Richard A. Posner\n\n## Recommended Citation\n\nPeter C. Carstensen, Explaining Tort Law: The Economic Theory of Landes and Posner, 86 Mich. L. Rev. 1161 (1988).  \nAvailable at:",
+      "best_rank": 11,
+      "query": "Posner economic theory of tort law"
+    },
+    {
+      "url": "https://www.law.uchicago.edu/news/chicagos-best-ideas-faculty-reflect-richard-posners-enduring-influence",
+      "title": "Chicago\u2019s Best Ideas: Faculty Reflect on Richard Posner\u2019s Enduring Influence | University of Chicago Law School",
+      "domain": "law.uchicago.edu",
+      "snippet": "\u201cThe key,\u201d Goldin said, \u201cis identifying the purpose of the statute and reasoning from that.\u201d\n\n## The Common Thread\n\nThe discussion concluded with a question posed by Tom Ginsburg, the Leo Spitz Distinguished Service Professor of International Law and Ludwig and Hilde Wolf Research Scholar. Ginsburg asked the panelists whether they saw a common intellectual style running across Posner\u2019s wide-ranging work.\n\nPicker described Posner as \u201cfearless\u201d in stripping problems down to their essentials. Nou pointed to the clarity of his writing. Masur said Posner, like Seventh Circuit Judges Frank Easterbrook, \u201973 and Diane Wood, understood that the power of judicial opinions is not just to resolve cases, but to shape entire fields of law.\n\nChicago's Best Ideas \u2014 Dick Posner's Greatest Hits\n\n4/23 [...] That framework also clarified the limits of trademark protection. Posner\u2019s analysis helped explain w",
+      "best_rank": 12,
+      "query": "Richard Posner A Theory of Negligence 1972"
+    },
+    {
+      "url": "https://openyls.law.yale.edu/bitstreams/a944c3ad-85d4-4f7f-b624-53f9ed84f5a4/download",
+      "title": "Too Good To Be True: The Positive Economic Theory of Law",
+      "domain": "openyls.law.yale.edu",
+      "snippet": "by J Balkin \u00b7 Cited by 129 \u2014 Landes' and Posner's positive theory of tort law looks at first as if it were merely a scientific explanation of the forces that decide tort cases; tort",
+      "best_rank": 12,
+      "query": "Posner economic theory of tort law"
+    },
+    {
+      "url": "https://torts.jotwell.com/does-the-hand-formula-express-efficiency-or-justice-or-both",
+      "title": "Does the Hand Formula Express Efficiency or Justice? Or Both? - Torts",
+      "domain": "torts.jotwell.com",
+      "snippet": "But the Hand test is also infamous. The test provides that an actor is negligent just in case the burden of taking a precaution (B) is less than the probability of the harm that the precaution would have avoided multiplied by the severity of that harm (PxL). Critics protest that the test is not an accurate account of how the law defines negligence. And more fundamentally, they object that treating this formula as the test of negligence is normatively objectionable, indeed abhorrent. If the burden is only slightly more than the expected harm (the harm\u2019s severity discounted by its probability), the formula declares that the actor may freely impose the risk without fear of tort liability if the risk generates harms\u2013even very serious harms\u2013to others. [...] The Disaggregated Hand Formula, 114\n\nCal. L. Rev.\\__ (forthcoming 2026), available at\n\nSSRN(Mar. 1, 2025).\n\nThe Learned Hand test is both",
+      "best_rank": 12,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://chicagounbound.uchicago.edu/journal_articles/1549",
+      "title": "\"The Positive Economic Theory of Tort Law\" by Richard A. Posner and William M. Landes",
+      "domain": "chicagounbound.uchicago.edu",
+      "snippet": "Home &gt; Scholarship &gt; Articles\n\nRichard A. PosnerFollow William M. LandesFollow\n\n1980\n\nGeorgia Law Review\n\nRichard A. Posner & William M. Landes, \"The Positive Economic Theory of Tort Law,\" 15 Georgia Law Review 851 (1980).\n\nSymposium: Modern Tort Theory\n\n14,679 DOWNLOADS\n\nSince September 25, 2013\n\nLaw Commons\n\nAdvanced Search",
+      "best_rank": 13,
+      "query": "Posner economic theory of tort law"
+    },
+    {
+      "url": "https://scholarship.law.columbia.edu/faculty_scholarship/1347",
+      "title": "\"Tort-Related Risk Costs and the Hand Formula for Negligence\" by Richard S. Markovits",
+      "domain": "scholarship.law.columbia.edu",
+      "snippet": "Hand-type formula for negligence straightforwardly by adding (subtracting) a decrease (an increase) in the sum of potential-injurer and potential-victim risk costs term to (from) the right-hand side of the standard Hand inequality in which the change in risk costs in question is measured on a placement-of-liability assumption that matches the liability-assignment that the use of the revised Hand formula in question will generate, in other categories of cases no such straightforward alteration in the Hand formula will induce the potential injurer to make allocatively-efficient avoidance-decisions in an otherwise-Pareto-perfect world. Thus, as the Article shows, in one category of cases, the alteration in the Hand formula that will induce the potential injurer to make a [...] of some (risk/risk-cost)-reducing avoidance-moves whose private cost to the potential injurer was lower than the to",
+      "best_rank": 13,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://x.com/UChicago/status/2122744073933004870",
+      "title": "The University of Chicago on X: \"Remembering Richard Posner, a pioneer of law and economics who spent decades at @UChicagoLaw and as \u2026\"",
+      "domain": "x.com",
+      "snippet": "# The University of Chicago on X: \"Remembering Richard Posner, a pioneer of law and economics who spent decades at @UChicagoLaw and as \u2026\"\n\nRemembering Richard Posner, a pioneer of law and economics who spent decades at @UChicagoLaw and as a federal appellate judge. He authored more than 3,000 opinions and 50 books and was the most-cited legal scholar of his time.\n\nLearn more: \n\n[Image 1]\n\n- Author: @UChicago (The University of Chicago)\n- Posted: 2026-11-17T17:30:00+00:00\n- Views: 3081\n- Likes: 55\n- Reposts: 8\n- Replies: 3\n- Quotes: 0\n- Bookmarks: 4\n- Mentions: @UChicagoLaw (UChicago Law School)\n- Links: \n\n## People\n\n- @UChicago (The University of Chicago) \u2014 The official feed of #UChicago\u2014one of the world's leading research institutions. Account managed by University Communications.",
+      "best_rank": 13,
+      "query": "Richard Posner A Theory of Negligence 1972"
+    },
+    {
+      "url": "https://abc7chicago.com/post/richard-posner-death-former-federal-appellate-judge-dies-87-university-chicago-law-school-says/20034805",
+      "title": "Richard Posner death: Former federal appellate judge dies at 87, University of Chicago Law School says - ABC7 Chicago",
+      "domain": "abc7chicago.com",
+      "snippet": "\"Posner, who joined the Law School faculty in 1969 and spent 36 years as a judge on the US Court of Appeals for the Seventh Circuit, is widely considered to be the most influential legal scholar of all time and, during his time on the bench, was considered to be among the most powerful jurists outside the Supreme Court,\" the statement read in part. \"He authored thousands of court opinions, hundreds of academic articles, and dozens of books, and was a leading scholar of law and economics, a field born and developed at the University of Chicago beginning in the early 20th century.\" [...] CHICAGO (WLS) -- A man considered one of the most influential legal scholars of his time has died.\n\nRichard Posner was a former federal appellate judge here in Chicago.\n\nPosner was a longtime faculty member at the University of Chicago Law School.\n\nHe was 87 years old.\n\nThe university announced his death i",
+      "best_rank": 14,
+      "query": "Richard Posner A Theory of Negligence 1972"
+    },
+    {
+      "url": "https://economics.brown.edu/sites/default/files/papers/2002-27.pdf",
+      "title": "The Hand Rule And United States v. Carroll Towing Co. Reconsidered",
+      "domain": "economics.brown.edu",
+      "snippet": "The Hand Rule And United States v. Carroll Towing Co. Reconsidered Working Paper No. 2002-27 Allan M. Feldman Jeonghyun Kim Department of Economics Brown University Providence, RI 02912 USA Allan_Feldman@brown.edu Jeonghyun_Kim@brown.edu October 2002 Abstract Judge Learned Hand\u2019s opinion in United States v. Carroll Towing Co. (1947) is canonized in the law and economics literature as the first use of cost-benefit analysis for determining negligence and assigning liability. This paper revisits the original case in which the famous Hand formula was born, and examines whether Judge Hand\u2019s ruling in that case would truly provide correct incentives for efficient precaution. We show that the original rule specified by Judge Hand is different from the usual application of the Hand formula by [...] different from the usual application of the Hand formula by modern law-and-economics theorists in ",
+      "best_rank": 14,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://repository.law.wisc.edu/s/uwlaw/item/30012",
+      "title": "Explaining Tort Law: The Economic Theory of Landes and Posner \u00b7 University of Wisconsin Law School Digital Repository \u00b7 University of Wisconsin Law School Digital Repository",
+      "domain": "repository.law.wisc.edu",
+      "snippet": "Digital Repository University of Wisconsin Law School Search Browse Collections Search Data About the Repository UW Law Library UW Law School Explaining Tort Law: The Economic Theory of Landes and Posner Journal Article View Item About Title Explaining Tort Law: The Economic Theory of Landes and Posner Creator Peter Carstensen Published In Michigan Law Review Date 1988 Volume 86 Bibliographic Citation 86 Mich. L. Rev. 1161 (1988) Collections University of Wisconsin Law School Faculty Scholarship Collection",
+      "best_rank": 14,
+      "query": "Posner economic theory of tort law"
+    },
+    {
+      "url": "https://chicagounbound.uchicago.edu/journal_articles/1823",
+      "title": "\"The Path Away from the Law\" by Richard A. Posner",
+      "domain": "chicagounbound.uchicago.edu",
+      "snippet": "... University of Chicago Law School | 1111 East 60th Street, Chicago, Illinois 60637 | 773.702.9494 | unbound@law.uchicago.edu \u00b7 Privacy Copyright. \u2713. Thanks for",
+      "best_rank": 15,
+      "query": "Richard Posner A Theory of Negligence 1972"
+    },
+    {
+      "url": "https://www.elgaronline.com/monobook/book/9781035303526/9781035303526.xml",
+      "title": "The Economics of Private Law \u2013 The Collected Economic Essays of Richard A. Posner, Volume Two | Elgar Online: The online content platform for Edward Elgar Publishing",
+      "domain": "elgaronline.com",
+      "snippet": "The pioneering work of Judge Richard Posner has brought to light the broad relevance of economics to virtually all areas of law. During the last three decades, Judge Posner has provided seminal contributions to the development of an overarching economic theory of law, with applications including traditional legal subjects, such as torts and contracts, as well as non-standard topics, such as his study of primitive law and ancient customs. This selection of Posner\u2019s essays reveals the importance of economic efficiency as a driving force in the formation of private law. The rigorous and insightful introduction by Francesco Parisi discusses Posner\u2019s unparalleled influence on the evolution of law and economics and the understanding of the economic foundations of private law.",
+      "best_rank": 15,
+      "query": "Posner economic theory of tort law"
+    },
+    {
+      "url": "https://scholarship.law.vanderbilt.edu/vlr/vol54/iss3/10",
+      "title": "\"The Hand Formula in the Draft \"Restatement (Third) of Torts\": Encompas\" by Kenneth W. Simons",
+      "domain": "scholarship.law.vanderbilt.edu",
+      "snippet": "Is he correct? I will argue that he is, and that the Hand formula, suitably defined and explained, is indeed an appropriate general criterion for negligence. At the same time, however, the current Discussion Draft is deficient in some respects. It does not adequately allay the fears of those who worry that the Hand formula will inevitably receive a narrow economic interpretation. It should more clearly underscore that negligence is a species of fault. And it should clarify the unavoidable value judgments inherent in a negligence determination, value judgments that are no less necessary or desirable when the Hand formula is employed to make that determination. At the end of this Paper, I suggest some specific Restatement language that might remedy these deficiencies. [...] ## First Page\n\n901\n\n## Abstract\n\nThe definition of negligence in the draft Restatement (Third) of Torts: General Prin",
+      "best_rank": 15,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://www.law.uchicago.edu/faculty/posner-e",
+      "title": "Eric A. Posner | University of Chicago Law School",
+      "domain": "law.uchicago.edu",
+      "snippet": "\"Four Economic Perspectives on American Labor Law and the Problem of Social Conflict,\" 159 Journal of Institutional and Theoretical Economics 101 (2003). cu\n \"Transfer Regulations and Cost-Effectiveness Analysis,\" 53 Duke Law Journal 1067 (2003). cu\n \"Transitional Justice as Ordinary Justice,\" 117 Harvard Law Review 762 (2003) (with Adrian Vermeule). cu\n \"Probability Errors: Some Positive and Normative Implications for Tort and Contract Law,\" 11 Supreme Court Economic Review 125 (2003). cu\n \"Economic Analysis of Contract Law after Three Decades: Success or Failure?,\" 112 Yale Law Journal 829 (2003). cu\n \"Do States Have a Moral Obligation to Obey International Law?,\" 55 Stanford Law Review 1901 (2003). cu [...] \"The Political Economy of Property Exemption Laws,\" 47 Journal of Law and Economics 19 (2004) (with James Madigan & Richard M. Hynes). cu\n \"Remarks on the Alien Tort Claims Act and",
+      "best_rank": 16,
+      "query": "Posner economic theory of tort law"
+    },
+    {
+      "url": "https://lawreview.uchicago.edu/storied-career-judge-posners-retirement",
+      "title": "A Storied Career: Judge Posner's Retirement | The University of Chicago Law Review",
+      "domain": "lawreview.uchicago.edu",
+      "snippet": "In 1969, then-Professor Posner first published with The Law Review an article offering a new and fundamental critique of the Federal Trade Commission. In the decades since, Posner has offered substantial and often landmark contributions in an array of diverse topics including law and economics, statutory interpretation, Bush v Gore, judicial writing, The Maroonbook, federal law clerks, and privacy.\n\nJudge Posner, in a statement, has said he will \u201ccontinu[e] to teach and publish, with a particular focus on social justice reform.\u201d The Law Review looks forward to reading his future work, but in the meantime, please enjoy this compilation.\n\nLegal Research and Practical Experience  \n  \n 84 UCLR 239 (2017)\n\nPrivacy, Surveillance, and Law  \n  \n 75 UCLR 245 (2008) [...] Economics, Politics, and the Reading of Statutes and the Constitution  \n  \n 49 UCLR 263 (1982)\n\nThe Next Step in the Antitrust ",
+      "best_rank": 16,
+      "query": "Richard Posner A Theory of Negligence 1972"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=gnRMYXTsV5c",
+      "title": "Learned Hand Formula",
+      "domain": "youtube.com",
+      "snippet": "when the standard of care is the reasonably prudent person, juries use their common sense in deciding if the defendant was unreasonable. Learned Hand was uncomfortable with using this unstructured approach, so he decided to explain unreasonableness with the formula B < P x L, where B is the burden of taking adequate precautions, P is the probability of harm, and L is the gravity of the harm. In my last episode, I walked through the analysis of US v. Carroll using this formula. Today, we would call the Hand formula either a cost-benefit or a risk-utility formula. So first, let\u2019s look at it from a cost-benefit perspective. The cost is what the wrongdoer is potentially imposing on society, and the benefit is what the wrongdoer received for his action or inaction. In US v. Carroll, the [...] Welcome to LearnLawBetter. Did you just read US v Carroll and discover the Learned Hand Formula? Are ",
+      "best_rank": 16,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://lawreview.uchicago.edu/celebrating-judge-posners-25-years-bench",
+      "title": "Celebrating Judge Posner's 25 years on the Bench | The University of Chicago Law Review",
+      "domain": "lawreview.uchicago.edu",
+      "snippet": "# Celebrating Judge Posner's 25 years on the Bench\n\n## Essays\n\nThe Young Astronomers  \nDouglas G. Baird\n\nAll the World's the Men's Room  \nMary Anne Case\n\nDeference, Delegation, and Immigration Law  \nAdam B. Cox\n\nConiston Corp v Village of Hoffman Hills: How to Make Procedural Due Process Disappear  \nRichard A. Epstein\n\nLegislative Rules Revisited  \nJacob E. Gersen\n\nJudge Richard Posner on Civil Liberties: Pragmatic Authoritarian Libertarian  \nBernard E. Harcourt\n\nReconstructing Duff and Phelps  \nM. Todd Henderson\n\nPosner on Beanie Babies  \nWilliam M. Landes\n\nJudging Deception  \nSaul Levmore\n\nReforming Entrapment Doctrine in United States v Hollingsworth  \nRichard H. McAdams\n\nPosner on Economic Loss in Tort: EVRA Corp v Swiss Bank  \nThomas J. Miles [...] Carr, Before and After: Power and Sex in Carr v Allison Gas Turbine Division, General Motors Corp  \nMartha Nussbaum\n\nPulling a Rabbi out",
+      "best_rank": 17,
+      "query": "Posner economic theory of tort law"
+    },
+    {
+      "url": "https://linkedin.com/in/richard-posner-4443687a",
+      "title": "Richard Posner",
+      "domain": "linkedin.com",
+      "snippet": "# Richard Posner [...] Description: Richard Posner is the managing partner of Posner Craig Stein (\u201cPCS\u201d) and serves as counsel to TTL Health Law, a full-service firm for health practitioners and businesses. For over 25 years, Mr. Posner has acted for individuals and corporations facing criminal, quasi-criminal and regulatory prosecution. His litigation practice is devoted to serious and complex cases at the trial and appellate level. He frequently conducts trials before judges, juries and regulatory tribunals and argues cases in the Court of Appeal for Ontario. His appellate experience extends to the Divisional Court, the Tax Court of Canada and the Supreme Court of Canada. Mr. Posner advises individuals and corporations under audit and investigation by government and professional regulatory authorities. He [...] by government and professional regulatory authorities. He regularly provide",
+      "best_rank": 17,
+      "query": "Richard Posner A Theory of Negligence 1972"
+    },
+    {
+      "url": "https://www.repository.law.indiana.edu/facpub/385",
+      "title": "\"Uncertainty, Insurance and the Learned Hand Formula\" by Daniel H. Cole, Peter Z. Grossman et al.",
+      "domain": "repository.law.indiana.edu",
+      "snippet": "Law and economics scholars have written extensively about how insurance markets affect the tort system. They have noted the beneficial cost-spreading function of insurance, as well as the detrimental incentive-distorting affects of insurance, stemming from the problems of adverse selection and moral hazard. Surprisingly, however, scholars have overlooked one of the most important salutary functions that insurance serves for the tort system: it provides much of the information that courts need to apply the marginal Learned Hand formula in negligence cases. The Learned Hand formula is an algebraic formula (B = PL), according to which liability turns on the relation between investment in precaution (B) and the product of the probability (P) and magnitude (L) of harm resulting from the [...] (P) and magnitude (L) of harm resulting from the accident. If PL exceeds B, then the defendant should",
+      "best_rank": 17,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://www.jstor.org/stable/24548993",
+      "title": "Revisiting the Learned Hand Formula and Economic Analysis of Negligence on JSTOR",
+      "domain": "jstor.org",
+      "snippet": "* Link account to institutional access. *Have library access?* Log in through your library. Get supportHelp logging inContact us. WorkspaceAdvanced SearchBy subjectBy titlePublishersCollectionsImagesGet supportHelp logging inContact us. Revisiting the Learned Hand Formula and Economic Analysis of Negligence. Journal of Institutional and Theoretical Economics (JITE) / Zeitschrift f\u00fcr die gesamte Staatswissenschaft. Log in through your school or library. Log in through your library . The Learned Hand formula is enshrined in the law-and-economics literature as the centerpiece of the courts' way of determining negligence. The orthodox interpretation of it is the conditional application of the Hand formula contingent on the other party's assumed efficient behavior. Reviewing four tort cases, I show that more consistent explanation for the realized court decisions is the conditional applicatio",
+      "best_rank": 18,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://linkedin.com/in/richard-posner-6788145a",
+      "title": "Richard Posner",
+      "domain": "linkedin.com",
+      "snippet": "# Richard Posner [...] ## Experience\n- Sr. Project Manager at Foresters Financial (Jul 2024 to present)\n- Project Manager at Foresters Financial (Jan 2020 to Jul 2024)\n- Sr. Quality Analyst/QA Lead at Foresters (Nov 2013 to Jan 2020)\n- Manager, New Business at Foresters (Nov 2012 to Nov 2013)\n- Team Leader, New Business & Replacements at Foresters (Sep 2010 to Nov 2012)\n- Compliance Officer/Compliance Consultant at Guardian International (Jan 2009 to Jan 2010)\n\n## Education\n- York University, Bachelor of Arts (B.A.), Political Science and Government [...] ## Skills\ninsurance, advisory, customer advisor, conversion, technology, enterprise modernization, governance, system consolidation, management, operations management, support, corporate, client services, senior project manager, core",
+      "best_rank": 18,
+      "query": "Richard Posner A Theory of Negligence 1972"
+    },
+    {
+      "url": "https://www.reddit.com/r/LawSchool/comments/1y440i/can_someone_please_explain_the_hand_rule_in_tort",
+      "title": "Can someone please explain the Hand Rule in tort law to me like I'm 5?",
+      "domain": "reddit.com",
+      "snippet": "The Hand Formula basically says that if it would be cheaper for you to prevent the injury than the expected losses, you breached a duty of care.",
+      "best_rank": 19,
+      "query": "Hand formula law and economics negligence"
+    },
+    {
+      "url": "https://www.instagram.com/p/DfngEK2Fxf5",
+      "title": "We mourn the loss of Senior Lecturer Richard Allen Posner, a ...",
+      "domain": "instagram.com",
+      "snippet": "We mourn the loss of Senior Lecturer Richard Allen Posner, a longtime University of Chicago Law School scholar, former federal appellate",
+      "best_rank": 20,
+      "query": "Richard Posner A Theory of Negligence 1972"
+    },
+    {
+      "url": "https://www.law.cornell.edu/wex/negligence",
+      "title": "negligence | Wex | US Law | LII / Legal Information Institute",
+      "domain": "law.cornell.edu",
+      "snippet": "The defendant engaged in the creation of risk which resulted in the plaintiff\u2019s harm\n Voluntary undertaking: the defendant volunteered to protect the plaintiff from harm, possibly preventing others from protecting the plaintiff\n Knowledge: the defendant knows or should know that their conduct will harm the plaintiff\n Business/voluntary relationships: certain relationships\u2014such as business owner and customer, innkeeper and guest, landowner and lessee, doctor and patient\u2014create duties of care\n\n#### Breach of Duty of Care\n\nSome courts in the United States use the Hand Formula (created by Judge Learned Hand in United States v. Carroll Towing) to determine if there was a breach of the duty of care to the plaintiff. [...] This formula considers economic costs to the defendant in its approach to assessing liability. The idea is not to eliminate the risk of harm entirely, for complete eliminatio",
+      "best_rank": 20,
+      "query": "Hand formula law and economics negligence"
+    }
+  ]
+}

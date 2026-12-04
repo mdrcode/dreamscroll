@@ -1,0 +1,472 @@
+{
+  "capture": {
+    "id": 276,
+    "created_at": "2026-01-21",
+    "summary": "Richard I. Cook's seminal paper \"How Complex Systems Fail\" outlines fundamental principles of system hazards, defense layers, and catastrophic failure dynamics.",
+    "details": "This text presents the opening principles of \"How Complex Systems Fail\" (1998), a foundational treatise by physician and resilience engineering pioneer Dr. Richard I. Cook. Written while at the University of Chicago's Cognitive Technologies Laboratory, the document distills eighteen key insights into how accidents unfold within intricate socio-technical systems\u2014such as healthcare, aviation, nuclear power generation, and modern computing infrastructure.  The initial principles visible here highlight core tenets of safety science: first, complex systems are inherently hazardous rather than benign; second, these systems rely on extensive, layered defenses across technical, procedural, and organizational realms; and third, catastrophes are almost never caused by a single isolated failure. Instead, severe accidents occur when multiple minor, latent defects coincide to breach defensive barriers simultaneously.  Cook's work revolutionized modern thinking around incident analysis, postmortems, and \"blameless\" culture. It challenged simplistic root-cause attribution and hindsight bias, shifting focus from individual operator error to systemic resilience and adaptive capacity. His ideas remain essential reading across medicine, distributed systems, Site Reliability Engineering (SRE), and high-reliability organizing.",
+    "suggested_searches": [
+      "How Complex Systems Fail Richard Cook",
+      "Resilience engineering principles",
+      "Cognitive Technologies Laboratory University of Chicago",
+      "Systems thinking root cause fallacy"
+    ]
+  },
+  "candidates": [
+    {
+      "url": "https://journal.uptimeinstitute.com/examining-and-learning-from-complex-systems-failures",
+      "title": "Examining and Learning from Complex Systems Failures",
+      "domain": "journal.uptimeinstitute.com",
+      "snippet": "In his seminal article on the topic of complex system failure How Complex Systems Fail, \u008bfirst published in 1998 and still widely referenced today, \u008bDr. Richard I. Cook identifies and discusses 18 core elements of failure in complex systems:  \n 1. Complex systems are intrinsically hazardous systems.  \n 2. Complex systems are heavily and successfully defended against failure.  \n 3. Catastrophe requires multiple failures\u2014\u008bsingle point failures are not enough.  \n 4. Complex systems contain changing mixtures of failures latent within them.  \n 5. Complex systems run in degraded mode.  \n 6. Catastrophe is always just around the corner.  \n 7. Post-accident attribution to a \u008croot cause is fundamentally wrong.  \n 8. Hindsight biases post-accident assessments of human performance. [...] Dr. Cook also points out that human operators are the most adaptable component of complex systems [Element 12], ",
+      "best_rank": 1,
+      "query": "How Complex Systems Fail Richard Cook"
+    },
+    {
+      "url": "https://www.resilience-engineering-association.org/cognitive-artefacts-as-a-window-into-ordinary-work",
+      "title": "Cognitive artefacts as a window into \u201cordinary\u201d work \u2013 Resilience Engineering Association",
+      "domain": "resilience-engineering-association.org",
+      "snippet": "The Cognitive Technology Laboratory (CtL) was a unique research lab. Richard Cook assembled a multidisciplinary team of clinicians and human factors researchers that worked together on challenges clinicians face when working in healthcare systems. Richard, Michael O\u2019Connor, Mark Nunnally, Chris Nemeth, and Allan Klock were the permanent members of the lab, which was housed in the Research Pavilion building at the University of Chicago. Visiting researchers such as Yoel Donchin, Sara Albolino, John Wreathall, Geva Greenfield (nee Vashitz) and myself joined for varied periods of times. For me, as a young researcher that had just finished his PhD, this was an opportunity not only to work with very experienced researchers but also to have direct access to the \u201cfield\u201d \u2013 the operating rooms and [...] have direct access to the \u201cfield\u201d \u2013 the operating rooms and the intensive care units of the Un",
+      "best_rank": 1,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://www.scirp.net/journal/paperinformation?paperid=81632",
+      "title": "Resilience Engineering: An Integrative Review of Fundamental Concepts and Directions for Future Research in Safety Management",
+      "domain": "scirp.net",
+      "snippet": "but it involves a collective aspect, is multifactorial, multilevel and multidimensional; associated with four key principles (anticipation, response, learning and monitoring) and successful outcomes. The gap between work as imagined and work as performed is an important aspect. Studies on resilience engineering have predominantly involved qualitative investigations; with data collected through site observations, safety audits and surveys. Eight research gaps were identified, and suggestions [...] to anticipate, respond, monitor and learn. Five, resilience engineering is about operating as close as possible to the boundaries of failure as part of normal work. This means research on RE should entail normal, everyday work; not simulations. And six, the gap between WAI and WAP is an important facet of RE. [...] \u201cResilience engineering is a sophisticated approach for managing organisational s",
+      "best_rank": 1,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "https://www.adaptivecapacitylabs.com/2022/09/12/richard-cook-a-life-in-many-acts",
+      "title": "The Career, Accomplishments, and Impact of Richard I. Cook: A Life in Many Acts",
+      "domain": "adaptivecapacitylabs.com",
+      "snippet": "as aviation, air traffic control, space operations, and semiconductor manufacturing. This synergy helped produce the first edition of Behind Human Error in 1994 (2nd edition 2010). During this time of intense research, he also completed his Anesthesiology residency at Ohio State (1994) and took a position as Assistant Professor in the Department of Anesthesia & Critical Care at the University of Chicago. He founded the Cognitive technologies Laboratory (CtL) there in 1996, obtaining over $2 million in competitive external research funding over the next 15 years (quite the accomplishment for that time in the history of patient safety). He was promoted to Associate Professor in 2002., and the other by Robert Wears and Kathleen Sutcliffe, Still Not Safe, (2019). [...] He joined the Department of Anesthesiology at the Ohio State University in 1987 as a researcher investigating human performa",
+      "best_rank": 2,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://issa.org/emerging-technology/resilience-engineering-cyber-resilience",
+      "title": "Resilience Engineering vs. Cyber Resilience - ISSA International",
+      "domain": "issa.org",
+      "snippet": "Several key concepts from resilience engineering stand in contrast to the traditional cybersecurity approach:\n\nAdaptive Capacity: Resilience engineering defines resilience as the system\u2019s ability to adjust its functioning in response to both expected and unexpected disruptions. David Woods emphasizes \u201cadaptive capacity,\u201d which refers to how well a system can flex under stress, absorbing shocks and adapting in real-time. [...] Continuous Learning and Adaptation: In resilience engineering, learning from both successes and failures is critical. Rather than waiting for catastrophic failure to learn about system weaknesses, resilience engineers encourage continuous experimentation to identify areas of brittleness or vulnerability. [...] Resilience engineering, a field influenced by experts like David Woods, Dr. Nancy Leveson, Richard Cook, and Erik Hollnagel, takes a broader and more dynamic ",
+      "best_rank": 2,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "https://psychsafety.com/psychological-safety-78-dr-richard-cook",
+      "title": "Dr Richard Cook: How Complex Systems Fail - Psych Safety",
+      "domain": "psychsafety.com",
+      "snippet": "1) Complex systems are intrinsically hazardous systems.  \n2) Complex systems are heavily and successfully defended against failure.   \n3) Catastrophe requires multiple failures \u2013 single point failures are not enough.  \n4) Complex systems contain changing mixtures of failures latent within them.  \n5) Complex systems run in degraded mode.  \n6) Catastrophe is always just around the corner.  \n7) Post-accident attribution to a \u2018root cause\u2019 is fundamentally wrong.  \n8) Hindsight biases post-accident assessments of human performance.  \n9) Human operators have dual roles: as producers & as defenders against failure.  \n10) All practitioner actions are gambles.  \n11) Actions at the sharp end resolve all ambiguity.  \n12) Human practitioners are the adaptable element of complex systems. [...] In 2006 he wrote a paper titled \u201cBeing Bumpable\u201c, which used a story of a patient in hospital to examine the",
+      "best_rank": 2,
+      "query": "How Complex Systems Fail Richard Cook"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=25550685",
+      "title": "How Complex Systems Fail (1998) | Hacker News",
+      "domain": "news.ycombinator.com",
+      "snippet": "TLDR, follow the chain of causes all the way to its ends, realize it may have multiple ends, and don't focus only on the surface stuff or only on the root stuff.\n\nTLDR, follow the chain of causes all the way to its ends, realize it may have multiple ends, and don't focus only on the surface stuff or only on the root stuff.\n\n|  |  |  |\n --- \n|  |  | di4na on Dec 27, 2020  | parent | next (javascript:void(0))   You are making the assumption that causality is useful and exist in these complex systems. Dr Cook base his treaty on what we know from the research of them, which is that these causal links are far less stronger than you think. This means that searching along a causal tree is indeed detrimental fundamentally. | [...] | |  |  |  |  ---  |  |  | di4na on Dec 27, 2020  | parent | next (javascript:void(0))   You are making the assumption that causality is useful and exist in these comp",
+      "best_rank": 3,
+      "query": "How Complex Systems Fail Richard Cook"
+    },
+    {
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1197/j.aem.2004.08.011",
+      "title": "Crafting Information Technology Solutions, Not Experiments, for the ...",
+      "domain": "onlinelibrary.wiley.com",
+      "snippet": "Christopher Nemeth PhD. (cnemeth@uchicago.edu) ; Michael O'Connor MD. Cognitive Technologies Laboratory, University of Chicago, Chicago, IL.",
+      "best_rank": 3,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://tomgeraghty.co.uk/index.php/tag/resilience-engineering",
+      "title": "resilience engineering | Tom Geraghty",
+      "domain": "tomgeraghty.co.uk",
+      "snippet": "Structure the organisation in a way that facilitates adaptation and change. Consider appropriate team topologies to facilitate adaptability.\n\n## In summary\n\nThrough facilitating learning, responding, monitoring, and anticipating threats, we can create resilient organisations. DevOps and psychological safety are two important components of resilience engineering, and resilience engineering (in my opinion) is soon going to be seen as a core aspect of organisational (and digital) transformation. [...] It is only once an engineering team reaches the high performing stage that they can truly deliver high quality services at velocity. By utilising resilience engineering principles and DevOps practices, engineers are supported to take risks, experiment, deploy changes and recover quickly. They can feel comfortable in the knowledge that if something did go wrong, they\u2019d find out straight away, b",
+      "best_rank": 3,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "https://how.complexsystems.fail/citations/BriefLookFront.pdf",
+      "title": "Brief Look at the New Look (Front Page) - How Complex Systems Fail",
+      "domain": "how.complexsystems.fail",
+      "snippet": "Accident Aftermath Hours Days Weeks Months to years Patient centered care Preparing the accident story Formal investigations Figuring out what happened time vulnerabilities, resilience, hazards, expertise, conflicts, dilemmas, pressures \u201cNew Look\u201d learning The usual approach \u201cNew Look\u201d approach \u201cInvestigation\u201d Effective Change Cognitive technologies Laboratory, Department of Anesthesia and Critical Care University of Chicago, Chicago, IL 60637 e-mail: ri-cook@uchicago.edu Copyright \u00a9 1991 - 1999 by R. I. Cook except as noted. All rights reserved Organizational focus on human error. The reactions to failure are: blame & train, sanctions, new , , and technology. These interventions increase complexity and introduce new forms of failure. Cycle repeats. [...] Complex systems fail because of the combination of multiple small failures, each individually insufficient to cause an accident. These",
+      "best_rank": 4,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=49409473",
+      "title": "How Complex Systems Fail (1998) | Hacker News",
+      "domain": "news.ycombinator.com",
+      "snippet": "| |  |  |  |  ---  |  |  | tptacek 86 days ago  | root | parent | next (javascript:void(0))   All things equal you're always better off ruthlessly killing complexity. Cook (I know you're not rebutting him) is focused on the problem of unavoidably complex systems. A big server running a single instance of Postgres is great, and you should absolutely use that architecture if you can. But real-world constraints can break the architecture: need it running in multiple locations, with a single global view, with strictly bounded propagation times (for instance: because you're running a routing protocol): it's still just a database problem, but now it's a much more complex one. And then, naturally, you can get complexity just by building stuff on top of that big database server, and other things [...] |  |  | tptacek 86 days ago  | root | parent | next (javascript:void(0))   All things equal you",
+      "best_rank": 4,
+      "query": "How Complex Systems Fail Richard Cook"
+    },
+    {
+      "url": "https://www.resilience-engineering-association.org/resources/where-do-i-start",
+      "title": "Resilience engineering: Where do I start? \u2013 Resilience Engineering Association",
+      "domain": "resilience-engineering-association.org",
+      "snippet": "Anticipate threats and opportunities. It is required to go beyond risk analysis and have the requisite imagination to see what may happen, and see key aspects of the future (Westrum, 1993). It is not only about identifying single events, but how parts may interact and affect each other. This ability addresses how to deal with the irregular events, possibly even unexpected events thereby allowing the organization to cope with the potential. [...] ## Complex systems\n\nEver wonder why resilience engineering advocates natter on about \u201cno root cause?\u201d\n\nA recurring theme in resilience engineering is about reasoning holistically about systems, as opposed to breaking things up into components and reasoning about components separately. This perspective is known as systems thinking, which is a school of thought that has been influential in the resilience engineering community. [...] Woods introduce",
+      "best_rank": 4,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "https://brent.huisman.pl/how-complex-systems-fail",
+      "title": "How complex systems fail | Brent Huisman",
+      "domain": "brent.huisman.pl",
+      "snippet": "## How complex systems fail\n\n1 September 2026\nsociety, organisation\n\nThis is a summary of (some) knowledge of Richard I. Cook, who obtained this knowledge through his study of and experience in healthcare. I imagine a complex system is the \u2018hospital\u2019, or \u2018healthcare\u2019, or \u2018healthcare plan\u2019.\n\nThese \u2018rules\u2019 are not about failure, nor about healthcare. My place of employment fits very well. Now I\u2019m going to brood on how I can use this information in how I deal with this particular complex system: where can I be most effective and use my skills best?\n\nCC-BY 2007-2026, Brent Huisman. Get in touch. Updated on 2026 09 28.",
+      "best_rank": 5,
+      "query": "How Complex Systems Fail Richard Cook"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Richard_Cook_(safety_researcher)",
+      "title": "Richard Cook (safety researcher) - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "snippet": "In 2011, Cook served on an advisory panel for the Institute of Medicine on the topic of Health IT and Patient Safety. In the final published report, he wrote a dissent where he argued that health IT software should be regulated as a class III medical device.\\\n\n## How complex systems fail\n\n\\[edit]\n\nIn 1998, Cook wrote a treatise titled How Complex Systems Fail, republished in the book Web Operations: Keeping the Data on Time,\\ and Hindsight magazine,\\ where he identified eighteen characteristics of complex system failure modes.\n\nIn 2012, Cook gave a talk on the topic at the O\u2019Reilly Velocity conference.\\\n\n## New look\n\n\\[edit]\n\nCook was a proponent of what came to be known as the \"new look\" of safety\\\\\\ (referred to by Sidney Dekker as the \"new view\"\\). [...] # Richard Cook (safety researcher)\n\nRichard I. Cook\n\nBorn(1953-05-03)May 3, 1953\n\nDiedAugust 31, 2022(2022-08-31) (aged69)\n\nEducatio",
+      "best_rank": 5,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://www.sciencedirect.com/topics/engineering/resilience-engineering",
+      "title": "Resilience Engineering - an overview | ScienceDirect Topics",
+      "domain": "sciencedirect.com",
+      "snippet": "departing from traditional safety approach, resilience engineering defines success as the ability of the system to monitor the changing shape of safety risks and take timely actions before the damage occurs (Dekker et al., 2008). Thus, from the perspective of resilience engineering, this ability is important to adapt the system to match with the operational conditions (Pillay and Morel, 2020). Failure, in this context, is clearly the absence of this ability, when required (Madni and Jackson, [...] an accident as a failure of system in dealing with risks, instead it represents that the system has failed in the adaptations requisite to deal with the real-world complexity (Trinh et al., 2018). Resilience engineering approach is, therefore, tries to create the foresight ability in order to anticipate and recognise the changing risk profile, prior to any failure or harm happens (Woods and Hol",
+      "best_rank": 5,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "https://psnet.ahrq.gov/perspective/building-safety-program-using-principles-resilience-engineering",
+      "title": "Building a Safety Program Using Principles of Resilience Engineering | PSNet",
+      "domain": "psnet.ahrq.gov",
+      "snippet": "field of resilience engineering focuses on learning proactively about how things usually go well and developing ways of supporting the same.(2) Rather than reduce variability and mitigate error, resilience engineering strives to enhance the system's capabilities identified within the resilience framework. [...] In reality, the risks, adaptations, and workarounds that are typically identified through retrospective incident analyses are always present, and\u2014along with individual and team capabilities related to situation awareness, adaptation, and coordination\u2014they serve to enable resilient functioning. The actions, processes, and relationships that enable or represent these capabilities mostly remain hidden, or are seldom studied, particularly in the absence of noticeable events. The field of resilience [...] other capabilities. From an incident analysis standpoint, this framework implies ",
+      "best_rank": 6,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "https://scholar.google.com/citations?user=dprKODEAAAAJ&hl=en",
+      "title": "\u202aRichard I. Cook\u202c - \u202aGoogle Scholar\u202c",
+      "domain": "scholar.google.com",
+      "snippet": "directions for measuring and maintaining safety in complex systems S Dekker, E Hollnagel, D Woods, R Cook Lund University School of Aviation 1, 1-6 , 2008 279 2008 Resilience and resilience engineering in health care RJ Fairbanks, RL Wears, DD Woods, E Hollnagel, P Plsek, RI Cook Joint Commission journal on quality and patient safety 40 (8), 376-383 , 2014 254 2014 Collaborative cross-checking to enhance resilience ES Patterson, DD Woods, RI Cook, ML Render Cognition, Technology & Work 9 (3), 155-162 , 2007 253 2007 Minding the gaps: creating resilience in health care E Hollnagel 233 2000 How complex systems fail RI Cook Cognitive Technologies Laboratory, University of Chicago. Chicago IL, 64-118 , 1998 224 1998 BIS monitoring to prevent awareness during general anesthesia MF O\u2019Connor, SM [...] a model of system dynamics and consequences for patient safety R Cook, J Rasmussen Quality and",
+      "best_rank": 6,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://ieeexplore.ieee.org/iel5/3468/29597/01344116.pdf",
+      "title": "Insights From the Study of Technical Work in Healthcare - IEEE Xplore",
+      "domain": "ieeexplore.ieee.org",
+      "snippet": "University, Cincinnati, OH, in 2003. He is a Research Associate at the Cognitive Technologies Laboratory, University of Chicago,. Chicago, IL, where he",
+      "best_rank": 7,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://psychsafety.com/psychological-safety-resilience-engineering",
+      "title": "Resilience Engineering - Psych Safety",
+      "domain": "psychsafety.com",
+      "snippet": "To reiterate: Resilience is the capability of being able to:\n\n Anticipate (by looking)\n Detect (by sensing and synchronising)\n Respond (by acting)\n Learn (by introspection and investigation)\n\nIf Resilience Engineering is about \u201csystems\u201d both anticipating and adapting to unforeseen events, the psychological safety of the people who form part of these systems is an essential component of resilience, alongside expertise, equipment, etc. \n\n## Psychological Safety [...] Because RE includes the word \u201cengineering\u201d, it can lead us to think of mechanical, structural, or software engineering, which is maybe a little misleading. In fact, at its core, RE is about people. As Erik Hollnagel has said repeatedly (Hollnagel & Woods, 2006), resilience is about what a system can do as opposed to something a system has. This includes considering a system\u2019s capacity to anticipate, synchronise, respond and le",
+      "best_rank": 7,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=dPFw2ckWZyY",
+      "title": "208. How Complex Systems Fail",
+      "domain": "youtube.com",
+      "snippet": "[2:41] into the pennsylvania electrical grid this sort of event sometimes called a normal accident is the wheelhouse of dr richard i cook a\n[2:49] physician and researcher who spent a lot of time thinking about how and why things like nuclear power plants medical devices spacecraft and\n[2:56] other important systems with lots of moving parts stopped working after picking apart dozens of high-profile disasters like three mile island\n[3:04] he's developed a compelling model for system failure that's much different than the way that i'm used to thinking about things cook's\n[3:11] high level analysis of how systems fail goes something like this humans don't build complex systems just for the hell of it [...] [7:59] one bad choice leads to all sorts of counterproductive nonsense we add more moving parts to the system to take humans out of the loop\n[8:07] we change the policies and processes o",
+      "best_rank": 7,
+      "query": "How Complex Systems Fail Richard Cook"
+    },
+    {
+      "url": "https://safetyinsights.org/2022/11/04/how-complex-systems-fail-a-classic-from-richard-cook",
+      "title": "How complex systems fail (a classic from Richard Cook) \u2013 SafetyInsights.org",
+      "domain": "safetyinsights.org",
+      "snippet": "Source: Cook, R. I. (1998). How complex systems fail. Cognitive Technologies Laboratory, University of Chicago. Chicago IL, 64-118.\n\nLink to the LinkedIn article: [...] Another classic from Richard Cook, where he covers 18 principles on how complex systems fail.\n\nThe paper is brief, freely accessible and an easy read.\n\nI\u2019ve extracted the 18 principles with a small text description in the below images.\n\nSome random highlights for me are: [...] - Hindsight bias, such as following incidents, \u201cremains the primary obstacle to accident investigation, especially when expert human performance is involved.\u201d\n- All ambiguity in risk and performance \u201cis resolved by actions of practitioners at the sharp end\u201d, whether fortuitous or not.\n- Human practitioners \u201care the adaptable element of complex systems\u201d. It\u2019s humans that dynamically adapt on a moment-to-moment basis \u2013 not formalised management system",
+      "best_rank": 8,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://www.sei.cmu.edu/blog/system-resilience-part-7-16-guiding-principles-for-system-resilience",
+      "title": "System Resilience Part 7: 16 Guiding Principles for System Resilience | CMU Software Engineering Institute",
+      "domain": "sei.cmu.edu",
+      "snippet": "When it is vital to avoid the disruption of mission-critical capabilities, a layered defense-in-depth is commonly used. Each additional resilience technique increases system complexity, however, and excessive complexity paradoxically decreases resilience. Thus, resilience engineering must balance the number and types of resilience techniques against the complexity that they add to the system's architecture, design, and implementation.\n\nWrapping Up and Looking Ahead [...] There are many ways that critical assets can be harmed by adverse conditions and events. Certain conditions or events, however, may not disrupt mission-critical capabilities. Resilience engineering should therefore concentrate on harm that disrupts mission-critical capabilities.\n\nExpect Adversities [...] The goal of system resilience is to ensure that mission-critical capabilities are not disrupted by adverse conditions ",
+      "best_rank": 8,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "https://www.adaptivecapacitylabs.com/BriefLookAtTheNewLook.pdf",
+      "title": "A brief look at the New Look in complex system failure, error, safety ...",
+      "domain": "adaptivecapacitylabs.com",
+      "snippet": "A brief look at the New Look in complex system failure, error, safety, and resilience Copyright \u00a9 1991 - 2004 by R. I. Cook except as noted. All rights reserved Organizational focus on human error. The reactions to failure are: blame & train, sanctions, new , , and technology. These interventions increase complexity and introduce new forms of failure.\nreactions to failure regulations rules Bad Outcome Retrospective Review Classification Shift in loci of failures More complex, brittle system Human Error Overt Mechanical Failure Complex System Failure Remedial action Quiet period 85% 15% 0% Cycle of Error Work at the sharp end inevitably encounters competing demands for production and failure-free performance. Action resolves all dilemmas.\nSuccessful operations are the rule. Failure is rare. [...] For additional materials visit www.ctlab.org The Search for Sources of Resilience Readings - ",
+      "best_rank": 9,
+      "query": "How Complex Systems Fail Richard Cook"
+    },
+    {
+      "url": "https://www.humanfactorshealthcare.com/p/richard-i-cook.html",
+      "title": "Human Factors in Healthcare: Richard I. Cook",
+      "domain": "humanfactorshealthcare.com",
+      "snippet": "01. Cook, R. I., & Woods, D. D. (1994). Operating at the sharp end: the complexity of human error. In Human error in medicine. CRC Press.\n02. Woods, D. D., Johannesen, L. J., Cook, R. I., & Sarter, N. B. (1994). Behind human error: Cognitive systems, computers and hindsight. Dayton Univ Research Inst (Urdi) OH.\n03. Cook, R. I., & Woods, D. D. (1996). Adapting to new technology in the operating room. Human factors, 38(4), 593-613.\n04. Cook, R. I. (1998). How complex systems fail. Cognitive Technologies Laboratory, University of Chicago. Chicago IL, 64-118.\n05. Cook, R. I., Woods, D. D., & Miller, C. (1998). A tale of two stories: contrasting views of patient safety. The Foundation. [...] 06. Cook, R. I., Render, M., & Woods, D. D. (2000). Gaps in the continuity of care and progress on patient safety. Bmj, 320(7237), 791-794.\n07. Woods, D. D., & Cook, R. I. (2002). Nine steps to move forwa",
+      "best_rank": 9,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://ukresilienceacademy.org/develop/professional-pathways/resilience-engineering",
+      "title": "Resilience Engineering - UK Resilience Academy",
+      "domain": "ukresilienceacademy.org",
+      "snippet": "Focuses on designing and implementing systems and infrastructure that can withstand, adapt to, and recover from various shocks and stressors. This role applies engineering principles to enhance the resilience of critical infrastructure and technical systems through risk mitigation, failure analysis, and adaptive design. Collaboration with stakeholders in urban planning, transportation, utility management, and cybersecurity ensure that resilience is integrated into design, maintenance, and [...] maintenance, and operational processes. [...] Develop\n\n# Resilience Engineering\u200b\n\nHome &gt; Develop &gt; Professional pathways &gt; Resilience Engineering\n\n## Resilience Engineering\u200b Role Family\n\n### (Senior) Resilience Engineer",
+      "best_rank": 9,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "https://www.amazon.com/Resilience-Engineering-Practice-Guidebook-Ashgate/dp/1472420748",
+      "title": "Resilience Engineering in Practice: A Guidebook (Ashgate Studies ...",
+      "domain": "amazon.com",
+      "snippet": "A guidebook on resilience engineering that explores four essential abilities: responding, monitoring, anticipating, and learning, with practical case studies",
+      "best_rank": 10,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "https://qualityeng.substack.com/p/how-software-systems-fail-part-1",
+      "title": "How software systems fail: Part 1 - Products - by Jit Gosai",
+      "domain": "qualityeng.substack.com",
+      "snippet": "# How Complex Systems Fail by Dr Richard Cook\n\nIn 1998, Dr. Richard Cook wrote a fascinating paper called How complex systems fail, which lists 18 characteristics of what can cause catastrophic failure in large complex systems. Richard was probably not just thinking about software systems when he wrote this but any system that involved people, especially within the medical field - he was an anaesthesiologist, a professor, and a software engineer. [...] ## Key insight\n\nDr Richard Cook's 18 characteristics of how complex systems fail can help quality engineers identify the patterns that result in quality being lost at the product, process and people layers of organisations, allowing them to support engineering teams to build quality in. This post looks at how quality can be lost at the product layer.\n\n# Three key takeaways [...] In around 2010, John Allspaw of 10+ Deploys Per Day: Dev and ",
+      "best_rank": 10,
+      "query": "How Complex Systems Fail Richard Cook"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/228797158_How_complex_systems_fail",
+      "title": "(PDF) How complex systems fail - ResearchGate",
+      "domain": "researchgate.net",
+      "snippet": "Cognitive technologies Laboratory University of Chicago 1) Complex systems are intrinsically hazardous systems. rather of all human cognition about past events",
+      "best_rank": 10,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://www.adaptivecapacitylabs.com/HowComplexSystemsFail.pdf",
+      "title": "How Complex Systems Fail - Adaptive Capacity Labs",
+      "domain": "adaptivecapacitylabs.com",
+      "snippet": "How Systems Fail Copyright \u00a9 1998, 1999, 2000 by R.I.Cook, MD, for CtL Revision D (00.04.21) Page 1 How Complex Systems Fail (Being a Short Treatise on the Nature of Failure; How Failure is Evaluated; How Failure is Attributed to Proximate Cause; and the Resulting New Understanding of Patient Safety) Richard I. Cook, MD Cognitive technologies Laboratory University of Chicago 1) Complex systems are intrinsically hazardous systems. All of the interesting systems (e.g. transportation, healthcare, power generation) are inherently and unavoidably hazardous by the own nature. The frequency of hazard exposure can sometimes be changed but the processes involved in the system are themselves intrinsically and irreducibly hazardous. It is the presence of these hazards that drives the creation of [...] at the New Look in error, safety, and failure of complex systems. (Chicago: CtL). Woods & Cook (19",
+      "best_rank": 11,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Resilience_engineering",
+      "title": "Resilience engineering - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "snippet": "In particular, resilience engineering researchers study how people are able to cope effectively with complexity to ensure safe system operation, especially when they are experiencing time pressure. Under the resilience engineering paradigm, accidents are not attributable to human error. Instead, the assumption is that humans working in a system are always faced with goal conflicts and limited resources, requiring them to constantly make trade-offs while under time pressure. When failures [...] ### The centrality of expertise and experience\n\n[edit]\n\nExpert operators are an important source of resilience within systems. These operators become experts through previous experience in dealing with failures.\n\n### Risk is unavoidable\n\n[edit]\n\nUnder the resilience engineering perspective, the operators are always required to trade off risks. As a consequence, in order to create safety, it is some",
+      "best_rank": 11,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "https://how.complexsystems.fail",
+      "title": "How Complex Systems Fail",
+      "domain": "how.complexsystems.fail",
+      "snippet": "# How Complex Systems Fail\n\n(Being a Short Treatise on the Nature of Failure; How Failure is Evaluated; How Failure is Attributed to Proximate Cause; and the Resulting New Understanding of Patient Safety)\n\nRichard I. Cook, MD   \n Cognitive Technologies Labratory   \n University of Chicago\n\n1. ## Complex systems are intrinsically hazardous systems. [...] Cook, Render, Woods (2000). Gaps in the continuity of care and progress on patient safety. British Medical Journal 320: 791-4.\n Cook (1999). A Brief Look at the New Look in error, safety, and failure of complex systems. (Chicago: CtL).\n Woods & Cook (1999). Perspectives on Human Error: Hindsight Biases and Local Rationality. In Durso, Nickerson, et al., eds., Handbook of Applied Cognition. (New York: Wiley) pp. 141-171.\n Woods & Cook (1998). Characteristics of Patient Safety: Five Principles that Underlie Productive Work. (Chicago: CtL)\n C",
+      "best_rank": 11,
+      "query": "How Complex Systems Fail Richard Cook"
+    },
+    {
+      "url": "https://www.ice.org.uk/news-views-insights/inside-infrastructure/principles-to-help-engineers-create-resilient-infrastructure",
+      "title": "6 principles to help engineers create resilient infrastructure",
+      "domain": "ice.org.uk",
+      "snippet": "1. Resilient infrastructure must be able to adaptively transform \u00b7 2. Resilient infrastructure must be environmentally integrated \u00b7 3. Resilient",
+      "best_rank": 12,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "http://itc.conversationsnetwork.org/shows/detail5328.html",
+      "title": "Richard Cook | How Complex Systems Fail - IT Conversations",
+      "domain": "itc.conversationsnetwork.org",
+      "snippet": "... University of Chicago. Dr. Cook was a member of the Board of the ... Series producer: Sathyaish Chakravarthy. Photo: Cognitive Technologies Laboratory.",
+      "best_rank": 12,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://www.kitchensoap.com/2009/11/12/how-complex-systems-fail-a-webops-perspective",
+      "title": "How Complex Systems Fail: A WebOps Perspective \u2013 Kitchen Soap",
+      "domain": "kitchensoap.com",
+      "snippet": "Skip to content\n\nKitchen Soap\n\nThoughts on systems safety, software operations, and sociotechnical systems.\n\n# How Complex Systems Fail: A WebOps Perspective\n\nNovember 12, 2009  by allspaw\n\nI guess I\u2019m late on getting to this, but How Complex Systems Fail by Richard Cook is excellent.\n\nLet me start with this: I don\u2019t think I can overstate how right-on this paper is, with respect to the challenges, solutions, observations, and concerns involved with operating a medium to large web infrastructure. I found this via @benjaminblack, and I agree with him 100%: this should be considered required reading for anyone in our industry. I\u2019m not sure if Cook ever thought that his paper would apply to web infrastructure, but I think it can and does. Please take 30 minutes right now and read it. \ud83d\ude42 [...] Emphasis on \u201cSafety cannot be purchased or manufactured; it is not a feature that is separate from th",
+      "best_rank": 12,
+      "query": "How Complex Systems Fail Richard Cook"
+    },
+    {
+      "url": "https://perspectives.mvdirona.com/2020/03/how-complex-systems-fail",
+      "title": "How Complex Systems Fail \u2013 Perspectives",
+      "domain": "perspectives.mvdirona.com",
+      "snippet": "My belief is you have to chase ever even apparently small nits that hardly had anything to do with the failure all the way down to first principles whether they be in hardware, software, or operator actions or risk the complex system will decay at an accelerating pace and lose availability over time.\n\n         Reply\n5.  Yury says:\n\n   March 26, 2020 at 8:37 pm\n\n   I enjoyed watching Dr. Cook presentation/keynote on YT (Velocity conference). From there I learned about Jens Rasmussen \u201cboundary of acceptable performance\u201d model (available here:  )\n\n   Reply\n\n     James Hamilton says:\n\n     March 27, 2020 at 1:56 pm [...] For new feature development, I can relate to the new failure paths that we add to a well understood system. I think this could be attributed to increased entropy in the system and lack of training of operators/development of operational tools, to reduce it. So far I think re",
+      "best_rank": 13,
+      "query": "How Complex Systems Fail Richard Cook"
+    },
+    {
+      "url": "https://psychology.uchicago.edu/research/labs",
+      "title": "Labs | Department of Psychology",
+      "domain": "psychology.uchicago.edu",
+      "snippet": "Phil the Phoenix Logo THE UNIVERSITY OF CHICAGO\n\nUC  Logo\n\nUC  Logo\n\n Research\n Labs\n Centers and Institutes\n Join a Study\n\n# Labs\n\nThe Attention, Perception, & EXperience Lab, or APEX Lab for short, is directed by Dr. Howard C. Nusbaum. We aim to develop our scientific understanding of how our experiences direct and shape our attention and, ultimately, determine how we perceive and understand the world. Language is one main area of focus, but we also study the processes by which we make decisions and the role of experience and attention in such processes.\n\nThe Awh/Vogel Lab studies the interactions between visual working memory and selective attention using a combination of psychophysical and electrophysiological methods. [...] The Goldin-Meadow Laboratory is a research lab at the University of Chicago in the Department of Psychology headed by Susan Goldin-Meadow. The lab is composed of",
+      "best_rank": 13,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://sebokwiki.org/wiki/System_Resilience",
+      "title": "System Resilience - SEBoK",
+      "domain": "sebokwiki.org",
+      "snippet": "A taxonomy describing the fundamental objectives of resilience and the means for achieving those objectives is valuable to the engineer developing a resilient design. It is important to distinguish \u201cfundamental objectives\u201d from \u201cmeans objectives\u201d and their impact on trades and engineering decision-making (Clemen & Reilly 2001; Keeney 1992). [...] Resilience has commonality and synergy with many other quality characteristics. Examples include availability, environmental impact, survivability, maintainability, reliability, operational risk management, safety, security, and quality. This group of quality characteristics forms what is called loss-driven systems engineering (LDSE), because they focus on potential losses involved in developing and using systems (INCOSE 2020). These areas frequently share the assets considered, losses [...] Winstead, M., D. Hild, & M. McEvilley. \u201cPrinciples of ",
+      "best_rank": 13,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "https://how.complexsystems.fail/citations/SOAR-BHE-original.pdf",
+      "title": "CSERIAC",
+      "domain": "how.complexsystems.fail",
+      "snippet": "We can try to police practitioner activities more closely. However, many of the changes occurring in large complex systems, including those made in the name of reducing the human error prob- lem, may make these systems more brittle and increase the apparent contribution of human error (Cook and Woods, 1994). In response to incidents, organizations generate more rules, regulations, policies, and procedures that make it more likely that practitioners will be found to have erred by post incident analyses (i.e., erred in the sense of being discrepant with some aspect of standard policies). Emphasis on increas- ing efficiency generates more pressure on practitioners, exacerbating double binds. Increased use of technology can create new burdens and complexities for already beleaguered [...] built by a Danish King. The castle was large, with many rooms and corridors, and it was easy to get lost",
+      "best_rank": 14,
+      "query": "How Complex Systems Fail Richard Cook"
+    },
+    {
+      "url": "https://imb.uchicago.edu/cognition",
+      "title": "Cognition | Institute for Mind and Biology",
+      "domain": "imb.uchicago.edu",
+      "snippet": "Department of Psychology and The College Professor Bainbridge received her B.A. in Cognitive Science from Yale University, studying both visual neuroscience and human-robot interaction. After a year-long research internship in robotics at the University of Tokyo, she completed her Ph.D in Brain & Cognitive Sciences at the Massachusetts Institute of Technology, studying vision and memory. She then completed postdoctoral training in the Laboratory of Brain and Cognition at the National Institute of Mental Health before coming to the University of Chicago. Her research focuses on the cognitive neuroscience of perception and memory, looking at how certain items are intrinsically more memorable than others, and how the brain is sensitive to this information. She also explores the visual [...] COGNITION We study memory, learning, attention and decision-making in different model organisms Edwar",
+      "best_rank": 14,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://ui.adsabs.harvard.edu/abs/2012JLPPI..25..233D/abstract",
+      "title": "Resilience engineering of industrial processes: Principles and ...",
+      "domain": "ui.adsabs.harvard.edu",
+      "snippet": "The aim of this work is to propose the principles and factors that contribute to the resilience of a process. Both are identified based on literature reviews",
+      "best_rank": 14,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "https://www.academia.edu/24829637/Resilience_engineering_of_industrial_processes_Principles_and_contributing_factors",
+      "title": "(PDF) Resilience engineering of industrial processes: Principles and ...",
+      "domain": "academia.edu",
+      "snippet": "Key takeaways. sparkles. AI \u00b7 Resilience in industrial processes involves rapid recovery from disturbances, enhancing safety and minimizing consequences. \u00b7 The",
+      "best_rank": 15,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "https://learninglab.uchicago.edu/Research.html",
+      "title": "Research",
+      "domain": "learninglab.uchicago.edu",
+      "snippet": "Research\n\nThe Learning Lab at the University of Chicago seeks to understand the basic mechanisms of learning, their development, and how they function in dynamic, complex, everyday settings.  We believe that this integrated approach will help us develop both rich theory and well-supported insights into optimizing educational practices.\n\nDiverse Methodologies:\n\nLearning lab researchers use a range of settings and methodologies to study preschool through undergraduate learners.  Studies take place in the laboratory or in the everyday environments of homes, math and science classrooms, and museums.  We use experiments and computational simulations, video-based studies of naturally-occurring learning interactions, cross-cultural comparisons, and longitudinal data analysis. [...] Many of our studies investigate the way children begin to produce, and learn from, metaphors and analogies. A part",
+      "best_rank": 15,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/randomwalker_how-complex-systems-fail-is-a-four-page-activity-7322941656377311234-fMOv",
+      "title": "\u201cHow Complex Systems Fail\u201d is a four page paper that had a profound effect on how I think about the world. \n\nMy first thought was that it was a very insightful analysis of software engineering\u2026 | Arvind Narayanan | 25 comments",
+      "domain": "linkedin.com",
+      "snippet": "Complex systems are heavily and successfully defended against failure\nThe high consequences of failure lead over time to the construction of multiple layers of defense against failure. These defenses include obvious technical components (e.g. backup systems, \u2018safety\u2019 features of equipment) and human components (e.g. training, knowledge) but also a variety of organizational, institutional, and regulatory defenses (e.g. policies and procedures, certification, work rules, team training). The effect of these measures is to pr [...] \u201cHow Complex Systems Fail\u201d is a four page paper that had a profound effect on how I think about the world.\nMy first thought was that it was a very insightful analysis of software engineering failures. Observations like \u201cComplex systems run in degraded mode\u201d and \u201cRoot-cause attribution is fundamentally wrong\u201d are both profound yet totally relatable if you\u2019ve encoun",
+      "best_rank": 15,
+      "query": "How Complex Systems Fail Richard Cook"
+    },
+    {
+      "url": "https://biologicalsciences.uchicago.edu/news/richard-cook-obituary",
+      "title": "Richard I. Cook, MD, 1953-2022 | Biological Sciences Division | The University of Chicago",
+      "domain": "biologicalsciences.uchicago.edu",
+      "snippet": "Dr. Cook was a clear-thinking scholar and a superb communicator who had the courage to dissent from the prevailing opinion. He influenced the trajectory of healthcare delivery, patient safety, and medical device design through his multi-faceted career as a physician, anesthesiologist, and software engineer. His research on systems failure informed work to develop new designs for technology and digital tools to support cognitive work by practitioners instead of burdening it with additional constraints and disruptions at critical moments. [...] He thought actively and creatively about safety and how complex systems fail for the past two decades and helped change how people think about these issues in aviation, space exploration, health care, and software systems. You can find a lengthy synopsis of his life and wide-ranging influence published here by Adaptive Capacity Labs, a company Dr. C",
+      "best_rank": 16,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://www.ihi.org/learn/courses/beyond-hro-human-centered-resilience-engineering",
+      "title": "Beyond HRO: Human-Centered Resilience Engineering as a Future-Ready Framework for Patient Safety | Institute for Healthcare Improvement",
+      "domain": "ihi.org",
+      "snippet": "The Beyond HRO program blends expert faculty guidance with interactive learning and real-world application. Over 12 weeks, participants will explore new ways of thinking about complexity, address the persistent disconnect between safety and clinical operations, and practice applying resilience engineering principles to their organizations. Each session is designed to introduce high-level models and tools, challenge assumptions, spark fresh insights, and equip leaders with practical strategies [...] > Did you miss the last informational call? Watch the Recording\n\nIn this course, you\u2019ll gain practical skills and tools to reframe your approach to safety, strengthen existing programs, and apply resilience engineering principles directly to your daily work. You\u2019ll learn how to move beyond the frustration of traditional methods by balancing proven approaches with advanced safety science and ap",
+      "best_rank": 16,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "https://cmbrl.ahs.uic.edu",
+      "title": "Cognitive Motor Balance Rehabilitation Laboratory | University of ...",
+      "domain": "cmbrl.ahs.uic.edu",
+      "snippet": "Our ongoing and future work focuses on designing, developing, and implementing these evidence-based technologies to enhance the quality of life for those we",
+      "best_rank": 17,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://linkedin.com/in/richard-cook-67987020",
+      "title": "Richard Cook",
+      "domain": "linkedin.com",
+      "snippet": "# Richard Cook\n\nHeadline: Head of Data & Analytics at Marsh Commercial\nCurrent role: Head Of Data Insights & Analytics\nSeniority: Head, Research\nLocation: United Kingdom\nExperience: 22 years 6 months\nLinkedIn: www.linkedin.com/in/richard-cook-67987020 \u00b7 11,322 followers\nDescription: Data doesn't have insights. People do. That's shaped 15 years of my career.\u2026 [...] ## Experience\n- Head of Data Insights & Analytics at The Access Group (Mar 2024 to present)\n- Head of Data & Analytics at Marsh Commercial (Aug 2019 to Mar 2024)\n- Strategy & Business Intelligence Analyst at Jelf (May 2018 to Aug 2019)\n- Business Intelligence Developer (Qlik) at Stonewater (Aug 2017 to Apr 2018)\n- Application Development Analyst / Programmer Lead (QlikView) at Jelf Group plc (Marsh) (Jan 2008 to Aug 2017)\n- CSU / IT Manager at Jelf Group plc (Marsh) (Feb 2006 to Jan 2008)\n\n## Education\n- Bournemouth & Poole Col",
+      "best_rank": 17,
+      "query": "How Complex Systems Fail Richard Cook"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32406955",
+      "title": "Toward General Principles for Resilience Engineering - PubMed",
+      "domain": "pubmed.ncbi.nlm.nih.gov",
+      "snippet": "The field of resilience engineering identifies basic system or organizational qualities (e.g., abilities for learning) that are associated with",
+      "best_rank": 17,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "https://www.aisafetybook.com/textbook/introduction-to-complex-systems",
+      "title": "5.2: Introduction to Complex Systems | AI Safety, Ethics, and Society Textbook",
+      "domain": "aisafetybook.com",
+      "snippet": "8.5\n\nNational Governance\n\n8.6\n\nInternational Governance\n\n8.7\n\nCompute Governance\n\n8.8\n\nConclusion\n\n9. Appendices\n\n9.1\n\nApp. A: Normative Ethics\n\n10.1\n\nApp. B: Utility Functions\n\n11.1\n\nApp. C: Reinforcement Learning\n\n12.1\n\nApp. D: Long-Tailed and Thin-Tailed Distributions\n\n13.1\n\nApp. E: Evolutionary Game Theory\n\n14.1\n\nApp. F: Other Cooperation Mechanisms\n\n15.1\n\nApp. G: Intrasystem Conflict Causes\n\n16.1\n\nAcknowledgements\n\n\n\nPrint editionDownload textbookCourseCurriculumTake actionJoin the course\n\nAll\n\nSection\n\nAppendix\n\n5.2\n\n# Introduction to Complex Systems\n\n## Complex systems display emergent properties that arise from interactions. These properties do not exist in any of the components in isolation and cannot easily be derived from reductive analysis of the system.\n\nNo items found. [...] Certain patterns of regularity often emerge in complex systems, so we may be able to predict certain",
+      "best_rank": 18,
+      "query": "How Complex Systems Fail Richard Cook"
+    },
+    {
+      "url": "https://books.openedition.org/pressesmines/1103",
+      "title": "Principles For Designing H&S Performance Measurement Systems ...",
+      "domain": "books.openedition.org",
+      "snippet": "2This article discusses how resilience engineering (RE) can contribute to improving HSPMS. The article proposes a set of principles for designing HSPMS from the",
+      "best_rank": 18,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "https://tavily.com/knowledge/company/rzfpvr8V8tT4",
+      "title": "University of Chicago",
+      "domain": "tavily.com",
+      "snippet": "# University of Chicago\nID: rzfpvr8V8tT4\nWebsite: www.uchicago.edu\nHeadquarters: Chicago, IL, United States\nLinkedIn: www.linkedin.com/school/uchicago \u00b7 379,374 followers\nIndustry: Higher Education\nCompany type: Educational\nBusiness model: B2C\nSaaS: no\nSocial profiles: www.facebook.com/uchicago, www.twitter.com/uchicago, www.crunchbase.com/organization/university-of-chicago, www.instagram.com/uchicago, www.youtube.com/uchicago, www.youtube.com/user/uchicago\nPhone: 773-702-1234\nDescription: The University of Chicago is one of the world's leading research universities that inspires scholars to pursue field-defining research while providing a transformative education for students. [...] ## Products and services\nBusiness areas: Higher Education, Academic Research, Medical Education\nProducts: Undergraduate Degree Programs, Graduate Degree Programs, Doctoral Programs, Continuing Education Prog",
+      "best_rank": 18,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://www.designsociety.org/download-publication/32144/a_framework_for_model-based_safety_analysis_of_complex_engineered_systems",
+      "title": "A FRAMEWORK FOR MODEL-BASED SAFETY ANALYSIS OF COMPLEX ENGINEERED SYSTEMS",
+      "domain": "designsociety.org",
+      "snippet": "between components and their intended environments, HAZOP is unable to produce repeatable hazard analysis of the same accident due to the highly dynamic and unpredictable nature of the interactions between different subsystems and their operational environment. Moreover, depending on the expertise and skills of the safety engineers the deviations can be identified and interpreted erroneously. Other safety analysis techniques for complex systems include FMEA [MIL-STD 1980] which is a tool for failure analysis in a complex system by connecting the potential failure modes and the resulting effects of the failure to each components to help the designers to evaluate the overall risk levels of the system. FTA [Vesely 1981] is another method to investigate the cause of accidents in a complex [...] ## 2. Related work\n\nIt is widely recognized that designing highly complex systems without any asso",
+      "best_rank": 19,
+      "query": "How Complex Systems Fail Richard Cook"
+    },
+    {
+      "url": "https://www.indeed.com/q-cognitive-research-l-city-of-chicago,-il-jobs.html",
+      "title": "Now Hiring: 900 Cognitive Research Jobs in Chicago, IL | Indeed",
+      "domain": "indeed.com",
+      "snippet": "Browse 998 Cognitive Research jobs in Chicago, IL. New jobs posted today. Apply now and find your next opportunity on Indeed.com.",
+      "best_rank": 19,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0950423020306537",
+      "title": "Applications of resilience engineering principles in different fields ...",
+      "domain": "sciencedirect.com",
+      "snippet": "This paper reviews literature that addresses applications of resilience engineering principles to various fields. Recently the concept has attracted great",
+      "best_rank": 19,
+      "query": "Resilience engineering principles"
+    },
+    {
+      "url": "https://linkedin.com/in/cookywook",
+      "title": "Richard Cook",
+      "domain": "linkedin.com",
+      "snippet": "# Richard Cook\n\nHeadline: I help you get [Benefit] through [Mechanism] | [Credibility] | [Topic 1] \u2192 [Topic 2] \u2192 [Topic 3]\nCurrent role: Brand Writer\nSeniority: Specialist, Marketing\nLocation: Enfield, England, United Kingdom\nExperience: 15 years\nLinkedIn: www.linkedin.com/in/cookywook \u00b7 19,570 followers\nDescription: NOT INTERESTED IN ANYTHING CRYPTO OR AI THANKS sorry if i reject your linkedin connection request. it's because I'm worried you're trying to sell me something. no, I don't have 15 minutes for a quick chat, i am too busy and tired. [...] ## Experience\n- Brand Writer at Monzo Bank (Feb 2026 to present)\n- Social Media Lead at Monzo Bank (May 2024 to Feb 2026)\n- Senior Social Media Manager at Monzo Bank (May 2023 to May 2024)\n- Social Media Manager at Monzo Bank (Jan 2020 to May 2023)\n- Online Community Manager at Monzo Bank (Jan 2018 to Jan 2020)\n- Social Media Creative at Spot",
+      "best_rank": 20,
+      "query": "How Complex Systems Fail Richard Cook"
+    },
+    {
+      "url": "https://www.linkedin.com/in/richardcookmd",
+      "title": "Richard I. Cook, MD - Principal at Adaptive Capacity Labs - LinkedIn",
+      "domain": "linkedin.com",
+      "snippet": "## Experience\n- Principal at Adaptive Capacity Labs (Sep 2017 to present)\n- Professor Emeritus of Healthcare System Safety at KTH Royal Institute of Technology (Jul 2015 to present)\n- Professor of Healthcare System Safety at KTH Royal Institute of Technology (Apr 2012 to Jun 2015)\n- Research Scientist at The Ohio State University, Department of Integrated Systems Engineering (Sep 2015 to Jun 2020)\n- Clinical Professor of Anesthesiology at The Ohio State University Wexner Medical Center (Oct 2015 to Sep 2019)\n- Associate Professor at University of Chicago, Department of Anesthesia and Critical Care (Jan 1994 to Jan 2012) [...] # Richard I Cook\n\nHeadline: Principal at Adaptive Capacity Labs\nCurrent role: Principal\nSeniority: Senior, Education\nLocation: Greater Chicago Area United States\nExperience: 38 years 3 months\nLinkedIn:  \u00b7 1,020 followers\nDescription: I have read more than I have wri",
+      "best_rank": 20,
+      "query": "Cognitive Technologies Laboratory University of Chicago"
+    },
+    {
+      "url": "https://www.sintef.no/globalassets/sintef-teknologi-og-samfunn/avdelinger/sikkerhet/esrel-2016-using-gaming-and-resilience-engineering",
+      "title": "Using gaming and resilience engineering principles to energize a ...",
+      "domain": "sintef.no",
+      "snippet": "The objective of this paper is to demonstrate that the pragmatic and situated approach of TORC can take advantage from resilience engineering principles.",
+      "best_rank": 20,
+      "query": "Resilience engineering principles"
+    }
+  ]
+}
