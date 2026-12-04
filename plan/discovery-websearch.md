@@ -128,3 +128,14 @@ quality dimension. Then add one bounded investigation step, not a general agent.
 - Opt-in per user vs ambient enrichment under a daily cap.
 - Save/dismiss semantics; whether a discovery can become a capture.
 - The real per-user budget after the first production sample.
+
+## Handoff state (2026-12-04)
+
+- Branch: `discovery-websearch`, one squashed commit `29c2036d`, pushed and tracking
+  `origin/discovery-websearch`. Its tree matches the older `discovery-agent` branch.
+- This is research/eval only. No discovery task, provider client, schema, UI, or Rust code exists.
+- Start implementation at the flow above, not at the deferred agent design.
+- Use [eval/websearch_202611/README.md](../eval/websearch_202611/README.md) for prompt/provider
+  checks. Do not make prompt decisions from 10-capture single-sample runs.
+- Do not rebuild the agent loop, tool router, browser, evidence pipeline, or run ledger.
+
