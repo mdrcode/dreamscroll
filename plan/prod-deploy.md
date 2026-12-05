@@ -16,7 +16,7 @@ procedure, and schema audits are included below.
 **Start here (fresh session):** read this doc, then run
 `./gcloud/prod-apply.sh --check` to see whether production still matches the repo,
 then read `plan/backlog.md` for open work. Verify anything date-specific in the
-environment table — it is a snapshot, not a live query. **Updated:** 2026-11-21.
+environment table — it is a snapshot, not a live query. **Updated:** 2026-12-05.
 
 ## Scope
 
@@ -69,9 +69,9 @@ manifests structurally.
 | --- | --- |
 | Project / region | `mdrcode` / `us-central1` |
 | Service | `dreamscroll-webui-api`, `https://dreamscroll-webui-api-xdrchnynaq-uc.a.run.app` (also `…-783246871160.us-central1.run.app`) |
-| Current image | `…/dreamscroll-web@sha256:dbd3be9787bb934cbeb2e164f544f77e6c7e021df1d82224f222055028f02a70` (tag `a66859b…`), revision `00121-h2c` (2026-11-21; cross-device refresh from the user watermark) |
+| Current image | `…/dreamscroll-web@sha256:629eeede99f4bf05b3c4454238f78f07fe93a11b88a4d92287f625e99443f648` (tag `4964144…`), revision `00122-248` (2026-12-05; inference kinds and search-index embedding kind) |
 | Custom domain | `dreamscroll.ai` (serves the same service) |
-| Cloud Run Jobs | `dreamscroll-db-sync` exists; successful executions `7cnbm` (post-rename), `f42cv` (post-drop), `lk4j5` (schema 43), `6phhs` (`status`), `7dxkp` (`sync_schema --dry-run`), `nqckp` (schema 44) |
+| Cloud Run Jobs | `dreamscroll-db-sync` exists; successful executions `7cnbm` (post-rename), `f42cv` (post-drop), `lk4j5` (schema 43), `6phhs` (`status`), `7dxkp` (`sync_schema --dry-run`), `nqckp` (schema 44), `n74rc` (schema 45 dry run), `hng5m` (schema 45), `g9zxd` (`status`) |
 | Cloud SQL | `mdrcode:us-central1:dreamscroll-prod-db4`, PostgreSQL 18, tier `db-f1-micro`, **public IP** (`ipv4Enabled: true`), `GOOGLE_MANAGED_INTERNAL_CA` |
 | DB access path | unix socket: `POSTGRES_CONNECTION_PARAMS=host=/cloudsql/mdrcode:us-central1:dreamscroll-prod-db4`, `POSTGRES_HOST_PORT=localhost` |
 | DB name / users | `dreamscroll-prod`; `dreamscroll-web` (built-in), `mike.repass@gmail.com` (IAM), `postgres` |
@@ -81,7 +81,7 @@ manifests structurally.
 | Service shape | 32 env vars, 3 secret refs, 1 vCPU / 512 MiB, concurrency 80, port 8080, `timeoutSeconds 300`, startup probe `tcpSocket 8080` with `periodSeconds 240` |
 | Max instances | 4, declared by both `run.googleapis.com/maxScale` (service) and `autoscaling.knative.dev/maxScale` (template). Deliberate cost ceiling set 2026-10-27 through the manifest (was 20). |
 | Public access | annotation `run.googleapis.com/invoker-iam-disabled: 'true'` (no `allUsers` binding) |
-| Schema marker | `dreamscroll_schema_version`; the current binary requires `44`, production is at `44` since 2026-11-20. Schema 44 adds nullable `inference_metas.raw_output` for failed provider payloads. |
+| Schema marker | `dreamscroll_schema_version`; the current binary requires `45`, production is at `45` since 2026-12-05. Schema 45 adds `inference_metas.inference_kind` and backfills task-backed rows, including `search_index_embedding`. |
 
 Because the instance has a public IP and the binary connects over the
 `/cloudsql/...` socket, the job needs only `--set-cloudsql-instances`; no VPC
@@ -196,6 +196,13 @@ re-illumination and retains failed provider output; it does not rebuild the grap
 traffic, logged `Database schema is compatible`, and the drift check is clean. The page now renders
 one chip per identity, labels X identities with the display name first and `@handle`, and links to
 X.
+
+**2026-12-05 — inference-kind release.** Built image `sha256:629eeede…` from `main` at `4964144f`;
+pre-change backup `1796488444149` was SUCCESSFUL. Schema 45 was dry-run by execution `n74rc`, then
+applied by `hng5m`; `status` execution `g9zxd` reports applied=45 required=45. Revision `00122-248`
+took 100% of traffic, logged `Database schema is compatible`, and the drift check is clean.
+`dreamscroll.ai/` and `/login` return 200. Schema 45 adds `inference_metas.inference_kind` and
+backfills task-backed rows, including `search_index_embedding`.
 
 ## Configuration as code
 
