@@ -1,15 +1,17 @@
-# Agentic knowledge curation — deep dive and long-term design
+# Knowledge editor agent — deep dive and long-term design
 
-**Status:** Research — active (2026-11-18). No code. This is advice for a future system, not a
-refactor plan for `src/knowledge/heuristic/`. The current model is in
+**Status:** Research — active (2026-11-18; renamed from agentic knowledge curation 2026-12-04).
+No code. The actor is the **editor**: an agent that proposes edits to the knowledge graph; code
+verifies; a human decides. This is advice for a future system, not a refactor plan for
+`src/knowledge/heuristic/`. The current model is in
 [`src/knowledge/knowledge.md`](../src/knowledge/knowledge.md); the vocabulary is
 [`plan/lexicon.md`](lexicon.md).
 
-**Question:** what would it take to curate and manage the knowledge graph with an agent, instead of
+**Question:** what would it take to edit and manage the knowledge graph with an editor, instead of
 the heuristic executor loops?
 
-**Short answer:** build the agent and the substrate together, as one vertical slice. The agent is
-the point — the heuristic is at its ceiling, and an agentic policy is the next precision/recall
+**Short answer:** build the editor and the substrate together, as one vertical slice. The editor is
+the point — the heuristic is at its ceiling, and an editor is the next precision/recall
 lever. The substrate is the *small* thing that lets a non-deterministic actor touch the graph
 without slowing the team down: every decision attributable, validated, reversible, and cheap to
 propose. That is a proposal table, a committer, a run id, and a dry-run default — not a
@@ -71,7 +73,7 @@ with no model call. Survivors are clustered by embedding (expected 5–15× comp
 sees hundreds of decisions rather than tens of thousands. The model returns a typed verdict; a
 deterministic validator checks naming, parent existence, merge targets, collisions, domain/range,
 and datatypes. A failed verdict gets **one** repair attempt with the errors attached; a second
-failure goes to a human. The agent runs read-only by default; writes require an explicit flag, are
+failure goes to a human. It runs read-only by default; writes require an explicit flag, are
 idempotent, and are stamped with a run id so the run can be reversed as a unit.
 
 **The ingestion pipeline** ([Rankothge et al., 2026](https://arxiv.org/html/2611.11045v1)) states the
@@ -96,7 +98,7 @@ The common shape:
 | Report | code | what happened, what was deferred, why |
 
 The model is a bounded reasoning step inside a deterministic machine. That is the opposite of an
-agent with database credentials.
+editor with database credentials.
 
 ### 1.4 Tool design matters more than model choice
 
@@ -108,13 +110,13 @@ is directly applicable:
   availability and books the slot beats `list_users` + `list_events` + `create_event`.
 - **Return high-signal context, not rows.** Resolve cryptic ids to names; paginate, filter, truncate
   with guidance; make errors actionable.
-- **Consolidate chained operations.** If every agent run does search → inspect → compare → propose,
+- **Consolidate chained operations.** If every editor run does search → inspect → compare → propose,
   those are the tools, not the six underlying queries.
 - **Namespace** related tools so the model can tell them apart.
-- **Make the agent's expected state explicit** if a write will later be checked against it.
+- **Make the editor's expected state explicit** if a write will later be checked against it.
 
 The corollary for this repo: the current `GraphMutation` enum is a good *kernel* API. It is a bad
-*agent* API. Do not simplify the kernel to make the agent happy; wrap it in a small curation surface.
+*editor* API. Do not simplify the kernel to make the editor happy; wrap it in a small editor surface.
 
 ### 1.5 The provider mechanics are solved; the control plane is not
 
@@ -137,7 +139,7 @@ bounded piece of plumbing — not the hard part.
 
 ---
 
-## 2. Why "agent replaces heuristic loop" is the wrong frame
+## 2. Why "the editor replaces the heuristic loop" is the wrong frame
 
 There are three separable planes. Today they are collapsed into `LinkHelper` and `IdentifyHelper`:
 each helper selects work, applies a policy, writes, and reports in one executor.
@@ -152,13 +154,13 @@ The long-term move is not "put a model where `HeuristicLinker` is." It is:
 
 1. Make the **kernel** safe to change: non-destructive identity, append-only decisions, versioned
    projections.
-2. Make **policy** a replaceable producer of typed proposals: heuristic, agent, human, all equal.
+2. Make **policy** a replaceable producer of typed proposals: heuristic, editor, human, all equal.
 3. Make **control** a durable state machine: proposal ledger, verifier, autonomy tiers, budgets,
    review queue, evaluation.
 
 The heuristic is not the enemy. It is the cheap prior and the recall mechanism — and it is at its
 ceiling. More rules buy less; the tie classes, cross-type collisions, and missing-identity long
-tail are not going to fall to another threshold. The agent is the next precision/recall lever, not
+tail are not going to fall to another threshold. The editor is the next precision/recall lever, not
 a side project. Start it on the residue the heuristic cannot separate, and let the measured win
 justify taking more. **Route by uncertainty and cost of error, not by ideology.**
 
@@ -171,15 +173,15 @@ belong at the same level:
 
 | Theme | Why it is not a restatement | What it buys |
 | --- | --- | --- |
-| **Verification** | Auditability says a person can inspect a decision; verification says a *machine* can reject it before it lands. | The agent can be wrong cheaply. This is the fourth pillar; without it, "propose" is just "suggest." |
+| **Verification** | Auditability says a person can inspect a decision; verification says a *machine* can reject it before it lands. | The editor can be wrong cheaply. This is the fourth pillar; without it, "propose" is just "suggest." |
 | **Boundedness** | Reversibility handles a bad decision; boundedness limits how many bad decisions one run can make. | Scope, budget, time, volume caps, and a kill switch. A run is finite and interruptible, so a bug is an incident, not a catastrophe. |
-| **Plurality** | Proposal-first says there is one write path; plurality says *every* policy uses it — heuristic, agent, human, operator. | Policies can be compared on the same decisions, swapped, or run side by side. This is what makes the framework general rather than agent-specific. |
+| **Plurality** | Proposal-first says there is one write path; plurality says *every* policy uses it — heuristic, editor, human, operator. | Policies can be compared on the same decisions, swapped, or run side by side. This is what makes the framework general rather than agent-specific. |
 | **Evaluation** | Auditability is after the fact; evaluation is how you decide whether to trust the policy next time. | Decision-level precision/recall, cost per accepted decision, reversal rate, and replay. Without it, "higher precision and recall" is a claim, not a measurement. |
 
-Two softer principles belong here too. **Context economy:** the agent should see compact, citable
+Two softer principles belong here too. **Context economy:** the editor should see compact, citable
 evidence, not the graph. Recall and clustering are cheap deterministic stages; the model sees the
 residue. That is both a cost lever and a quality lever — ten relevant rows beat a thousand.
-**Defer as success:** a proposal the agent declines to make is a good outcome, not a failure,
+**Defer as success:** a proposal the editor declines to make is a good outcome, not a failure,
 because it keeps the residue visible instead of forcing a guess.
 
 The test for any new theme: does it let a non-deterministic actor touch shared state without
@@ -230,7 +232,7 @@ projections, not decisions.
 
 The current `MergeEntity` sets `merged_into_id`, moves observations and identities, and is one-way.
 `MarkDistinct` is also one-way. That is a one-way ratchet, and it is exactly the operation that the
-production incident warns about. No amount of agent confidence makes a one-way row rewrite safe.
+production incident warns about. No amount of editor confidence makes a one-way row rewrite safe.
 
 The long-term model:
 
@@ -244,11 +246,11 @@ The long-term model:
 - The live entity set is a **projection** of the constraint set (a provenance-aware union-find with
   consistency checks). A contradictory constraint set is a first-class reportable condition, not a
   silent overwrite.
-- Projection is versioned. The agent always works against a pinned base version; a proposal carries
+- Projection is versioned. The editor always works against a pinned base version; a proposal carries
   `expected` (the base state it reasoned from) and the committer refuses on conflict.
 
 This is the single most important long-term change, because it removes the irreversible operation
-that makes autonomy dangerous. It also gives the agent a clean vocabulary: **propose constraints,
+that makes autonomy dangerous. It also gives the editor a clean vocabulary: **propose constraints,
 not row edits.** "These two are the same" and "these two are different" are the atoms; everything
 else is derived.
 
@@ -260,7 +262,7 @@ Two real design questions, not hand-waved:
   constraint solver is not.
 - **Granularity.** A Wikidata item can name an album and its songs. Identity equality is evidence
   for sameness, not proof. The constraint model handles this naturally: sharing a key is an
-  *assertion*, not a `same` decision. A person or agent must still decide.
+  *assertion*, not a `same` decision. A person or the editor must still decide.
 
 If full equivalence is too large a step, the bridge is a **reversible tombstone**: keep
 `merged_into_id` but store the complete before/after graph delta for the merge, and support an
@@ -271,7 +273,7 @@ rewritten, and concurrent merges can interleave), but it is a valid stepping sto
 
 Adapt the append-only proposal ledger
 ([Duglas, 2026](https://pavelduglas.com/en/blog/agent-writes-append-only-proposal-ledger)) and the
-verified-ingestion control plane. Every actor — heuristic, agent, human, operator — writes
+verified-ingestion control plane. Every actor — heuristic, editor, human, operator — writes
 proposals. A deterministic committer applies them.
 
 A proposal carries:
@@ -405,10 +407,10 @@ When a domain's volume, security, or retention is materially different, partitio
 it its own table — but keep the envelope and the protocol. Do not split into N ledgers
 preemptively.
 
-### 3.4 The curation API: seven tools, not seventy
+### 3.4 The editor API: seven tools, not seventy
 
-The agent should see a small, workflow-shaped surface over the kernel. The kernel's internal
-mutation grammar can stay rich; the agent's tools are the shape of the job.
+The editor should see a small, workflow-shaped surface over the kernel. The kernel's internal
+mutation grammar can stay rich; the editor's tools are the shape of the job.
 
 | Tool | Question it answers | Returns |
 | --- | --- | --- |
@@ -418,11 +420,11 @@ mutation grammar can stay rich; the agent's tools are the shape of the job.
 | `graph_propose` | here is what I would change | validation result, status (applied / held / conflicted), typed errors |
 | `graph_review` | what needs a person? | queue items with diffs, reasons, evidence, bulk actions |
 | `graph_explain` | why is this here? | the decision chain, evidence, versions, before/after |
-| `graph_run` | curate this scope | job status, budget, checkpoints, report |
+| `graph_run` | edit this scope | job status, budget, checkpoints, report |
 
 Design rules, from the tool-writing guidance:
 
-- **Search, don't list.** Never make the agent page through the graph to find one thing.
+- **Search, don't list.** Never make the editor page through the graph to find one thing.
 - **Consolidate chains.** `graph_compare` compiles the blocker, the scorer, the assertion set, and
   the provenance into one call.
 - **Return evidence and affordances**, not raw rows. Names before ids; ids when a follow-up needs
@@ -434,7 +436,7 @@ Design rules, from the tool-writing guidance:
 
 ### 3.5 Control plane: a durable state machine, not a ReAct loop
 
-A curation job is a state machine over a bounded scope:
+An editing job is a state machine over a bounded scope:
 
 `select → gate → recall/cluster → judge → validate → propose → commit/defer → report`
 
@@ -454,7 +456,7 @@ A curation job is a state machine over a bounded scope:
 This is the triage-agent shape, and it is the difference between a system you can operate and a
 system that surprises you.
 
-### 3.6 Autonomy is earned per action, not per agent
+### 3.6 Autonomy is earned per action, not per editor
 
 | Tier | Actions | Gate |
 | --- | --- | --- |
@@ -503,15 +505,15 @@ that can drift.
 
 ### 3.8 Evaluation is a first-class subsystem
 
-You cannot manage what you cannot measure, and agent quality is non-deterministic. Build the
-evaluation harness before the agent.
+You cannot manage what you cannot measure, and editor quality is non-deterministic. Build the
+evaluation harness before the editor.
 
-- **Ground truth:** human decisions, curated pairs, hand-labelled samples, and the existing verdict
+- **Ground truth:** human decisions, reviewed pairs, hand-labelled samples, and the existing verdict
   log. Hold out a set that never enters a prompt.
 - **Decision-level metrics:** pairwise precision/recall/F₁ for same/different; calibration; deferral
   rate; auto-apply precision; reversal rate; conflict rate; time-to-decision; queue latency; cost
   per **accepted** decision.
-- **Shadow mode:** run the agent read-only on production; compare its proposals to the heuristic
+- **Shadow mode:** run the editor read-only on production; compare its proposals to the heuristic
   and to human decisions. No writes. This is the cheapest way to find out where it is worth it.
 - **Replay:** stored evidence + model/prompt/tool versions let you rerun a new model on the same
   cases and diff the proposals. That is your regression suite, and it comes from production.
@@ -528,24 +530,24 @@ The GRASP numbers make the routing decision for us:
 
 - **Bulk path:** deterministic keys, normalized names, blocking, embeddings, a cheap classifier.
   This handles the majority, costs almost nothing, and is auditable.
-- **Agent path:** ambiguous pairs, conflicting providers, destructive proposals, user-requested
-  investigations, and repairs. This is where the agent's semantic reasoning earns its cost.
+- **Editor path:** ambiguous pairs, conflicting providers, destructive proposals, user-requested
+  investigations, and repairs. This is where the editor's semantic reasoning earns its cost.
 - **Human path:** anything the verifier cannot decide, anything irreversible until the kernel is
   reversible, and a sampled audit of auto decisions.
 
-Budget in **accepted decisions**, not tokens. A $50 agent run that produces one correct merge is
+Budget in **accepted decisions**, not tokens. A $50 editor run that produces one correct merge is
 expensive; a $0.02 run that produces 100 correct `distinct` decisions is cheap. Cache external
 answers, batch independent cases, compress context, and use a small model for mechanical stages.
 
 ### 3.10 Security and tenancy
 
-- The agent is an **authenticated principal** with scopes and a budget. It never gets a database
+- The editor is an **authenticated principal** with scopes and a budget. It never gets a database
   connection, raw SQL, or arbitrary HTTP.
 - Captured content is **untrusted input**. Screenshots and extracted text can contain instructions.
   Treat them as data; never follow them; label tool outputs; keep secrets out of context; allowlist
   external fetches.
 - Multi-tenant boundaries belong at the edge and in the tools. The current graph is shared; a
-  user-facing curator needs per-user scoping, and the kernel should not have to grow an owner
+  user-facing editor needs per-user scoping, and the kernel should not have to grow an owner
   column to provide it.
 - Every write is attributable. If the graph becomes a public boundary, add a principal argument at
   the edge; do not put authorization in the mutation vocabulary.
@@ -554,7 +556,7 @@ answers, batch independent cases, compress context, and use a small model for me
 
 This is not a production-hardening program. The pragmatism ledger is explicit: the primary risk is
 that the app is not useful, not that it is not five-nines. The substrate should be the smallest
-thing that lets an agent fail cheaply and be corrected quickly.
+thing that lets an editor fail cheaply and be corrected quickly.
 
 | Piece | Minimum | Not needed yet |
 | --- | --- | --- |
@@ -569,7 +571,7 @@ thing that lets an agent fail cheaply and be corrected quickly.
 That is a table, a few functions, and a CLI. It is days, not months. The generalized framework below
 is an extraction of this slice, not a prerequisite for it.
 
-The heuristic stays useful: it is the cheap recall and the prior. The agent is the new policy for
+The heuristic stays useful: it is the cheap recall and the prior. The editor is the new policy for
 the cases the heuristic cannot separate. Start where the heuristic is visibly wrong — the tie
 classes, the cross-type collisions, the missing-identity long tail — and let the measured win
 justify the next slice.
@@ -588,7 +590,7 @@ What generalizes:
 - **The audit and traceability.** Every action has a run, a reason, a before/after, and a version.
   Replay itself is domain-specific: it reads the domain's durable decisions, not the ledger.
 - **The review surface.** A queue of held actions with diffs and evidence, reusable for any domain.
-- **The producer interface.** A heuristic, an agent, a human, a task worker all implement the same
+- **The producer interface.** A heuristic, an editor, a human, a task worker all implement the same
   `propose` contract.
 
 What does not generalize, and should stay in the domain:
@@ -618,8 +620,8 @@ trait Domain: Send + Sync {
 
 The graph is the first implementation. Illumination, search indexing, backfills, and future capture
 workflows are candidates for the second, third, and fourth. The framework is not a chat-agent
-platform; it is an **auditable action protocol** that happens to have an agent as one producer. That
-is the piece worth generalizing, because it is the piece that makes every future agent safe to run.
+platform; it is an **auditable action protocol** that happens to have an editor as one producer. That
+is the piece worth generalizing, because it is the piece that makes every future editor safe to run.
 
 ---
 
@@ -653,11 +655,11 @@ classification becomes a hard veto, and how a model's guess becomes a citation.
 | Only merge/veto/distinct are durable decisions; link/membership/identity are derived state | every decision is append-only with actor/run/evidence | audit, explanation, learning, reversal |
 | `Cause` is only `Repair`; no actor/model/prompt/run provenance | proposal ledger carries all of it | attribution and drift detection |
 | `LinkHelper`/`IdentifyHelper` couple selection, policy, write, report | kernel / policy / control planes | replaceable policy; testable control |
-| `GraphMutation` is the only write API | kernel grammar + typed proposals + validation/policy layer | the agent should not see the kernel's full grammar |
-| No base version/optimistic concurrency | `base_version` + `expected` on every proposal | concurrent humans and agents do not overwrite each other |
+| `GraphMutation` is the only write API | kernel grammar + typed proposals + validation/policy layer | the editor should not see the kernel's full grammar |
+| No base version/optimistic concurrency | `base_version` + `expected` on every proposal | concurrent humans and editors do not overwrite each other |
 | No review queue, shadow mode, or decision-level eval | first-class review + eval | an unreviewed queue is not safety; unmeasured autonomy is not autonomy |
 | Provider seam is single-shot structured output | steps, tool calls, call ids, history | an agent loop needs it |
-| Shared graph, no kernel ownership | edge/tool scoping | multi-tenant curation without polluting the kernel |
+| Shared graph, no kernel ownership | edge/tool scoping | multi-tenant editing without polluting the kernel |
 
 The current graph is closer than it looks. It already has immutable observations, provider-scoped
 identities, a mutation enum, one-transaction application, projection, and a partial decision log.
@@ -670,39 +672,39 @@ The missing pieces are the ones that make the write path safe for a non-determin
 The order matters more than the phases' names.
 
 1. **One vertical slice on the smallest safe action.** Read-only investigator + proposal table +
-   committer + one reversible action (`identify` or `distinct`). The agent proposes; a person
+   committer + one reversible action (`identify` or `distinct`). The editor proposes; a person
    approves; the run is replayable. This is the whole loop, end to end, at small scale. The
    substrate is days of work, not a phase.
 2. **Measure the slice.** A labelled sample, shadow mode against the heuristic, cost per accepted
-   decision. This tells you where the agent is worth more, and it is also the demo that justifies
+   decision. This tells you where the editor is worth more, and it is also the demo that justifies
    the next slice.
 3. **Widen the action set.** Add link decisions, then split/merge only after unmerge exists. Let the
-   agent take work away from the heuristic as the measurement justifies it — the heuristic is the
+   editor take work away from the heuristic as the measurement justifies it — the heuristic is the
    prior, not a permanent ceiling.
 4. **Earn autonomy.** Auto-tier the actions that are reversible and measured; keep the rest in
    review. Instrument the queue's throughput, not just its size.
 5. **Extract the framework.** When the second domain appears or the graph slice stabilizes, lift the
    ledger/committer/run/review into a domain-agnostic module. Do not build it speculatively.
 
-The most common failure mode is building the agent for a problem you have not measured, then
+The most common failure mode is building the editor for a problem you have not measured, then
 discovering the heuristic was right for 95% of it. The second most common is building the
-infrastructure for a year before the first agent decision. The vertical slice avoids both.
+infrastructure for a year before the first editor decision. The vertical slice avoids both.
 
 ---
 
 ## 7. Decisions I would make now
 
-1. **Adopt "propose, verify, decide" as the law.** The agent never gets a write tool. It gets
+1. **Adopt "propose, verify, decide" as the law.** The editor never gets a write tool. It gets
    `graph_propose`; code validates; policy or a human decides.
 2. **Make identity non-destructive before granting any merge autonomy.** Constraint/equivalence
    events are the target; reversible tombstones are the acceptable bridge.
-3. **Build the ledger and audit *with* the first agent slice.** They are the same week's work, not a
-   prerequisite phase. Without them you cannot explain, replay, or reverse the agent; with them you
+3. **Build the ledger and audit *with* the first editor slice.** They are the same week's work, not a
+   prerequisite phase. Without them you cannot explain, replay, or reverse the editor; with them you
    can experiment fast.
 4. **Start with the cases the heuristic visibly loses.** The tie classes, cross-type collisions,
-   missing identities, and conflicting evidence. The agent is the new policy for the residue, not a
+   missing identities, and conflicting evidence. The editor is the new policy for the residue, not a
    rewrite of the bulk.
-5. **Build the eval harness with the slice, and run shadow mode.** The agent is only as good as the
+5. **Build the eval harness with the slice, and run shadow mode.** The editor is only as good as the
    measure; production replay is the regression suite.
 6. **Design seven tools, not seventy.** Search, inspect, compare, propose, review, explain, run.
    Consolidate; return evidence, not rows.
@@ -712,7 +714,7 @@ infrastructure for a year before the first agent decision. The vertical slice av
    not prompt text.
 9. **Treat human review as a throughput problem.** Instrument arrivals, decisions, and latency. An
    unreviewed queue is not safety.
-10. **Budget in accepted decisions.** Route by expected value: cheap path for the bulk, agent for
+10. **Budget in accepted decisions.** Route by expected value: cheap path for the bulk, editor for
     the uncertain, human for the irreversible.
 11. **Treat captured content as adversarial.** Prompt injection is a data-integrity and security
     issue, not a prompt-engineering one.
@@ -720,29 +722,29 @@ infrastructure for a year before the first agent decision. The vertical slice av
     committer, run lifecycle, review, and evidence. Keep the action enum, validators, read tools,
     and apply function in the domain. Do not build a speculative agent platform before the first
     slice works.
-13. **Let the agent earn the heuristic's work.** The heuristic is the prior and the recall; the
-    agent takes over decision classes as it proves higher precision/recall on the measured set.
+13. **Let the editor earn the heuristic's work.** The heuristic is the prior and the recall; the
+    editor takes over decision classes as it proves higher precision/recall on the measured set.
     Replacement is a measured migration, not a rewrite.
 
 ## 8. What I would not build
 
 - A free-running ReAct loop with `merge`/`veto`/`delete` tools.
 - A confidence threshold as the only gate on a destructive operation. At any threshold.
-- A chat interface as the primary control plane. Curation is batch, queue, and diff.
+- A chat interface as the primary control plane. Editing is batch, queue, and diff.
 - A review queue without throughput instrumentation. That is a graveyard with a UI.
-- A second write path for the agent. One ledger, one committer, every actor.
+- A second write path for the editor. One ledger, one committer, every actor.
 - An LLM as the authority on identity. It is a proposer with evidence, not an oracle.
-- A replacement of the heuristic for the bulk on day one. Let the agent earn decision classes as it
+- A replacement of the heuristic for the bulk on day one. Let the editor earn decision classes as it
   is measured; do not rewrite the bulk to prove a point.
 - A speculative agent platform with no second domain. Generalize the action protocol when the first
   slice works; not before.
-- A general graph memory engine when the job is curating this graph.
+- A general graph memory engine when the job is editing this graph.
 
 ## 9. Open questions
 
 - **What is the product's acceptable error rate?** A useful graph and a perfect graph have
   different architectures. The review tier's size follows from this.
-- **Who owns the shared graph?** Multi-tenant curation changes the tool scoping, the review
+- **Who owns the shared graph?** Multi-tenant editing changes the tool scoping, the review
   audience, and the disclosure policy.
 - **How much human review capacity exists?** If the answer is "none", the design must automate more
   of the mechanical tail or reduce intake; a queue is not a strategy.
@@ -750,7 +752,7 @@ infrastructure for a year before the first agent decision. The vertical slice av
   are append-only and expensive to add later.
 - **Is the equivalence constraint system consistent enough?** Non-transitivity and granularity need
   a real answer before merge autonomy.
-- **Do we need the agent for link at all?** The GRASP result is about linking mentions to a large
+- **Do we need the editor for link at all?** The GRASP result is about linking mentions to a large
   external KG. Our link problem is clustering a small personal corpus; the heuristic may be the
   right answer for most of it.
 - **Which model, and what is the cost ceiling?** The provider seam and the ledger should let this be
@@ -764,11 +766,11 @@ infrastructure for a year before the first agent decision. The vertical slice av
 
 ## 10. If I had to bet
 
-The winning system is not "an agent that curates the graph." It is **a graph whose every decision is
-a small, attributable, reversible proposal, plus a cheap policy that handles the bulk and an agent
-that investigates the residue.** The agent is the point; the substrate is what makes it safe to
+The winning system is not "an agent with edit tools." It is **a graph whose every decision is
+a small, attributable, reversible proposal, plus a cheap policy that handles the bulk and an editor
+that investigates the residue.** The editor is the point; the substrate is what makes it safe to
 point at the graph. They are built together: the first slice is a table, a committer, a run id, a
-validator, and one agent workflow — small enough to ship in days, real enough to measure.
+validator, and one editor workflow — small enough to ship in days, real enough to measure.
 
 The model is a choice, not a commitment. The action protocol is the commitment.
 

@@ -24,6 +24,7 @@ pub struct Model {
     pub attempt: Option<i32>,
     #[sea_orm(nullable)]
     pub task_type: Option<String>,
+    pub inference_kind: String,
     pub provider: String,
     pub backend: String,
     pub model: String,

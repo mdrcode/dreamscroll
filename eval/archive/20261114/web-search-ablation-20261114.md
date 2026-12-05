@@ -32,7 +32,7 @@ only the response steps can, and the client drops them.
 −55% wall time, −8% output tokens, −17% thinking tokens. The per-grounded-request fee is not in our
 tables at all, so the real cost delta is this plus the provider's grounding charge — $14 per 1,000
 queries after 5,000 free per month, measured at 0.75 queries per illumination with the real schema. See
-`plan/eval/hydrogen-20261114.md`.
+`eval/archive/20261114/hydrogen-20261114.md`.
 
 ## The noise floor first
 
@@ -155,7 +155,7 @@ title to the work it alludes to. Search does not remove invention; it changes wh
    error-rate protection: that part is unproven and one counter-example exists.
    **Decided otherwise 2026-11-15:** grounding is now off by default. The recall finding here still
    stands — it is the trade-off being accepted, recorded in `plan/pragmatism.md` — and the
-   thinking-level test (`plan/eval/thinking-levels-20261114.md`) showed `high` recovering most of the
+   thinking-level test (`eval/archive/20261114/thinking-levels-20261114.md`) showed `high` recovering most of the
    lost entity density without the per-request fee.
 2. Use the flag for cheap re-runs, backfill ablations, and eval arms.
 3. If we later want selective grounding, we cannot decide it from our data yet: `inference_metas` never

@@ -3,7 +3,7 @@ use sea_orm::{
     sea_query::OnConflict,
 };
 
-use crate::{api::*, database::DbHandle, illumination::v2, model};
+use crate::{api::*, database::DbHandle, inference::illumination::v2, model};
 
 /// Upsert the relational illumination projection for one TaskRun.
 pub async fn insert_illumination_v2(
@@ -234,6 +234,7 @@ mod tests {
             run_id,
             1,
             "illuminate",
+            crate::llms::InferenceKind::Illumination,
             InferenceMetadata {
                 provider_name: "gemini".to_owned(),
                 backend_name: "vertex".to_owned(),
@@ -303,8 +304,9 @@ mod tests {
             }]
         });
         let v2_task_run_id = uuid::Uuid::new_v4().to_string();
-        let v2_result = crate::illumination::v2::Illumination::from_raw_json(v2_content.clone())
-            .expect("v2 output should deserialize");
+        let v2_result =
+            crate::inference::illumination::v2::Illumination::from_raw_json(v2_content.clone())
+                .expect("v2 output should deserialize");
         let v2_meta_id = record_usage(&db, user_id, &v2_task_run_id, 20).await;
         insert_illumination_raw(
             &db,
@@ -374,7 +376,7 @@ mod tests {
             "entities": []
         });
         let retry_result =
-            crate::illumination::v2::Illumination::from_raw_json(retry_content.clone())
+            crate::inference::illumination::v2::Illumination::from_raw_json(retry_content.clone())
                 .expect("retry output should deserialize");
         let retry_meta_id = record_usage(&db, user_id, &v2_task_run_id, 30).await;
         insert_illumination_raw(
@@ -461,7 +463,7 @@ mod tests {
             &capture_info,
             &v2_task_run_id,
             None,
-            crate::illumination::v2::Illumination::from_raw_json(json!({
+            crate::inference::illumination::v2::Illumination::from_raw_json(json!({
                 "summary": "untracked projection", "details": "usage unavailable",
                 "suggested_searches": [], "entities": []
             }))

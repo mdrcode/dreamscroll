@@ -1,6 +1,6 @@
 use serde::{Deserialize, Serialize};
 
-use crate::{api, search, task};
+use crate::{api, llms, search, task};
 
 /// The concrete task for search-indexing a single capture.
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -75,6 +75,7 @@ pub async fn exec(
             task_run_id,
             attempt,
             <SearchIndexTask as task::Task>::task_type(),
+            llms::InferenceKind::SearchIndexEmbedding,
             inference.metadata,
         )
         .await;

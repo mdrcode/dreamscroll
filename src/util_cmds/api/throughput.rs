@@ -164,6 +164,11 @@ fn render_inference_meta(task_run_id: &str, metas: &[api::InferenceMetaInfo]) ->
             .unwrap_or_else(|| "?".to_string());
         out.push_str(&format!("\nattempt {attempt}\n"));
         out.push_str(&format!(
+            "  kind {}  task {}\n",
+            meta.inference_kind,
+            meta.task_type.as_deref().unwrap_or("—")
+        ));
+        out.push_str(&format!(
             "  {}/{}/{}  duration {}\n",
             meta.provider,
             meta.backend,
@@ -298,8 +303,8 @@ fn render_inference(response: &stats::InferenceStatsResponse) -> String {
         for inference in &window.inferences {
             out.push('\n');
             out.push_str(&format!(
-                "{}  {}  {}\n",
-                inference.task_type, inference.model, inference.backend
+                "{}  {}  {}  {}\n",
+                inference.inference_kind, inference.task_type, inference.model, inference.backend
             ));
             let rows = [
                 stats_row(&["duration"], &inference.duration, fmt_ms),
@@ -639,6 +644,7 @@ mod tests {
             windows: vec![stats::InferenceWindow {
                 hours: 24,
                 inferences: vec![stats::InferenceStats {
+                    inference_kind: "illumination".into(),
                     task_type: "illuminate".into(),
                     model: "gemini-3.8-flash".into(),
                     backend: "vertex".into(),
@@ -667,6 +673,7 @@ mod tests {
             task_run_id: Some("run-7".into()),
             attempt: Some(1),
             task_type: Some("illuminate".into()),
+            inference_kind: "illumination".into(),
             provider: "gemini".into(),
             backend: "vertex".into(),
             model: "test-model".into(),
@@ -682,6 +689,7 @@ mod tests {
         };
         let text = render_inference_meta("run-7", &[meta]);
         assert!(text.contains("attempt 1"));
+        assert!(text.contains("kind illumination"));
         assert!(text.contains("21.0s"));
         assert!(text.contains("in=3200"));
         assert!(text.contains("req_123"));

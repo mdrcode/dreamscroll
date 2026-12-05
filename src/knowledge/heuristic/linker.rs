@@ -1,7 +1,7 @@
 //! Today's link policy: the best qualifying blocker candidate, else create. A handle is carried as
 //! an identity but does not bypass the ranking.
 
-use crate::illumination::v2::PlatformLink;
+use crate::inference::illumination::v2::PlatformLink;
 use crate::model;
 
 use super::HeuristicScorer;

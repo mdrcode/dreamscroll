@@ -48,10 +48,10 @@ pub async fn get(
                     descriptions.push(description.clone());
                 }
             }
-            if let Some(description) = &entity.description {
-                if !descriptions.contains(description) {
-                    descriptions.push(description.clone());
-                }
+            if let Some(description) = &entity.description
+                && !descriptions.contains(description)
+            {
+                descriptions.push(description.clone());
             }
             descriptions
         }

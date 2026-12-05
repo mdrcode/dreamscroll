@@ -1,6 +1,7 @@
 mod inference;
 pub use inference::{
-    InferenceCapability, InferenceClient, InferenceInput, InferenceOutcome, InferenceRequest,
+    InferenceCapability, InferenceClient, InferenceInput, InferenceKind, InferenceOutcome,
+    InferenceRequest,
 };
 
 mod inference_metadata;

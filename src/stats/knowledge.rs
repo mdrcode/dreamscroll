@@ -10,7 +10,7 @@ use sea_orm::{
     Statement,
 };
 
-use crate::illumination::v2::Platform;
+use crate::inference::illumination::v2::Platform;
 use crate::{database, model};
 
 /// One `(provider, scheme)` group.

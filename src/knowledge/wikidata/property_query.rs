@@ -13,7 +13,7 @@
 //!
 //! Pure — no client, no `self`, no database. One `PlatformLink` in, the queries for it out.
 
-use crate::illumination::v2::{Platform, PlatformLink};
+use crate::inference::illumination::v2::{Platform, PlatformLink};
 
 /// A Wikidata external-identifier property: the `wdt:P…` predicate a handle is matched against.
 ///

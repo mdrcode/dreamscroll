@@ -4,7 +4,8 @@
 
 > **See also:** [`plan/prod-deploy.md`](prod-deploy.md) for the release path,
 > [`plan/vertex-throughput.md`](vertex-throughput.md) for latency research,
-> [`src/illumination/illumination.md`](../src/illumination/illumination.md) for the module contract.
+> [`src/inference/illumination/illumination.md`](../src/inference/illumination/illumination.md) for
+> the module contract.
 
 Everything here is about the provider boundary: which backend and endpoint we call, what is stored,
 how many tokens the model may generate, how to retrieve a stored interaction, and which schema

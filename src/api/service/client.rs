@@ -1,4 +1,4 @@
-use crate::{api::*, database, ignition, illumination, llms, model, storage};
+use crate::{api::*, database, ignition, inference::illumination, llms, model, storage};
 
 #[derive(Clone)]
 pub struct ServiceApiClient {
@@ -45,9 +45,19 @@ impl ServiceApiClient {
         task_run_id: &str,
         attempt: i32,
         task_type: &str,
+        inference_kind: llms::InferenceKind,
         metadata: llms::InferenceMetadata,
     ) -> Option<i32> {
-        super::record_inference(&self.db, user_id, task_run_id, attempt, task_type, metadata).await
+        super::record_inference(
+            &self.db,
+            user_id,
+            task_run_id,
+            attempt,
+            task_type,
+            inference_kind,
+            metadata,
+        )
+        .await
     }
 
     pub async fn insert_illumination_v2(

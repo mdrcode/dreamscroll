@@ -647,7 +647,7 @@ and the one right answer came from `P2002`. The rule keys on *account-only* enti
 
 ## Fixed evaluation set and ablation (2026-11-13)
 
-`plan/eval/identity-labels.tsv` holds 200 knowledge entities drawn at random and judged once:
+`eval/identity/identity-labels.tsv` holds 200 knowledge entities drawn at random and judged once:
 185 correct identities, 15 known-wrong. It never changes. Every ranking change is scored against
 it — `kept` (of the 185 correct, how many the build still asserts), `avoided` (of the 15 wrong,
 how many the wrong QID is gone), and identity coverage.

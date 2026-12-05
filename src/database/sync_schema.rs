@@ -7,7 +7,10 @@ use super::indexes;
 // Bump for model or manual-index changes that require an explicit schema sync.
 /// Schema 44 adds nullable `inference_metas.raw_output`; the registry adds it. Failed provider
 /// payloads survive here when the typed result cannot be persisted.
-pub const REQUIRED_SCHEMA_VERSION: i32 = 44;
+///
+/// Schema 45 adds `inference_metas.inference_kind`, separating the inference operation from the
+/// queue task that requested it. Historical rows are derived from their task type.
+pub const REQUIRED_SCHEMA_VERSION: i32 = 45;
 
 /// Schema 23 reshapes claims into an edge — entity plus identity — and keys collisions by identity.
 ///
@@ -65,6 +68,31 @@ async fn rename_identity_asserted_by<C: ConnectionTrait>(conn: &C) -> Result<(),
 async fn retire_merge_audit<C: ConnectionTrait>(conn: &C) -> Result<(), DbErr> {
     conn.execute_unprepared("DROP TABLE IF EXISTS knowledge_merges")
         .await?;
+    Ok(())
+}
+
+/// Schema 45 adds non-null `inference_kind`. The registry cannot add a non-null column to a
+/// populated table without a default, so add it nullable, derive it from the legacy task type,
+/// then enforce NOT NULL. Rows with no derivable kind fail the sync.
+async fn add_inference_kind<C: ConnectionTrait>(conn: &C) -> Result<(), DbErr> {
+    conn.execute_unprepared(
+        "DO $$ BEGIN \
+           IF to_regclass('inference_metas') IS NOT NULL THEN \
+             ALTER TABLE inference_metas ADD COLUMN IF NOT EXISTS inference_kind TEXT; \
+             UPDATE inference_metas SET inference_kind = 'illumination' \
+               WHERE task_type = 'illuminate' AND inference_kind IS NULL; \
+             UPDATE inference_metas SET inference_kind = 'spark' \
+               WHERE task_type = 'spark' AND inference_kind IS NULL; \
+             UPDATE inference_metas SET inference_kind = 'search_index_embedding' \
+               WHERE task_type = 'search_index' AND inference_kind IS NULL; \
+             IF EXISTS (SELECT 1 FROM inference_metas WHERE inference_kind IS NULL) THEN \
+               RAISE EXCEPTION 'cannot derive inference_kind for every inference_metas row'; \
+             END IF; \
+             ALTER TABLE inference_metas ALTER COLUMN inference_kind SET NOT NULL; \
+           END IF; \
+         END $$",
+    )
+    .await?;
     Ok(())
 }
 
@@ -610,6 +638,7 @@ async fn run_schema_sync(conn: &DatabaseConnection, dry_run: bool) -> anyhow::Re
             drop_legacy_tables(transaction).await?;
             indexes::task_run::before_schema_sync(transaction).await?;
             indexes::knowledge::before_schema_sync(transaction).await?;
+            add_inference_kind(transaction).await?;
             registry.sync(transaction).await?;
             // After the registry has created the new tables: the observations move across before the
             // old ones are dropped. `link` rebuilds the entities from them.

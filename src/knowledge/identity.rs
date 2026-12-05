@@ -5,7 +5,7 @@
 
 use serde::{Deserialize, Serialize};
 
-use crate::illumination::v2::PlatformLink;
+use crate::inference::illumination::v2::PlatformLink;
 
 use super::ids::ObservationId;
 use super::text;
@@ -69,7 +69,7 @@ impl Identity {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use crate::illumination::v2::Platform;
+    use crate::inference::illumination::v2::Platform;
 
     #[test]
     fn a_platform_link_display_name_becomes_the_identity_label() {

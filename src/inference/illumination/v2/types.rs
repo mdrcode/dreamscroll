@@ -4,7 +4,7 @@ use std::str::FromStr;
 use serde::{Deserialize, Deserializer, Serialize};
 use serde_json::Value;
 
-use crate::illumination::KnowledgeEntityType;
+use crate::inference::illumination::KnowledgeEntityType;
 
 /// Structured v2 interpretation of a capture, with its original JSON retained.
 #[derive(Debug, Clone, Serialize)]

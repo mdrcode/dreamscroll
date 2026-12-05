@@ -1,6 +1,6 @@
 use serde::{Deserialize, Serialize};
 
-use crate::{api, illumination, llms, task};
+use crate::{api, inference::illumination, llms, task};
 
 /// The concrete task for illuminating a single capture.
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -87,6 +87,7 @@ pub async fn exec(
             task_run_id,
             attempt,
             <IlluminationTask as task::Task>::task_type(),
+            llms::InferenceKind::Illumination,
             illumination.metadata,
         )
         .await;

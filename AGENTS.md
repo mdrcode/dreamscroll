@@ -28,6 +28,11 @@ Be simple, idiomatic, robust, and flexible (in that order).
 - **Document Along The Way:** Update the various plan files as you go. Start at
   `plan/README.md` for what is live, deferred, and archived. If
   you are informed by useful third-party docs/websites, link to them.
+- **Surface Models Before Use:** When invoking a model other than yourself, say so *before*
+  the call: provider, model, why, number of calls, and rough cost. For more than a handful
+  of calls or any paid provider, get explicit approval first. Delegate model work through
+  harness subagents (`task`) using approved providers/models; do not bypass the harness with
+  an ad-hoc provider client unless approved.
 - **Archive Means Inactive, Not Finished:** `plan/archive/` holds docs no longer
   receiving active attention — shipped, abandoned, or superseded — kept out of the
   default read path to save context tokens. Do not read or cite from

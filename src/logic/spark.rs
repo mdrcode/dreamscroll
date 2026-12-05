@@ -1,6 +1,6 @@
 use serde::{Deserialize, Serialize};
 
-use crate::{api, task};
+use crate::{api, llms, task};
 
 /// The concrete task for generating a spark over a set of captures.
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -78,6 +78,7 @@ pub async fn exec(
             task_run_id,
             attempt,
             <SparkTask as task::Task>::task_type(),
+            llms::InferenceKind::Spark,
             spark_result.metadata,
         )
         .await;

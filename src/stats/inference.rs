@@ -13,9 +13,10 @@ use crate::database;
 use super::MetricStats;
 use super::queue::metric;
 
-/// One `(task_type, model, backend)` group within a window.
+/// One `(inference_kind, task_type, model, backend)` group within a window.
 #[derive(Clone, Debug, Deserialize, Serialize)]
 pub struct InferenceStats {
+    pub inference_kind: String,
     pub task_type: String,
     pub model: String,
     pub backend: String,
@@ -39,6 +40,7 @@ pub struct InferenceStatsResponse {
 
 const INFERENCE_SQL: &str = r#"
 SELECT
+  inference_kind,
   COALESCE(task_type, 'unknown') AS task_type,
   model,
   backend,
@@ -74,8 +76,8 @@ SELECT
   PERCENTILE_CONT(0.99) WITHIN GROUP (ORDER BY tokens_thought) AS tth_p99
 FROM inference_metas
 WHERE created_at >= now() - make_interval(hours => $1::int)
-GROUP BY COALESCE(task_type, 'unknown'), model, backend
-ORDER BY task_type, model, backend
+GROUP BY inference_kind, COALESCE(task_type, 'unknown'), model, backend
+ORDER BY inference_kind, task_type, model, backend
 "#;
 
 pub async fn inference_stats(
@@ -98,6 +100,7 @@ pub async fn inference_stats(
             .iter()
             .map(|row| {
                 Ok(InferenceStats {
+                    inference_kind: row.try_get_by("inference_kind")?,
                     task_type: row.try_get_by("task_type")?,
                     model: row.try_get_by("model")?,
                     backend: row.try_get_by("backend")?,

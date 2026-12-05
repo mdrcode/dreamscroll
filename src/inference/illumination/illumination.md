@@ -4,7 +4,7 @@ Status: v2, prompt `capture_illumination_v2.5`. Implemented in `v2/`; called onl
 `logic::illuminate::exec` on the illumination worker.
 
 Provider behavior — endpoints, `store`, retention, the output-token ceiling, and thought-summary
-retrieval — lives in [`plan/prod-vertex-gemini.md`](../../plan/prod-vertex-gemini.md).
+retrieval — lives in [`plan/prod-vertex-gemini.md`](../../../plan/prod-vertex-gemini.md).
 
 Illumination turns a capture's image into a summary, a description, suggested searches, and the
 entities a knowledge graph can link. It is one inference call per attempt. The module owns the

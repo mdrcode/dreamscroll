@@ -2,7 +2,7 @@ use anyhow::Context;
 use serde_json::json;
 use strum::IntoEnumIterator;
 
-use crate::{api, illumination::KnowledgeEntityType, llms, storage};
+use crate::{api, inference::illumination::KnowledgeEntityType, llms, storage};
 
 use super::annotation_hint::annotation_hint;
 use super::*;

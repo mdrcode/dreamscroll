@@ -9,6 +9,7 @@ pub async fn record_inference(
     task_run_id: &str,
     attempt: i32,
     task_type: &str,
+    inference_kind: llms::InferenceKind,
     metadata: llms::InferenceMetadata,
 ) -> Option<i32> {
     let result = model::inference_meta::ActiveModel {
@@ -16,6 +17,7 @@ pub async fn record_inference(
         task_run_id: Set(Some(task_run_id.to_owned())),
         attempt: Set(Some(attempt)),
         task_type: Set(Some(task_type.to_owned())),
+        inference_kind: Set(inference_kind.as_str().to_owned()),
         provider: Set(metadata.provider_name),
         backend: Set(metadata.backend_name),
         model: Set(metadata.model_id),
@@ -34,7 +36,7 @@ pub async fn record_inference(
     match result {
         Ok(row) => Some(row.id),
         Err(error) => {
-            tracing::warn!(%error, task_run_id, attempt, task_type, "Failed to record inference metadata");
+            tracing::warn!(%error, task_run_id, attempt, task_type, inference_kind = inference_kind.as_str(), "Failed to record inference metadata");
             None
         }
     }
@@ -61,6 +63,7 @@ mod tests {
                 run_id,
                 1,
                 "illuminate",
+                llms::InferenceKind::Illumination,
                 llms::InferenceMetadata {
                     provider_name: "gemini".to_string(),
                     backend_name: "vertex".to_string(),
@@ -77,6 +80,7 @@ mod tests {
                 .await
                 .unwrap()
                 .unwrap();
+            assert_eq!(row.inference_kind, "illumination", "{run_id}");
             assert_eq!(row.raw_output, raw_output, "{run_id}");
         }
     }

@@ -62,12 +62,12 @@ VALUES
         .execute_raw(statement(
             r#"
 INSERT INTO inference_metas
-  (user_id, task_run_id, attempt, task_type, provider, backend, model,
+  (user_id, task_run_id, attempt, task_type, inference_kind, provider, backend, model,
    duration_ms, tokens_in, tokens_out)
 VALUES
-  ($1,'r-s1',1,'illuminate','gemini','vertex','test-model',1000,100,10),
-  ($1,'r-s2',1,'illuminate','gemini','vertex','test-model',2000,200,20),
-  ($1,'r-s3',1,'illuminate','gemini','vertex','test-model',3000,300,30)
+  ($1,'r-s1',1,'illuminate','illumination','gemini','vertex','test-model',1000,100,10),
+  ($1,'r-s2',1,'illuminate','illumination','gemini','vertex','test-model',2000,200,20),
+  ($1,'r-s3',1,'illuminate','illumination','gemini','vertex','test-model',3000,300,30)
 "#,
             vec![user.id.into()],
         ))
@@ -200,6 +200,7 @@ async fn inference_stats_report_duration_and_tokens() {
         .iter()
         .find(|row| row.task_type == "illuminate")
         .expect("illuminate inference row");
+    assert_eq!(inference.inference_kind, "illumination");
     assert_eq!(inference.model, "test-model");
     assert_eq!(inference.backend, "vertex");
 

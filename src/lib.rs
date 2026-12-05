@@ -6,7 +6,7 @@ pub mod config;
 pub mod database;
 pub mod fetch;
 pub mod ignition;
-pub mod illumination;
+pub mod inference;
 pub mod knowledge;
 pub mod llms;
 pub mod logic;
@@ -20,6 +20,7 @@ pub mod task;
 pub mod telemetry;
 pub mod util_cmds;
 pub mod webhook;
+pub mod websearch;
 pub mod webui;
 
 #[cfg(test)]

@@ -14,6 +14,24 @@ pub enum InferenceCapability {
     WebSearch,
 }
 
+/// Application-level operation that produced an inference call.
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum InferenceKind {
+    Illumination,
+    Spark,
+    SearchIndexEmbedding,
+}
+
+impl InferenceKind {
+    pub fn as_str(self) -> &'static str {
+        match self {
+            Self::Illumination => "illumination",
+            Self::Spark => "spark",
+            Self::SearchIndexEmbedding => "search_index_embedding",
+        }
+    }
+}
+
 /// Structured inference request used by application logic.
 pub struct InferenceRequest<'a> {
     pub model_id: &'a str,

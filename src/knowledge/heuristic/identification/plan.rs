@@ -4,7 +4,7 @@
 //! means; this decides only *what*.
 
 use crate::fetch::Request;
-use crate::illumination::v2::PlatformLink;
+use crate::inference::illumination::v2::PlatformLink;
 use crate::knowledge::text;
 use crate::knowledge::wikidata::property_query::platform_link_queries;
 use crate::knowledge::wikidata::{ID, WikidataKind};

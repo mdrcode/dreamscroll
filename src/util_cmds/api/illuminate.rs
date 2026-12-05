@@ -4,7 +4,9 @@ use anyhow::{Context, anyhow};
 use argh::FromArgs;
 
 use crate::{
-    api, illumination, rest,
+    api,
+    inference::illumination,
+    rest,
     task::{self, TaskRunStatus},
 };
 
